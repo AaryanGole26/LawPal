@@ -11,6 +11,7 @@ script does not call it.
 """
 import json
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -45,14 +46,38 @@ def by_vector_alone(question, limit):
     return {"sections": [{"act": act, "n": number} for act, number in refs[:limit]]}
 
 
+def patient_query(texts, limit=20):
+    """Pinecone without the time limit chats have. A missed reply would count as a
+    wrong answer, so this tries again and then stops, rather than score a guess."""
+    if not retrieval.vectors.ready:
+        return []
+    key = (tuple(texts), limit)
+    for attempt in range(4):
+        if key in _answered:
+            break
+        try:
+            _answered[key] = retrieval.vectors._query(list(texts), limit)
+        except Exception as exc:
+            if attempt == 3:
+                sys.exit(f"Pinecone did not answer: {type(exc).__name__}: {str(exc)[:300]}")
+            time.sleep(5 * (attempt + 1))
+    return _answered[key]
+
+
+_answered = {}
+
+
 def compare():
     """The same questions three ways. Needs PINECONE_API and a finished index."""
     retrieval.vectors.read_env()
     if not retrieval.vectors.configured:
         sys.exit("PINECONE_API is not set.")
     retrieval.vectors.ready = True
-    if not retrieval.vectors.query(["cheque bounced"]):
-        sys.exit("Pinecone returned nothing. Fill the index first: python retrieval.py embed")
+    retrieval.vectors.query = patient_query
+    print("Connecting to Pinecone...", file=sys.stderr, flush=True)
+    if not patient_query(["cheque bounced"])[0]:
+        sys.exit("The Pinecone index is empty. Fill it first: python retrieval.py embed")
+    print("Connected. This takes a few minutes.", file=sys.stderr, flush=True)
 
     def without_vectors(question, limit):
         retrieval.vectors.ready = False
@@ -66,7 +91,7 @@ def compare():
         cases = [c for c in load() if c["split"] == split]
         for name, search in (("Keywords and topics", without_vectors), ("Pinecone alone", by_vector_alone), ("Both (LawPal)", retrieval.search)):
             result, _ = score(cases, search)
-            print(f"| {split} ({result['n']}) | {name} | {result['hit@1']:.0%} | {result['hit@6']:.0%} | {result['mrr']:.2f} |")
+            print(f"| {split} ({result['n']}) | {name} | {result['hit@1']:.0%} | {result['hit@6']:.0%} | {result['mrr']:.2f} |", flush=True)
 
 
 if __name__ == "__main__":
