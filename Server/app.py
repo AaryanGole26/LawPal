@@ -260,7 +260,7 @@ def is_smalltalk(question, history, plan):
     """
     if plan["kind"] == "legal" or plan["queries"] or find_cnrs(question):
         return False
-    if retrieval.parse_references(question) or retrieval.detect_topics(question):
+    if retrieval.parse_references(question) or retrieval.detect_topics(question) or retrieval.detect_topics(plan["english"]):
         return False
     return not history or bool(_PLEASANTRY.fullmatch(question))
 
@@ -273,7 +273,9 @@ def prepare(question, history, who, signed_in, mode="all"):
         return {"legal": False, "smalltalk": True, "sections": [], "topics": [], "judgments": [], "cases": [], "notice": None, "case_context": "", "offences": []}
 
     earlier = [m["content"] for m in history if m["role"] == "user"]
-    found = retrieval.search(question, plan["queries"], earlier=earlier, mode=mode)
+    # The translation comes first: it is what the everyday-problem map can read.
+    translated = plan["english"] if plan["english"].casefold() != question.casefold() else ""
+    found = retrieval.search(question, [q for q in (translated, *plan["queries"]) if q], earlier=earlier, mode=mode)
 
     # Lookups are billed, so they are limited to signed-in users.
     case_context, cases, judgments = "", [], []

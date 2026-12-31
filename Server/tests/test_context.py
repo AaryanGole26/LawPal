@@ -226,3 +226,28 @@ def test_suggestions_stay_in_the_language_of_the_question():
     picks = recommend.follow_ups(CRIME, "Report it.", [], ["witness"], ["क्या मुझे लिखित बयान देना ज़रूरी है?", "Can I stay anonymous as a witness?"])
     assert all(recommend.is_english(p["q"]) for p in picks)
     assert recommend.follow_ups(HINDI, "जवाब", [], [], ["क्या मुझे नोटिस भेजना चाहिए?"])
+
+
+@pytest.mark.parametrize("question, english, invented", [
+    (HINDI, "My landlord is not returning my deposit, what should I do?", "section 72 of the BNS refund of deposit"),
+    ("माझ्या घरमालकाने डिपॉझिट परत दिले नाही", "My landlord did not return my deposit", "section 9 of the Hindu Marriage Act restitution"),
+])
+def test_an_invented_section_number_cannot_steer_the_search(client, groq, question, english, invented):
+    """Seen live: the planner named BNS 72 for a rent deposit, and that decided everything."""
+    groq.plan = {"english": english, "queries": [invented]}
+    body = chat(client, question, mode="family").json
+    assert body["topics"][0]["id"] == "tenancy"
+    assert body["sources"][0]["act"] == "TPA"
+    assert body["betterMode"] is None
+
+
+@pytest.mark.parametrize("question", ["धारा 420 क्या है?", "धारा ४२० क्या है?"])
+def test_a_section_the_person_wrote_still_leads(client, groq, question):
+    groq.plan = {"english": "What is section 420?"}
+    assert (lambda s: (s["act"], s["n"]))(chat(client, question).json["sources"][0]) == ("BNS", "318")
+
+
+def test_indian_languages_are_planned_by_the_large_model(client, groq):
+    chat(client, HINDI)
+    chat(client, "my landlord kept my deposit")
+    assert [c["model"] for c in groq.planner_calls] == [llm.ANSWER_MODEL, llm.PLANNER_MODEL]

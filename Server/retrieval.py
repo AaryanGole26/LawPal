@@ -813,7 +813,11 @@ def search(question, extra_queries=(), limit=6, earlier=(), mode="all"):
     """
     library.use_latest()
     combined = " ".join([question, *extra_queries])
-    references = parse_references(combined)
+    # Restatements come from a model, and models invent section numbers. Only a number
+    # the person wrote can pin a section to the top or decide the topic.
+    # int() also reads the digits of Indian scripts.
+    written = {int(n) for n in re.findall(r"\d+", question)}
+    references = [ref for ref in parse_references(combined) if int(re.match(r"\d+", ref[1])[0]) in written]
     wants_old_law = any(CATALOGUE[act]["status"] == "repealed" for act, _ in references)
     named_acts = {act for act, _ in references} | {ALIASES[m.lower()] for m in _NAMED_ACT.findall(combined)}
     topic_ids = _topics_for(question, references) or _topics_for(combined, references)

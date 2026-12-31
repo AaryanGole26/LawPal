@@ -130,8 +130,9 @@ PLANNER_PROMPT = """You prepare searches for an Indian legal assistant. Its libr
 
 Read the latest message, using the conversation only to resolve words like "it" or "that". Reply with JSON only, in English, with exactly these keys:
 
-{"kind": "legal", "smalltalk" or "other",
- "queries": two short search queries in the words a statute would use, naming the Act and section number when you are sure of them, otherwise [],
+{"english": the latest message in plain English, translated faithfully if it is in another language or in another language written in Latin letters,
+ "kind": "legal", "smalltalk" or "other",
+ "queries": two short search queries about that same problem in the words a statute would use. Never write a section number the user did not write,
  "case": {"petitioner": name or null, "respondent": name or null, "court_level": "SC", "HC", "DC" or null} or null,
  "judgments": short search phrase or null}
 
@@ -141,7 +142,7 @@ Set "case" ONLY if the user wants the judgment, outcome or status of one specifi
 
 Set "judgments" ONLY if the user explicitly asks how courts have ruled, or for case law, precedents or recent judgments on a point. Otherwise null."""
 
-EMPTY_PLAN = {"kind": "legal", "queries": [], "case": None, "judgments": None}
+EMPTY_PLAN = {"kind": "legal", "english": "", "queries": [], "case": None, "judgments": None}
 
 
 def plan(question, history, mode="all"):
@@ -168,7 +169,9 @@ def plan(question, history, mode="all"):
     if case and not any(isinstance(case.get(k), str) and case[k].strip() for k in ("petitioner", "respondent")):
         case = None
     judgments = raw.get("judgments")
+    english = raw.get("english")
     return {
+        "english": english.strip()[:500] if isinstance(english, str) else "",
         "kind": raw["kind"] if raw.get("kind") in ("legal", "smalltalk", "other") else "legal",
         "queries": [q.strip()[:200] for q in queries if isinstance(q, str) and q.strip()][:2],
         "case": case,
@@ -177,8 +180,10 @@ def plan(question, history, mode="all"):
 
 
 def _ask_planner(question, recent, mode, strict):
+    # The small model misreads Indian languages, so those go to the large one.
+    is_latin = sum(c.isascii() for c in question) >= 0.8 * len(question)
     response = complete(
-        "planner",
+        "planner" if is_latin else "answer",
         messages=[
             {"role": "system", "content": PLANNER_PROMPT},
             {
