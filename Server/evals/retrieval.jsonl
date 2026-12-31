@@ -1,0 +1,130 @@
+{"q": "my cheque got returned by the bank what now", "any": ["NIA:138"], "split": "dev"}
+{"q": "time limit to send notice after cheque bounce", "any": ["NIA:138"], "split": "test"}
+{"q": "the shop sold me a broken fridge and wont take it back", "any": ["CPA:35", "CPA:39", "CPA:2"], "split": "dev"}
+{"q": "which consumer court for a 70 lakh complaint", "any": ["CPA:47", "CPA:34"], "split": "test"}
+{"q": "last date to file a consumer case", "any": ["CPA:69"], "split": "dev"}
+{"q": "police are not writing my complaint", "any": ["BNSS:173", "BNSS:175"], "split": "test"}
+{"q": "can police arrest without a warrant", "any": ["BNSS:35"], "split": "dev"}
+{"q": "how many hours can police keep me before going to a judge", "any": ["BNSS:58", "COI:22"], "split": "test"}
+{"q": "i want bail before getting arrested", "any": ["BNSS:482"], "split": "dev"}
+{"q": "someone stole my phone on the train", "any": ["BNS:303"], "split": "test"}
+{"q": "a man on a bike snatched my gold chain", "any": ["BNS:304"], "split": "dev"}
+{"q": "my neighbour slapped me", "any": ["BNS:115", "BNS:131", "BNS:130"], "split": "test"}
+{"q": "my ex keeps following me and messaging me", "any": ["BNS:78"], "split": "dev"}
+{"q": "someone made a fake profile with my photos", "any": ["IT_ACT:66C", "IT_ACT:66D", "BNS:319"], "split": "test"}
+{"q": "somebody hacked my computer", "any": ["IT_ACT:66", "IT_ACT:43"], "split": "dev"}
+{"q": "punishment for murder", "any": ["BNS:103"], "split": "test"}
+{"q": "driver killed a pedestrian by rash driving", "any": ["BNS:106"], "split": "dev"}
+{"q": "husband and his mother torture me for dowry", "any": ["BNS:85", "DPA:4", "DV:3", "BNS:86"], "split": "test"}
+{"q": "can my husband throw me out of the house", "any": ["DV:17", "DV:19"], "split": "dev"}
+{"q": "we both want a divorce", "any": ["HMA:13B", "SMA:28"], "split": "test"}
+{"q": "wife wants monthly money after separation", "any": ["BNSS:144", "HMA:25", "HMA:24"], "split": "dev"}
+{"q": "who gets the kids after divorce", "any": ["HMA:26", "GWA:17", "GWA:25"], "split": "test"}
+{"q": "court marriage notice period", "any": ["SMA:5", "SMA:6", "SMA:16"], "split": "dev"}
+{"q": "minimum age to marry", "any": ["HMA:5", "SMA:4", "PCMA:2"], "split": "test"}
+{"q": "do daughters get equal share in fathers property", "any": ["HSA:6", "HSA:8"], "split": "dev"}
+{"q": "dad died and left no will", "any": ["HSA:8", "HSA:10", "HSA:9", "ISA:30"], "split": "test"}
+{"q": "how many witnesses for a will", "any": ["ISA:63"], "split": "dev"}
+{"q": "can i cancel the gift deed i gave my son because he abandoned me", "any": ["MWPSC:23"], "split": "test"}
+{"q": "old age parents monthly allowance from children", "any": ["MWPSC:4", "MWPSC:9", "BNSS:144", "HAMA:20"], "split": "dev"}
+{"q": "landlord wants me out in 5 days", "any": ["TPA:106", "TPA:111"], "split": "test"}
+{"q": "do i need to register an 11 month rent agreement", "any": ["REGISTRATION:17", "TPA:107"], "split": "dev"}
+{"q": "builder is 3 years late giving my flat", "any": ["RERA:18"], "split": "test"}
+{"q": "how much advance can a builder take", "any": ["RERA:13"], "split": "dev"}
+{"q": "seller refuses to complete the sale after taking token money", "any": ["SRA:10", "TPA:55", "ICA:73", "SRA:16"], "split": "test"}
+{"q": "deadline to register a sale deed", "any": ["REGISTRATION:23"], "split": "dev"}
+{"q": "company did not pay me after i quit", "any": ["COW:17"], "split": "test"}
+{"q": "overtime pay rate", "any": ["OSH:27", "COW:14"], "split": "dev"}
+{"q": "laid off after 6 years what compensation", "any": ["IRC:70", "IRC:79"], "split": "test"}
+{"q": "gratuity after how many years", "any": ["CSS:53"], "split": "dev"}
+{"q": "paid maternity leave weeks", "any": ["CSS:60"], "split": "test"}
+{"q": "my manager touches me inappropriately", "any": ["POSH:2", "POSH:9", "BNS:75", "POSH:3"], "split": "dev"}
+{"q": "time limit for posh complaint", "any": ["POSH:9"], "split": "test"}
+{"q": "is a non compete clause valid", "any": ["ICA:27"], "split": "dev"}
+{"q": "how to file rti", "any": ["RTI:6"], "split": "test"}
+{"q": "government office did not answer my rti in 30 days", "any": ["RTI:19", "RTI:7"], "split": "dev"}
+{"q": "who can get a free lawyer from the government", "any": ["LSAA:12"], "split": "test"}
+{"q": "can i go directly to the supreme court for my rights", "any": ["COI:32"], "split": "dev"}
+{"q": "is whatsapp chat accepted as evidence in court", "any": ["BSA:63", "BSA:61", "BSA:62"], "split": "test"}
+{"q": "someone wrote lies about me in the newspaper", "any": ["BNS:356"], "split": "dev"}
+{"q": "private school asking donation for admission", "any": ["RTE:13"], "split": "test"}
+{"q": "register a brand logo", "any": ["TRADEMARKS:18"], "split": "dev"}
+{"q": "someone copied my song", "any": ["COPYRIGHT:51", "COPYRIGHT:55", "COPYRIGHT:63"], "split": "test"}
+{"q": "how long does a patent last", "any": ["PATENTS:53"], "split": "dev"}
+{"q": "friend borrowed money and is not returning it how long can i wait to sue", "any": ["LA:3", "LA:18", "LA:19"], "split": "test"}
+{"q": "is an oral agreement valid", "any": ["ICA:10"], "split": "dev"}
+{"q": "partner cheated me in business of money i entrusted", "any": ["BNS:316", "BNS:318"], "split": "test"}
+{"q": "bank wants to take my house for unpaid loan", "any": ["SARFAESI:13", "SARFAESI:17"], "split": "dev"}
+{"q": "i cant pay my debts can i declare bankruptcy", "any": ["IBC:94", "IBC:80", "IBC:122"], "split": "test"}
+{"q": "hit by a truck that ran away compensation", "any": ["MVA:161"], "split": "dev"}
+{"q": "fine for drunk driving", "any": ["MVA:185"], "split": "test"}
+{"q": "riding without helmet", "any": ["MVA:194D", "MVA:129"], "split": "dev"}
+{"q": "small amount of ganja caught", "any": ["NDPS:20", "NDPS:27"], "split": "test"}
+{"q": "someone used a caste slur against me", "any": ["SCST:3"], "split": "dev"}
+{"q": "is it a crime to not report child sexual abuse", "any": ["POCSO:21", "POCSO:19"], "split": "test"}
+{"q": "website must delete my personal data", "any": ["DPDPA:12"], "split": "dev"}
+{"q": "company leaked my data", "any": ["DPDPA:8", "IT_ACT:43A", "DPDPA:33"], "split": "test"}
+{"q": "delhi pollution from factory near my house", "any": ["AIR:22", "AIR:21", "AIR:31A", "EPA:7", "EPA:15", "AIR:37", "AIR:22A"], "split": "dev"}
+{"q": "shop selling expired food", "any": ["FSSA:50", "FSSA:59", "FSSA:26", "FSSA:27", "FSSA:58", "FSSA:54"], "split": "test"}
+{"q": "betting app took my money", "any": ["ONLINE_GAMING_2025:5", "ONLINE_GAMING_2025:9", "ONLINE_GAMING_2025:7"], "split": "dev"}
+{"q": "can a foreigner overstay visa penalty", "any": ["IMMIGRATION_2025:23", "IMMIGRATION_2025:21", "IMMIGRATION_2025:22"], "split": "test"}
+{"q": "bribe demanded by government officer", "any": ["PCA:7"], "split": "dev"}
+{"q": "police officer demanding money to file report", "any": ["PCA:7"], "split": "test"}
+{"q": "person not mentally fit can sign contract", "any": ["ICA:12", "ICA:11"], "split": "dev"}
+{"q": "do i have to pay gst if turnover is 15 lakh", "any": ["CGST:22", "CGST:23"], "split": "test"}
+{"q": "steps to start a private limited company", "any": ["CA:7", "CA:3"], "split": "dev"}
+{"q": "arbitration award challenge time", "any": ["ACA:34"], "split": "test"}
+{"q": "magistrate order to stop gathering of people", "any": ["BNSS:163"], "split": "dev"}
+{"q": "husband said talaq three times", "any": ["MWPRMA:3", "MWPRMA:4"], "split": "test"}
+{"q": "adopt child as single man", "any": ["JJ:57", "HAMA:7", "JJ:58"], "split": "dev"}
+{"q": "stay order to stop illegal construction on my land", "any": ["SRA:38", "SRA:37", "SRA:39"], "split": "test"}
+{"q": "neighbour thrown me off my land", "any": ["SRA:6"], "split": "dev"}
+{"q": "bail for person in jail for years without trial", "any": ["BNSS:479"], "split": "test"}
+{"q": "someone threatening to kill me", "any": ["BNS:351"], "split": "dev"}
+{"q": "forged my signature on documents", "any": ["BNS:336", "BNS:338", "BNS:340"], "split": "test"}
+{"q": "gang robbery at night", "any": ["BNS:310", "BNS:309"], "split": "dev"}
+{"q": "doctor negligence patient died", "any": ["BNS:106"], "split": "test"}
+{"q": "kidnapping a child", "any": ["BNS:137", "BNS:139"], "split": "dev"}
+{"q": "article on equality before law", "any": ["COI:14"], "split": "test"}
+{"q": "right to education age", "any": ["COI:21A", "RTE:3"], "split": "dev"}
+{"q": "discrimination against disabled employee", "any": ["RPWDA:20", "RPWDA:3"], "split": "test"}
+{"q": "sir mera cheque bounce ho gaya hai kya kare", "any": ["NIA:138"], "split": "hard"}
+{"q": "my roommate took my laptop and sold it", "any": ["BNS:303", "BNS:316", "BNS:314"], "split": "hard"}
+{"q": "the cops came to my home at midnight and took my brother without telling us why", "any": ["BNSS:47", "BNSS:48", "BNSS:35", "BNSS:58"], "split": "hard"}
+{"q": "hr says i must serve 3 months notice or pay 2 lakhs", "any": ["ICA:74", "IRC:2", "ICA:73"], "split": "hard"}
+{"q": "amazon seller sent fake perfume and refuses return", "any": ["CPA:35", "CPA:94", "CPA:39", "CPA:2"], "split": "hard"}
+{"q": "my wife took our son to her parents and wont let me see him", "any": ["GWA:25", "HMA:26", "GWA:17"], "split": "hard"}
+{"q": "is it legal for my landlord to increase rent whenever he wants", "any": ["TPA:105", "TPA:108", "TPA:106"], "split": "hard"}
+{"q": "restaurant forced me to pay service charge", "any": ["CPA:2", "CPA:35"], "split": "hard"}
+{"q": "my late mothers bank account has 5 lakhs how do i claim it", "any": ["ISA:372", "HSA:15"], "split": "hard"}
+{"q": "someone is blackmailing me with my nudes", "any": ["BNS:308", "BNS:351", "IT_ACT:66E", "BNS:77"], "split": "hard"}
+{"q": "hospital would not give us the body until we paid", "any": ["CPA:2", "CPA:35", "BNS:127"], "split": "hard"}
+{"q": "uncle is not giving my fathers share of the grandfathers land", "any": ["HSA:6", "HSA:8", "HSA:10"], "split": "hard"}
+{"q": "i am 19 and she is 17 can we marry", "any": ["HMA:5", "SMA:4", "PCMA:2", "PCMA:3"], "split": "hard"}
+{"q": "company fired me two days after i told them i am pregnant", "any": ["CSS:68"], "split": "hard"}
+{"q": "i lent my car to a friend and he hit someone", "any": ["MVA:146", "MVA:147", "MVA:166", "MVA:180", "MVA:5", "BNS:106", "BNS:125"], "split": "hard"}
+{"q": "my boss reads my personal emails", "any": ["IT_ACT:43", "IT_ACT:66", "IT_ACT:72", "DPDPA:8", "COI:21"], "split": "hard"}
+{"q": "panchayat has not given me work for months under the job card", "any": ["VBG_RAMG_2025:5", "VBG_RAMG_2025:6"], "split": "hard"}
+{"q": "police want me to unlock my phone", "any": ["BNSS:94", "COI:20"], "split": "hard"}
+{"q": "what punishment for eve teasing", "any": ["BNS:79", "BNS:75"], "split": "hard"}
+{"q": "school hit my son with a stick", "any": ["RTE:17", "JJ:75", "JJ:82"], "split": "hard"}
+{"q": "the flat i bought is leaking and builder ignores me", "any": ["RERA:14", "RERA:18"], "split": "hard"}
+{"q": "do i need a lawyer for consumer court", "any": ["CPA:35", "CPA:38"], "split": "hard"}
+{"q": "can a woman be arrested at night", "any": ["BNSS:43"], "split": "hard"}
+{"q": "false 498a case against my family what can we do", "any": ["BNSS:482", "BNS:85", "BNS:248", "BNSS:528", "BNS:217"], "split": "hard"}
+{"q": "my employer never deposited my pf", "any": ["CSS:16", "CSS:133", "CSS:17"], "split": "hard"}
+{"q": "how much alimony will the court give", "any": ["HMA:25", "BNSS:144"], "split": "hard"}
+{"q": "is live in relationship legal", "any": ["DV:2", "COI:21", "DV:3"], "split": "hard"}
+{"q": "i signed as guarantor and the bank is calling me", "any": ["ICA:128"], "split": "hard"}
+{"q": "government is taking our farm for a highway", "any": ["RFCTLARR:26", "COI:300A", "RFCTLARR:11"], "split": "hard"}
+{"q": "neighbours loud speaker till 2am", "any": ["BNS:292", "BNS:270", "BNSS:152"], "split": "hard"}
+{"q": "my startup cofounder left with the code", "any": ["COPYRIGHT:17", "IT_ACT:43", "BNS:316", "COPYRIGHT:51", "IT_ACT:66"], "split": "hard"}
+{"q": "can i record a phone call and use it in court", "any": ["BSA:63", "BSA:61"], "split": "hard"}
+{"q": "they caught my cousin with weed in goa", "any": ["NDPS:20", "NDPS:27"], "split": "hard"}
+{"q": "electricity cut without any warning", "any": ["EA:56"], "split": "hard"}
+{"q": "i paid 10 lakh for a government job and got cheated", "any": ["BNS:318", "PCA:8"], "split": "hard"}
+{"q": "muslim woman maintenance after divorce", "any": ["MWPRDA:3", "BNSS:144"], "split": "hard"}
+{"q": "i want to change my will", "any": ["ISA:62"], "split": "hard"}
+{"q": "passport office keeps delaying can i ask why under rti", "any": ["RTI:6", "RTI:7"], "split": "hard"}
+{"q": "got a notice under section 41a", "any": ["BNSS:35"], "split": "hard"}
+{"q": "is 377 still a crime", "any": ["IPC:377", "COI:21"], "split": "hard"}

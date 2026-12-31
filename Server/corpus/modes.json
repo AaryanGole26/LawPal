@@ -1,0 +1,46 @@
+[
+ {
+  "id": "all",
+  "label": "General",
+  "title": "Ask about anything",
+  "blurb": "Any question about central law. Pick this if you are not sure.",
+  "placeholder": "Describe what happened",
+  "groups": [],
+  "acts": [],
+  "defaults": ["tenancy", "fraud", "salary", "divorce", "consumer", "arrest"],
+  "focus": ""
+ },
+ {
+  "id": "family",
+  "label": "Family and home",
+  "title": "Family and home",
+  "blurb": "Marriage, divorce, children, abuse at home, wills, inheritance, rent and property.",
+  "placeholder": "Describe what is going on at home",
+  "groups": ["Family", "Property and housing"],
+  "acts": ["HMA", "SMA", "HAMA", "HSA", "ISA", "GWA", "FCA", "DV", "DPA", "MWPSC", "MWPRMA", "MWPRDA", "PCMA", "JJ", "SURROGACY_2021", "ART_2021", "TPA", "REGISTRATION", "RERA", "EASEMENTS", "SRA"],
+  "defaults": ["divorce", "domestic_violence", "inheritance", "tenancy", "custody", "senior"],
+  "focus": "The user chose the family and home chat. Marriage, divorce, adoption, maintenance and inheritance depend on personal law: if their religion, or the Act they married under, would change the answer and they have not said, give the common position first and ask for that one fact. Where children are involved, say what the law looks at for their welfare. If there is any sign of violence or control, put safety before procedure. Be gentle and never take sides."
+ },
+ {
+  "id": "business",
+  "label": "Business, work and consumer",
+  "title": "Business, work and consumer",
+  "blurb": "Jobs and pay, refunds, contracts, unpaid money, companies, brands and tax.",
+  "placeholder": "Describe the deal, the job or the purchase",
+  "groups": ["Money and consumer", "Work", "Business and online"],
+  "acts": ["CPA", "ICA", "NIA", "SGA", "IPA", "LLP", "CA", "MSMED", "COW", "IRC", "CSS", "OSH", "POSH", "TRADEMARKS", "COPYRIGHT", "PATENTS", "CGST", "ITA", "IBC", "ACA", "LA", "DPDPA", "SARFAESI"],
+  "defaults": ["salary", "consumer", "cheque", "termination", "contract", "start_business"],
+  "focus": "The user chose the business, work and consumer chat. Be practical: say what to put in writing, what notice to send, what it may cost and how long they have. Where a threshold decides whether a law applies, such as turnover, number of workers, wages or the amount paid, state it and ask for their figure if it is missing. For work questions, say whether the answer differs for a \"worker\" and a manager."
+ },
+ {
+  "id": "criminal",
+  "label": "Police, crime and rights",
+  "title": "Police, crime and rights",
+  "blurb": "FIRs, arrest, bail, threats, online abuse, accidents, RTI and your rights against the state.",
+  "placeholder": "Describe what happened, or what the police said",
+  "groups": ["Police and crime", "Rights and government"],
+  "acts": ["BNS", "BNSS", "BSA", "COI", "POCSO", "SCST", "NDPS", "ARMS", "PCA", "IT_ACT", "RTI", "LSAA", "MVA", "UAPA", "PMLA"],
+  "defaults": ["fir", "arrest", "bail", "threats", "online_abuse", "rti"],
+  "focus": "The user chose the police, crime and rights chat. Work out whether they are the victim, the accused or a relative, and what stage they are at: before an FIR, investigation, arrest, bail or trial. Ask if it is unclear and changes the answer. For an offence, say whether police can arrest without a warrant, whether bail is a right, and which court tries it, when that is given. Tell an accused person about the right to silence and to a lawyer only as the sources state them. Do not judge guilt, and do not help anyone hide evidence or avoid lawful process."
+ }
+]

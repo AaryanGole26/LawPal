@@ -1,0 +1,2532 @@
+{
+ "help": {
+  "emergency": {
+   "name": "Emergency (police, fire, ambulance)",
+   "phone": "112"
+  },
+  "women": {
+   "name": "Women's helpline",
+   "phone": "181"
+  },
+  "child": {
+   "name": "Child helpline",
+   "phone": "1098"
+  },
+  "cyber": {
+   "name": "Cyber crime helpline",
+   "phone": "1930",
+   "url": "https://cybercrime.gov.in"
+  },
+  "consumer": {
+   "name": "National Consumer Helpline",
+   "phone": "1915",
+   "url": "https://consumerhelpline.gov.in"
+  },
+  "elder": {
+   "name": "Elderline for senior citizens",
+   "phone": "14567"
+  },
+  "legal_aid": {
+   "name": "NALSA free legal aid",
+   "phone": "15100",
+   "url": "https://nalsa.gov.in"
+  },
+  "rti": {
+   "name": "RTI Online (central government)",
+   "url": "https://rtionline.gov.in"
+  },
+  "mental_health": {
+   "name": "Tele-MANAS mental health support",
+   "phone": "14416"
+  }
+ },
+ "topics": [
+  {
+   "id": "cheque",
+   "label": "Bounced cheque",
+   "group": "Money and consumer",
+   "signals": [
+    "cheque bounce",
+    "cheque bounced",
+    "check bounced",
+    "bounced cheque",
+    "dishonoured cheque",
+    "cheque return",
+    "cheque dishonour",
+    "section 138"
+   ],
+   "anchors": [
+    "NIA:138",
+    "NIA:142",
+    "NIA:139",
+    "NIA:143A",
+    "NIA:147"
+   ],
+   "starter": "A cheque I was given bounced. What can I do, and how fast?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How many days do I have to send the notice and then file the complaint?"
+    },
+    {
+     "kind": "documents",
+     "q": "What should a cheque bounce notice contain?"
+    },
+    {
+     "kind": "forum",
+     "q": "Which court do I file a cheque bounce complaint in?"
+    },
+    {
+     "kind": "defence",
+     "q": "What defences can the person who issued the cheque raise?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Can the court order interim compensation while the cheque case runs?"
+    }
+   ],
+   "related": [
+    "money_recovery",
+    "fraud",
+    "arrest"
+   ],
+   "help": [
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "money_recovery",
+   "label": "Someone owes me money",
+   "group": "Money and consumer",
+   "signals": [
+    "owes me money",
+    "not returning my money",
+    "loan to friend",
+    "lent money",
+    "recover money",
+    "money recovery",
+    "unpaid invoice",
+    "refuses to pay me back"
+   ],
+   "anchors": [
+    "LA:3",
+    "LA:18",
+    "ICA:73",
+    "ICA:74",
+    "MSMED:15",
+    "MSMED:16",
+    "MSMED:17",
+    "MSMED:18",
+    "CPC:9"
+   ],
+   "starter": "I lent money to a friend who will not pay it back. What are my options?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How long do I have to sue for unpaid money?"
+    },
+    {
+     "kind": "documents",
+     "q": "What proof of a loan works if there was no written agreement?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Does a written acknowledgment of the debt restart the time limit?"
+    },
+    {
+     "kind": "process",
+     "q": "My business has an unpaid invoice. Can I use the MSME council?"
+    },
+    {
+     "kind": "forum",
+     "q": "Is not repaying a loan a crime or only a civil matter?"
+    }
+   ],
+   "related": [
+    "cheque",
+    "contract",
+    "fraud"
+   ],
+   "help": [
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "consumer",
+   "label": "Bad product or service",
+   "group": "Money and consumer",
+   "signals": [
+    "defective product",
+    "refund refused",
+    "wrong product",
+    "consumer complaint",
+    "consumer court",
+    "poor service",
+    "warranty refused",
+    "builder of furniture",
+    "misleading advertisement",
+    "online order",
+    "ecommerce refund",
+    "overcharged",
+    "insurance claim rejected",
+    "flight cancelled"
+   ],
+   "anchors": [
+    "CPA:34",
+    "CPA:35",
+    "CPA:38",
+    "CPA:39",
+    "CPA:69",
+    "CPA:2",
+    "CPA:84",
+    "CPA:94"
+   ],
+   "starter": "A seller will not refund me for a defective product. How do I complain?",
+   "follow_ups": [
+    {
+     "kind": "forum",
+     "q": "Which consumer commission hears my case, given the amount I paid?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How long after the problem can I file a consumer complaint?"
+    },
+    {
+     "kind": "documents",
+     "q": "What do I attach to a consumer complaint?"
+    },
+    {
+     "kind": "cost",
+     "q": "Do I need a lawyer to go to the consumer commission?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What can a consumer commission order the seller to do?"
+    }
+   ],
+   "related": [
+    "fraud",
+    "builder",
+    "contract"
+   ],
+   "help": [
+    "consumer"
+   ]
+  },
+  {
+   "id": "fraud",
+   "label": "Online or UPI fraud",
+   "group": "Money and consumer",
+   "signals": [
+    "upi fraud",
+    "online fraud",
+    "cyber fraud",
+    "scammed",
+    "scam",
+    "phishing",
+    "otp fraud",
+    "digital arrest",
+    "money debited",
+    "fake customer care",
+    "investment scam",
+    "cheated online",
+    "hacked",
+    "identity theft"
+   ],
+   "anchors": [
+    "IT_ACT:66C",
+    "IT_ACT:66D",
+    "IT_ACT:43",
+    "BNS:318",
+    "BNS:319",
+    "BNSS:173"
+   ],
+   "starter": "Money was taken from my account in a UPI scam. What do I do right now?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "What happens after I report a cyber fraud on 1930?"
+    },
+    {
+     "kind": "documents",
+     "q": "What evidence should I save after an online fraud?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Is my bank liable for a fraudulent transaction?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can the police really arrest someone over a video call?"
+    },
+    {
+     "kind": "forum",
+     "q": "Which police station can register an online fraud complaint?"
+    }
+   ],
+   "related": [
+    "fir",
+    "online_abuse",
+    "data_privacy"
+   ],
+   "help": [
+    "cyber"
+   ]
+  },
+  {
+   "id": "fir",
+   "label": "Police will not register an FIR",
+   "group": "Police and crime",
+   "signals": [
+    "fir",
+    "register fir",
+    "police refuse",
+    "police refused",
+    "police complaint",
+    "zero fir",
+    "police not taking complaint",
+    "lodge a complaint with police",
+    "police station"
+   ],
+   "anchors": [
+    "BNSS:173",
+    "BNSS:174",
+    "BNSS:175",
+    "BNSS:223",
+    "BNSS:193"
+   ],
+   "starter": "The police refuse to register my FIR. What can I do?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "Can I file an FIR at a police station outside the area where it happened?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can I give information for an FIR online or by phone?"
+    },
+    {
+     "kind": "forum",
+     "q": "Who do I approach if the station officer refuses to record my complaint?"
+    },
+    {
+     "kind": "rights",
+     "q": "Am I entitled to a free copy of the FIR?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How long do the police have to finish an investigation?"
+    }
+   ],
+   "related": [
+    "arrest",
+    "bail",
+    "threats"
+   ],
+   "help": [
+    "emergency",
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "arrest",
+   "label": "Rights on arrest",
+   "group": "Police and crime",
+   "signals": [
+    "arrested",
+    "arrest",
+    "detained",
+    "police custody",
+    "taken to police station",
+    "handcuff",
+    "custody",
+    "grounds of arrest",
+    "police called me",
+    "summoned by police"
+   ],
+   "anchors": [
+    "BNSS:35",
+    "BNSS:47",
+    "BNSS:48",
+    "BNSS:38",
+    "BNSS:58",
+    "BNSS:187",
+    "BNSS:43",
+    "COI:22"
+   ],
+   "starter": "What are my rights if the police arrest me?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "Can the police arrest me without a warrant?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How soon must an arrested person be taken to a magistrate?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can I meet a lawyer during police questioning?"
+    },
+    {
+     "kind": "process",
+     "q": "What is a notice of appearance, and must I comply with it?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What can the family do if someone is held for more than 24 hours?"
+    }
+   ],
+   "related": [
+    "bail",
+    "fir",
+    "legal_aid"
+   ],
+   "help": [
+    "emergency",
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "bail",
+   "label": "Bail",
+   "group": "Police and crime",
+   "signals": [
+    "bail",
+    "anticipatory bail",
+    "get bail",
+    "bailable",
+    "non-bailable",
+    "jail",
+    "undertrial",
+    "surety"
+   ],
+   "anchors": [
+    "BNSS:478",
+    "BNSS:479",
+    "BNSS:480",
+    "BNSS:482",
+    "BNSS:483"
+   ],
+   "starter": "How does bail work, and what is anticipatory bail?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "What is the difference between a bailable and a non-bailable offence?"
+    },
+    {
+     "kind": "forum",
+     "q": "Which court do I go to for anticipatory bail?"
+    },
+    {
+     "kind": "deadline",
+     "q": "When does an undertrial become entitled to release?"
+    },
+    {
+     "kind": "documents",
+     "q": "What does a surety need to provide?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Can bail be cancelled after it is granted?"
+    }
+   ],
+   "related": [
+    "arrest",
+    "fir",
+    "legal_aid"
+   ],
+   "help": [
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "threats",
+   "label": "Threats, assault or blackmail",
+   "group": "Police and crime",
+   "signals": [
+    "threatening",
+    "threatened",
+    "threat",
+    "assault",
+    "beaten",
+    "beat me",
+    "beating me",
+    "hit me",
+    "hitting me",
+    "punched",
+    "attacked",
+    "blackmail",
+    "extortion",
+    "intimidation",
+    "slapped"
+   ],
+   "anchors": [
+    "BNS:351",
+    "BNS:115",
+    "BNS:117",
+    "BNS:308",
+    "BNS:352",
+    "BNS:126",
+    "BNSS:173"
+   ],
+   "starter": "Someone is threatening me. Is that a crime, and how do I report it?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "What happens after I report a threat to the police?"
+    },
+    {
+     "kind": "rights",
+     "q": "Is the offence cognizable, so the police can act without a court order?"
+    },
+    {
+     "kind": "documents",
+     "q": "What evidence of threats should I keep?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What is the punishment for criminal intimidation?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Can a court order someone to stay away from me?"
+    }
+   ],
+   "related": [
+    "fir",
+    "online_abuse",
+    "domestic_violence"
+   ],
+   "help": [
+    "emergency",
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "online_abuse",
+   "label": "Stalking and online harassment",
+   "group": "Police and crime",
+   "signals": [
+    "stalking",
+    "stalker",
+    "morphed photo",
+    "private photos",
+    "intimate images",
+    "revenge porn",
+    "leaked photos",
+    "online harassment",
+    "following me",
+    "obscene messages",
+    "fake profile",
+    "deepfake",
+    "cyberbullying"
+   ],
+   "anchors": [
+    "BNS:78",
+    "BNS:77",
+    "BNS:79",
+    "BNS:351",
+    "IT_ACT:66E",
+    "IT_ACT:67",
+    "IT_ACT:67A"
+   ],
+   "starter": "Someone is sharing my private photos online. How do I stop it?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "How do I report intimate images shared without my consent?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Can I make a website or app take the content down?"
+    },
+    {
+     "kind": "documents",
+     "q": "What should I save before the content is deleted?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What is the punishment for stalking?"
+    },
+    {
+     "kind": "rights",
+     "q": "Will my identity stay private if I complain?"
+    }
+   ],
+   "related": [
+    "threats",
+    "fir",
+    "defamation"
+   ],
+   "help": [
+    "cyber",
+    "women"
+   ]
+  },
+  {
+   "id": "defamation",
+   "label": "Defamation",
+   "group": "Police and crime",
+   "signals": [
+    "defamation",
+    "defamed",
+    "false rumours",
+    "spreading lies",
+    "ruining my reputation",
+    "defamatory"
+   ],
+   "anchors": [
+    "BNS:356",
+    "COI:19"
+   ],
+   "starter": "Someone posted false claims about me. Is that defamation?",
+   "follow_ups": [
+    {
+     "kind": "defence",
+     "q": "When is a true statement a defence to defamation?"
+    },
+    {
+     "kind": "forum",
+     "q": "Is defamation a civil case, a criminal case or both?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What is the punishment for defamation?"
+    },
+    {
+     "kind": "process",
+     "q": "Can I sue over a WhatsApp group message?"
+    },
+    {
+     "kind": "documents",
+     "q": "What do I need to prove in a defamation case?"
+    }
+   ],
+   "related": [
+    "online_abuse",
+    "threats",
+    "speech"
+   ],
+   "help": []
+  },
+  {
+   "id": "accident",
+   "label": "Road accident",
+   "group": "Police and crime",
+   "signals": [
+    "road accident",
+    "car accident",
+    "bike accident",
+    "hit and run",
+    "accident claim",
+    "mact",
+    "motor accident",
+    "vehicle hit"
+   ],
+   "anchors": [
+    "MVA:166",
+    "MVA:164",
+    "MVA:161",
+    "MVA:134",
+    "MVA:146",
+    "MVA:149",
+    "BNS:106",
+    "BNS:281"
+   ],
+   "starter": "I was injured in a road accident. How do I claim compensation?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How long do I have to file an accident claim?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What compensation is there for a hit and run?"
+    },
+    {
+     "kind": "documents",
+     "q": "What papers does the claims tribunal need?"
+    },
+    {
+     "kind": "process",
+     "q": "What must a driver do right after an accident?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What if the vehicle that hit me had no insurance?"
+    }
+   ],
+   "related": [
+    "traffic",
+    "fir",
+    "consumer"
+   ],
+   "help": [
+    "emergency"
+   ]
+  },
+  {
+   "id": "traffic",
+   "label": "Traffic fines and licences",
+   "group": "Police and crime",
+   "signals": [
+    "traffic challan",
+    "challan",
+    "driving licence",
+    "driving license",
+    "helmet fine",
+    "drunk driving",
+    "without licence",
+    "licence expired",
+    "no helmet"
+   ],
+   "anchors": [
+    "MVA:130",
+    "MVA:158",
+    "MVA:177",
+    "MVA:184",
+    "MVA:185",
+    "MVA:194D",
+    "MVA:3",
+    "MVA:14",
+    "MVA:15"
+   ],
+   "starter": "What are the penalties for common traffic offences?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "How do I contest a traffic challan?"
+    },
+    {
+     "kind": "rights",
+     "q": "What documents can the traffic police ask for?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What is the penalty for drunk driving?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How long after expiry can I renew a driving licence?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can the police seize my vehicle or licence?"
+    }
+   ],
+   "related": [
+    "accident",
+    "arrest"
+   ],
+   "help": []
+  },
+  {
+   "id": "juvenile",
+   "label": "Children and the law",
+   "group": "Police and crime",
+   "signals": [
+    "child abuse",
+    "pocso",
+    "minor",
+    "juvenile",
+    "child labour",
+    "child marriage",
+    "abuse of a child",
+    "molested child"
+   ],
+   "anchors": [
+    "POCSO:3",
+    "POCSO:7",
+    "POCSO:11",
+    "POCSO:19",
+    "POCSO:21",
+    "POCSO:23",
+    "POCSO:35",
+    "JJ:14",
+    "JJ:15",
+    "PCMA:3",
+    "PCMA:9",
+    "CALPRA:3"
+   ],
+   "starter": "I suspect a child is being abused. What must I do?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "Who do I report child abuse to?"
+    },
+    {
+     "kind": "rights",
+     "q": "Is it an offence not to report child sexual abuse?"
+    },
+    {
+     "kind": "rights",
+     "q": "How is the child protected during the trial?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How quickly must a child abuse trial finish?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What does the law do about child marriage?"
+    }
+   ],
+   "related": [
+    "fir",
+    "education",
+    "adoption"
+   ],
+   "help": [
+    "child",
+    "emergency"
+   ]
+  },
+  {
+   "id": "caste",
+   "label": "Caste atrocity or discrimination",
+   "group": "Rights and government",
+   "signals": [
+    "caste abuse",
+    "caste discrimination",
+    "sc st act",
+    "atrocity",
+    "atrocities",
+    "untouchability",
+    "casteist"
+   ],
+   "anchors": [
+    "SCST:3",
+    "SCST:4",
+    "SCST:14A",
+    "SCST:15A",
+    "SCST:18",
+    "SCST:18A",
+    "COI:15",
+    "COI:17",
+    "PCRA:3"
+   ],
+   "starter": "I was abused with a caste slur in public. What law protects me?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "Do the police need approval before registering a case under the SC/ST Act?"
+    },
+    {
+     "kind": "rights",
+     "q": "What rights do victims and witnesses have in these cases?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What happens to an officer who neglects a complaint?"
+    },
+    {
+     "kind": "forum",
+     "q": "Which court tries offences under the SC/ST Act?"
+    },
+    {
+     "kind": "rights",
+     "q": "Is anticipatory bail available to the accused?"
+    }
+   ],
+   "related": [
+    "fir",
+    "threats",
+    "legal_aid"
+   ],
+   "help": [
+    "emergency",
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "divorce",
+   "label": "Divorce",
+   "group": "Family",
+   "signals": [
+    "divorce",
+    "mutual consent divorce",
+    "separation",
+    "end my marriage",
+    "leave my husband",
+    "leave my wife",
+    "judicial separation"
+   ],
+   "anchors": [
+    "HMA:13",
+    "HMA:13B",
+    "HMA:14",
+    "HMA:9",
+    "HMA:10",
+    "SMA:27",
+    "SMA:28",
+    "FCA:7",
+    "FCA:9"
+   ],
+   "starter": "How does divorce by mutual consent work?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How long do we have to live apart before filing?"
+    },
+    {
+     "kind": "rights",
+     "q": "What are the grounds for divorce if my spouse does not agree?"
+    },
+    {
+     "kind": "documents",
+     "q": "What documents are needed to file for divorce?"
+    },
+    {
+     "kind": "remedy",
+     "q": "How is maintenance decided during a divorce?"
+    },
+    {
+     "kind": "process",
+     "q": "Who gets custody of the children?"
+    }
+   ],
+   "related": [
+    "maintenance",
+    "custody",
+    "domestic_violence"
+   ],
+   "help": [
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "maintenance",
+   "label": "Maintenance and alimony",
+   "group": "Family",
+   "signals": [
+    "maintenance",
+    "alimony",
+    "husband not paying",
+    "support for wife",
+    "child support",
+    "interim maintenance"
+   ],
+   "anchors": [
+    "BNSS:144",
+    "HMA:24",
+    "HMA:25",
+    "HAMA:18",
+    "HAMA:20",
+    "DV:20"
+   ],
+   "starter": "Can I claim maintenance from my husband?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "Can I get interim maintenance while the case is pending?"
+    },
+    {
+     "kind": "forum",
+     "q": "Where do I file for maintenance?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can parents claim maintenance from their children?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What if the maintenance order is ignored?"
+    },
+    {
+     "kind": "documents",
+     "q": "What proof of income does the court look at?"
+    }
+   ],
+   "related": [
+    "divorce",
+    "domestic_violence",
+    "senior"
+   ],
+   "help": [
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "custody",
+   "label": "Child custody",
+   "group": "Family",
+   "signals": [
+    "custody of child",
+    "child custody",
+    "visitation",
+    "guardianship",
+    "guardian",
+    "take my child"
+   ],
+   "anchors": [
+    "GWA:7",
+    "GWA:17",
+    "GWA:19",
+    "GWA:25",
+    "HMA:26",
+    "FCA:7"
+   ],
+   "starter": "How does a court decide who gets custody of a child?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "What does the court look at when deciding the welfare of the child?"
+    },
+    {
+     "kind": "process",
+     "q": "Can I get visitation while the case is running?"
+    },
+    {
+     "kind": "forum",
+     "q": "Which court hears a custody petition?"
+    },
+    {
+     "kind": "rights",
+     "q": "Does the child get a say?"
+    },
+    {
+     "kind": "process",
+     "q": "What if the other parent moves the child to another city?"
+    }
+   ],
+   "related": [
+    "divorce",
+    "maintenance",
+    "adoption"
+   ],
+   "help": [
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "domestic_violence",
+   "label": "Domestic violence",
+   "group": "Family",
+   "signals": [
+    "domestic violence",
+    "husband beats",
+    "husband hits",
+    "abusive husband",
+    "in-laws harass",
+    "cruelty",
+    "dowry harassment",
+    "498a",
+    "dowry",
+    "torture by in laws",
+    "husband is beating",
+    "husband is hitting",
+    "husband is violent",
+    "husband beat",
+    "husband hit",
+    "husband hurts",
+    "scared of my husband",
+    "afraid of my husband",
+    "partner is violent",
+    "partner hits",
+    "father beats my mother",
+    "abused by my husband",
+    "violent at home"
+   ],
+   "anchors": [
+    "DV:3",
+    "DV:12",
+    "DV:17",
+    "DV:18",
+    "DV:19",
+    "DV:20",
+    "DV:23",
+    "DV:31",
+    "BNS:85",
+    "BNS:86",
+    "BNS:80",
+    "DPA:3",
+    "DPA:4"
+   ],
+   "starter": "My husband is violent. What protection can I get, and how quickly?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "How do I apply for a protection order?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can I be thrown out of my husband's home?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How fast can a magistrate pass an interim order?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What happens if he breaks a protection order?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can I file under the Domestic Violence Act and make a police complaint too?"
+    }
+   ],
+   "related": [
+    "maintenance",
+    "divorce",
+    "threats"
+   ],
+   "help": [
+    "women",
+    "emergency",
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "marriage",
+   "label": "Marriage and registration",
+   "group": "Family",
+   "signals": [
+    "court marriage",
+    "register marriage",
+    "marriage registration",
+    "inter-caste marriage",
+    "interfaith marriage",
+    "inter faith",
+    "special marriage act",
+    "love marriage"
+   ],
+   "anchors": [
+    "SMA:4",
+    "SMA:5",
+    "SMA:15",
+    "SMA:7",
+    "SMA:8",
+    "HMA:5",
+    "HMA:7",
+    "HMA:8"
+   ],
+   "starter": "How do we get a court marriage under the Special Marriage Act?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How long is the notice period for a court marriage?"
+    },
+    {
+     "kind": "documents",
+     "q": "What documents and witnesses do we need?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can our families object to a court marriage?"
+    },
+    {
+     "kind": "process",
+     "q": "Can we register a marriage that has already taken place?"
+    },
+    {
+     "kind": "rights",
+     "q": "What can we do if our families threaten us?"
+    }
+   ],
+   "related": [
+    "divorce",
+    "threats",
+    "constitution"
+   ],
+   "help": []
+  },
+  {
+   "id": "will",
+   "label": "Wills",
+   "group": "Family",
+   "signals": [
+    "make a will",
+    "write a will",
+    "will be valid",
+    "will valid",
+    "registered will",
+    "probate",
+    "witness a will",
+    "executor",
+    "testament"
+   ],
+   "anchors": [
+    "ISA:59",
+    "ISA:63",
+    "ISA:74",
+    "ISA:57",
+    "ISA:276",
+    "ISA:278",
+    "HSA:30",
+    "REGISTRATION:18"
+   ],
+   "starter": "How do I write a valid will?",
+   "follow_ups": [
+    {
+     "kind": "documents",
+     "q": "How many witnesses does a will need, and who should they be?"
+    },
+    {
+     "kind": "process",
+     "q": "Does a will have to be registered?"
+    },
+    {
+     "kind": "process",
+     "q": "When is probate needed?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can I leave everything to one person?"
+    },
+    {
+     "kind": "remedy",
+     "q": "How can a will be challenged?"
+    }
+   ],
+   "related": [
+    "inheritance",
+    "property_sale",
+    "senior"
+   ],
+   "help": []
+  },
+  {
+   "id": "inheritance",
+   "label": "Inheritance",
+   "group": "Family",
+   "signals": [
+    "inherit",
+    "inheritance",
+    "ancestral property",
+    "share in property",
+    "father died",
+    "died without a will",
+    "legal heir",
+    "succession certificate",
+    "daughter share",
+    "coparcenary",
+    "legal heirs"
+   ],
+   "anchors": [
+    "HSA:6",
+    "HSA:8",
+    "HSA:9",
+    "HSA:10",
+    "HSA:14",
+    "HSA:15",
+    "HSA:16",
+    "ISA:372"
+   ],
+   "starter": "My father died without a will. Who inherits the property?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "Do daughters have an equal share in ancestral property?"
+    },
+    {
+     "kind": "documents",
+     "q": "What is a succession certificate, and when do I need one?"
+    },
+    {
+     "kind": "process",
+     "q": "How do we divide inherited property between siblings?"
+    },
+    {
+     "kind": "rights",
+     "q": "How is a woman's own property inherited?"
+    },
+    {
+     "kind": "forum",
+     "q": "Where do I file a partition suit?"
+    }
+   ],
+   "related": [
+    "will",
+    "property_sale",
+    "custody"
+   ],
+   "help": [
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "adoption",
+   "label": "Adoption and surrogacy",
+   "group": "Family",
+   "signals": [
+    "adopt a child",
+    "adoption",
+    "adopt",
+    "surrogacy",
+    "surrogate",
+    "ivf"
+   ],
+   "anchors": [
+    "JJ:56",
+    "JJ:57",
+    "JJ:58",
+    "HAMA:7",
+    "HAMA:8",
+    "HAMA:10",
+    "HAMA:11",
+    "SURROGACY_2021:4",
+    "ART_2021:21"
+   ],
+   "starter": "How do I legally adopt a child in India?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "Can a single person adopt?"
+    },
+    {
+     "kind": "documents",
+     "q": "Who is eligible to be an adoptive parent?"
+    },
+    {
+     "kind": "process",
+     "q": "What is the difference between adoption under the JJ Act and Hindu law?"
+    },
+    {
+     "kind": "rights",
+     "q": "Who can use surrogacy in India?"
+    },
+    {
+     "kind": "rights",
+     "q": "Does an adopted child inherit like a biological child?"
+    }
+   ],
+   "related": [
+    "custody",
+    "inheritance"
+   ],
+   "help": []
+  },
+  {
+   "id": "senior",
+   "label": "Senior citizens",
+   "group": "Family",
+   "signals": [
+    "senior citizen",
+    "old parents",
+    "elderly parents",
+    "neglected parents",
+    "gift deed son",
+    "son threw me out",
+    "children not caring",
+    "aged parents"
+   ],
+   "anchors": [
+    "MWPSC:4",
+    "MWPSC:5",
+    "MWPSC:9",
+    "MWPSC:23",
+    "MWPSC:24",
+    "HAMA:20",
+    "BNSS:144"
+   ],
+   "starter": "My children took my house and do not look after me. Can I get it back?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "How do I apply to the maintenance tribunal?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Can a gift deed to a child be cancelled?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How long does the maintenance tribunal take?"
+    },
+    {
+     "kind": "cost",
+     "q": "Do I need a lawyer before the tribunal?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Is abandoning an elderly parent a crime?"
+    }
+   ],
+   "related": [
+    "maintenance",
+    "will",
+    "inheritance"
+   ],
+   "help": [
+    "elder",
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "tenancy",
+   "label": "Rent and eviction",
+   "group": "Property and housing",
+   "signals": [
+    "landlord",
+    "tenant",
+    "evict",
+    "eviction",
+    "rent agreement",
+    "security deposit",
+    "rental deposit",
+    "vacate",
+    "lease",
+    "deposit back",
+    "house rent"
+   ],
+   "anchors": [
+    "TPA:105",
+    "TPA:106",
+    "TPA:107",
+    "TPA:108",
+    "TPA:111",
+    "TPA:114",
+    "REGISTRATION:17",
+    "REGISTRATION:49",
+    "SRA:6"
+   ],
+   "starter": "My landlord will not return my security deposit. What can I do?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How much notice must a landlord give to end a tenancy?"
+    },
+    {
+     "kind": "documents",
+     "q": "Does an 11-month rent agreement need to be registered?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can a landlord cut off water or electricity to force me out?"
+    },
+    {
+     "kind": "forum",
+     "q": "Which court or authority handles rent disputes?"
+    },
+    {
+     "kind": "rights",
+     "q": "Who pays for repairs, the landlord or the tenant?"
+    }
+   ],
+   "related": [
+    "property_sale",
+    "contract",
+    "builder"
+   ],
+   "help": []
+  },
+  {
+   "id": "builder",
+   "label": "Delayed flat or builder dispute",
+   "group": "Property and housing",
+   "signals": [
+    "builder",
+    "possession delay",
+    "delayed possession",
+    "flat not delivered",
+    "rera",
+    "under construction",
+    "promoter",
+    "carpet area"
+   ],
+   "anchors": [
+    "RERA:18",
+    "RERA:19",
+    "RERA:11",
+    "RERA:12",
+    "RERA:13",
+    "RERA:14",
+    "RERA:31",
+    "RERA:71",
+    "RERA:40"
+   ],
+   "starter": "My builder has delayed handing over my flat. Can I get a refund?",
+   "follow_ups": [
+    {
+     "kind": "remedy",
+     "q": "Can I claim interest and still keep the flat?"
+    },
+    {
+     "kind": "forum",
+     "q": "How do I file a RERA complaint?"
+    },
+    {
+     "kind": "rights",
+     "q": "How much can a builder take before a registered agreement?"
+    },
+    {
+     "kind": "rights",
+     "q": "What if the builder changes the approved plan?"
+    },
+    {
+     "kind": "process",
+     "q": "How is a RERA order enforced if the builder does not pay?"
+    }
+   ],
+   "related": [
+    "consumer",
+    "property_sale",
+    "tenancy"
+   ],
+   "help": []
+  },
+  {
+   "id": "property_sale",
+   "label": "Buying or selling property",
+   "group": "Property and housing",
+   "signals": [
+    "buy a flat",
+    "buying property",
+    "sale deed",
+    "sell property",
+    "register property",
+    "stamp duty",
+    "encumbrance",
+    "agreement to sell",
+    "property registration",
+    "title",
+    "power of attorney sale"
+   ],
+   "anchors": [
+    "TPA:54",
+    "TPA:55",
+    "TPA:53A",
+    "TPA:52",
+    "REGISTRATION:17",
+    "REGISTRATION:23",
+    "REGISTRATION:49",
+    "SRA:10"
+   ],
+   "starter": "What should I check before buying a property?",
+   "follow_ups": [
+    {
+     "kind": "documents",
+     "q": "Which documents must be registered for a property sale?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How soon after signing must a sale deed be registered?"
+    },
+    {
+     "kind": "rights",
+     "q": "Does an agreement to sell make me the owner?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What if the seller backs out after taking a deposit?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can I buy property that is under litigation?"
+    }
+   ],
+   "related": [
+    "tenancy",
+    "builder",
+    "inheritance"
+   ],
+   "help": []
+  },
+  {
+   "id": "neighbour",
+   "label": "Neighbour or land dispute",
+   "group": "Property and housing",
+   "signals": [
+    "neighbour",
+    "neighbor",
+    "encroachment",
+    "boundary",
+    "encroached",
+    "illegal construction",
+    "right of way",
+    "nuisance",
+    "trespass",
+    "land grabbing",
+    "dispossessed"
+   ],
+   "anchors": [
+    "SRA:6",
+    "SRA:38",
+    "SRA:39",
+    "EASEMENTS:13",
+    "EASEMENTS:15",
+    "BNS:329",
+    "BNSS:163",
+    "BNSS:152",
+    "CPC:9"
+   ],
+   "starter": "My neighbour has encroached on my land. How do I stop it?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How quickly must I act if I was thrown off my land?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Can I get a court order to stop construction?"
+    },
+    {
+     "kind": "forum",
+     "q": "Is this a police matter or a civil case?"
+    },
+    {
+     "kind": "rights",
+     "q": "When does a path over someone's land become a legal right?"
+    },
+    {
+     "kind": "documents",
+     "q": "What proof of ownership and boundary do I need?"
+    }
+   ],
+   "related": [
+    "property_sale",
+    "tenancy",
+    "threats"
+   ],
+   "help": []
+  },
+  {
+   "id": "salary",
+   "label": "Unpaid salary",
+   "group": "Work",
+   "signals": [
+    "salary not paid",
+    "unpaid salary",
+    "unpaid wages",
+    "employer not paying",
+    "full and final",
+    "final settlement",
+    "withheld salary",
+    "salary delayed",
+    "wages",
+    "minimum wage",
+    "overtime"
+   ],
+   "anchors": [
+    "COW:17",
+    "COW:18",
+    "COW:43",
+    "COW:45",
+    "COW:5",
+    "COW:9",
+    "COW:13",
+    "OSH:27"
+   ],
+   "starter": "My employer has not paid my last salary. What can I do?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How soon after I resign must I be paid?"
+    },
+    {
+     "kind": "forum",
+     "q": "Where do I file a claim for unpaid wages?"
+    },
+    {
+     "kind": "rights",
+     "q": "What can an employer legally deduct from my salary?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How long do I have to claim unpaid wages?"
+    },
+    {
+     "kind": "rights",
+     "q": "Am I owed double pay for overtime?"
+    }
+   ],
+   "related": [
+    "termination",
+    "gratuity",
+    "posh"
+   ],
+   "help": [
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "termination",
+   "label": "Fired or laid off",
+   "group": "Work",
+   "signals": [
+    "fired",
+    "terminated",
+    "termination",
+    "laid off",
+    "layoff",
+    "retrenched",
+    "retrenchment",
+    "forced to resign",
+    "notice period",
+    "resign",
+    "wrongful dismissal",
+    "employment bond",
+    "non-compete"
+   ],
+   "anchors": [
+    "IRC:70",
+    "IRC:79",
+    "IRC:53",
+    "IRC:4",
+    "IRC:2",
+    "COW:17",
+    "ICA:27",
+    "ICA:74"
+   ],
+   "starter": "I was fired without notice. What are my rights?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "Am I a \"worker\" under the new Industrial Relations Code?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What compensation is due on retrenchment?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How long do I have to challenge a termination?"
+    },
+    {
+     "kind": "rights",
+     "q": "Is my employment bond or non-compete enforceable?"
+    },
+    {
+     "kind": "forum",
+     "q": "Where do I raise a dispute about my dismissal?"
+    }
+   ],
+   "related": [
+    "salary",
+    "gratuity",
+    "posh"
+   ],
+   "help": [
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "gratuity",
+   "label": "Gratuity, PF and maternity",
+   "group": "Work",
+   "signals": [
+    "gratuity",
+    "provident fund",
+    "pf withdrawal",
+    "epf",
+    "maternity leave",
+    "maternity benefit",
+    "esic",
+    "pf not deposited",
+    "gig worker",
+    "delivery partner"
+   ],
+   "anchors": [
+    "CSS:53",
+    "CSS:60",
+    "CSS:65",
+    "CSS:67",
+    "CSS:16",
+    "CSS:114",
+    "CSS:59"
+   ],
+   "starter": "Am I entitled to gratuity, and how is it calculated?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "Do fixed-term employees get gratuity before five years?"
+    },
+    {
+     "kind": "rights",
+     "q": "How many weeks of paid maternity leave do I get?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What if my employer does not deposit my PF?"
+    },
+    {
+     "kind": "rights",
+     "q": "What do the labour codes give gig and platform workers?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How soon must gratuity be paid after I leave?"
+    }
+   ],
+   "related": [
+    "salary",
+    "termination",
+    "posh"
+   ],
+   "help": []
+  },
+  {
+   "id": "posh",
+   "label": "Sexual harassment at work",
+   "group": "Work",
+   "signals": [
+    "sexual harassment",
+    "harassed at work",
+    "boss harass",
+    "inappropriate touch",
+    "posh",
+    "internal committee",
+    "workplace harassment",
+    "colleague touches",
+    "manager makes comments"
+   ],
+   "anchors": [
+    "POSH:2",
+    "POSH:3",
+    "POSH:4",
+    "POSH:6",
+    "POSH:9",
+    "POSH:11",
+    "POSH:13",
+    "POSH:16",
+    "POSH:19",
+    "POSH:12",
+    "BNS:75"
+   ],
+   "starter": "A colleague is sexually harassing me at work. How do I complain?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How long after the incident can I complain?"
+    },
+    {
+     "kind": "process",
+     "q": "What if my company has no internal committee?"
+    },
+    {
+     "kind": "rights",
+     "q": "Will my complaint stay confidential?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Can I get leave or a transfer while the inquiry runs?"
+    },
+    {
+     "kind": "process",
+     "q": "Can I also file a police complaint?"
+    }
+   ],
+   "related": [
+    "termination",
+    "threats",
+    "online_abuse"
+   ],
+   "help": [
+    "women"
+   ]
+  },
+  {
+   "id": "rti",
+   "label": "Right to information",
+   "group": "Rights and government",
+   "signals": [
+    "rti",
+    "right to information",
+    "information from government",
+    "government office not replying",
+    "file an rti"
+   ],
+   "anchors": [
+    "RTI:3",
+    "RTI:6",
+    "RTI:7",
+    "RTI:8",
+    "RTI:19",
+    "RTI:20",
+    "RTI:11"
+   ],
+   "starter": "How do I file an RTI application?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How long does the office have to reply to an RTI?"
+    },
+    {
+     "kind": "process",
+     "q": "What do I do if my RTI is refused or ignored?"
+    },
+    {
+     "kind": "rights",
+     "q": "What information can the government refuse to give?"
+    },
+    {
+     "kind": "cost",
+     "q": "What does an RTI application cost?"
+    },
+    {
+     "kind": "rights",
+     "q": "Did the data protection law change what personal information RTI covers?"
+    }
+   ],
+   "related": [
+    "constitution",
+    "legal_aid",
+    "education"
+   ],
+   "help": [
+    "rti"
+   ]
+  },
+  {
+   "id": "legal_aid",
+   "label": "Free legal aid",
+   "group": "Rights and government",
+   "signals": [
+    "free lawyer",
+    "legal aid",
+    "cannot afford a lawyer",
+    "cant afford lawyer",
+    "free legal",
+    "lok adalat",
+    "nalsa"
+   ],
+   "anchors": [
+    "LSAA:12",
+    "LSAA:13",
+    "LSAA:19",
+    "LSAA:20",
+    "LSAA:22C",
+    "COI:39A"
+   ],
+   "starter": "Can I get a free lawyer?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "Who qualifies for free legal aid?"
+    },
+    {
+     "kind": "process",
+     "q": "How do I apply for a legal aid lawyer?"
+    },
+    {
+     "kind": "process",
+     "q": "What is a Lok Adalat, and can it settle my case?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can I appeal a Lok Adalat award?"
+    },
+    {
+     "kind": "process",
+     "q": "How does mediation before filing a case work?"
+    }
+   ],
+   "related": [
+    "constitution",
+    "rti",
+    "arrest"
+   ],
+   "help": [
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "constitution",
+   "label": "Fundamental rights",
+   "group": "Rights and government",
+   "signals": [
+    "fundamental rights",
+    "my rights",
+    "article 21",
+    "article 14",
+    "writ",
+    "habeas corpus",
+    "constitution",
+    "pil",
+    "public interest litigation",
+    "equality"
+   ],
+   "anchors": [
+    "COI:14",
+    "COI:19",
+    "COI:21",
+    "COI:32",
+    "COI:226",
+    "COI:15",
+    "COI:16"
+   ],
+   "starter": "Which fundamental rights do I have against the government?",
+   "follow_ups": [
+    {
+     "kind": "forum",
+     "q": "When do I go to the High Court instead of the Supreme Court?"
+    },
+    {
+     "kind": "process",
+     "q": "What is a writ petition?"
+    },
+    {
+     "kind": "rights",
+     "q": "What limits can the state put on free speech?"
+    },
+    {
+     "kind": "rights",
+     "q": "Is privacy a fundamental right?"
+    },
+    {
+     "kind": "rights",
+     "q": "What protection do I have against discrimination?"
+    }
+   ],
+   "related": [
+    "speech",
+    "rti",
+    "arrest"
+   ],
+   "help": []
+  },
+  {
+   "id": "speech",
+   "label": "Protest and free speech",
+   "group": "Rights and government",
+   "signals": [
+    "protest",
+    "free speech",
+    "freedom of speech",
+    "section 144",
+    "rally",
+    "sedition",
+    "social media post arrested",
+    "prohibitory order"
+   ],
+   "anchors": [
+    "COI:19",
+    "BNS:152",
+    "BNS:189",
+    "BNS:196",
+    "BNSS:163"
+   ],
+   "starter": "Can I be arrested for a social media post?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "What are the legal limits on free speech in India?"
+    },
+    {
+     "kind": "rights",
+     "q": "What replaced section 144 prohibitory orders?"
+    },
+    {
+     "kind": "rights",
+     "q": "Do I need permission to hold a protest?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Is sedition still a crime?"
+    },
+    {
+     "kind": "process",
+     "q": "Can the government order a post to be taken down?"
+    }
+   ],
+   "related": [
+    "constitution",
+    "arrest",
+    "defamation"
+   ],
+   "help": []
+  },
+  {
+   "id": "education",
+   "label": "School admission and students",
+   "group": "Rights and government",
+   "signals": [
+    "school admission",
+    "capitation fee",
+    "rte",
+    "school denied",
+    "right to education",
+    "exam cheating",
+    "paper leak",
+    "school fees",
+    "corporal punishment"
+   ],
+   "anchors": [
+    "RTE:3",
+    "RTE:12",
+    "RTE:13",
+    "RTE:16",
+    "RTE:17",
+    "COI:21A",
+    "PUB_EXAM_2024:3",
+    "PUB_EXAM_2024:10"
+   ],
+   "starter": "Can a private school refuse admission under the RTE quota?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "Which children qualify for the 25 percent seats?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can a school charge a capitation fee or test my child?"
+    },
+    {
+     "kind": "process",
+     "q": "Who do I complain to about a school?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can a school hold my child back a year?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What is the punishment for leaking an exam paper?"
+    }
+   ],
+   "related": [
+    "juvenile",
+    "rti",
+    "consumer"
+   ],
+   "help": [
+    "child"
+   ]
+  },
+  {
+   "id": "disability",
+   "label": "Disability rights",
+   "group": "Rights and government",
+   "signals": [
+    "disability",
+    "disabled",
+    "disability certificate",
+    "wheelchair",
+    "differently abled",
+    "mental illness",
+    "mental health rights"
+   ],
+   "anchors": [
+    "RPWDA:3",
+    "RPWDA:20",
+    "RPWDA:34",
+    "RPWDA:58",
+    "MHA:18",
+    "MHA:23"
+   ],
+   "starter": "What rights do people with disabilities have at work?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "How do I get a disability certificate?"
+    },
+    {
+     "kind": "rights",
+     "q": "What reservation is there in government jobs?"
+    },
+    {
+     "kind": "rights",
+     "q": "Must a building or website be accessible?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can treatment for a mental illness be kept confidential?"
+    },
+    {
+     "kind": "forum",
+     "q": "Where do I complain about disability discrimination?"
+    }
+   ],
+   "related": [
+    "education",
+    "termination",
+    "constitution"
+   ],
+   "help": []
+  },
+  {
+   "id": "start_business",
+   "label": "Starting a business",
+   "group": "Business and online",
+   "signals": [
+    "start a business",
+    "register a company",
+    "private limited",
+    "llp",
+    "startup",
+    "partnership firm",
+    "proprietorship",
+    "gst registration",
+    "incorporate"
+   ],
+   "anchors": [
+    "CA:3",
+    "CA:7",
+    "CA:10A",
+    "LLP:3",
+    "LLP:11",
+    "CGST:22",
+    "CGST:23",
+    "IPA:4",
+    "MSMED:7",
+    "MSMED:8"
+   ],
+   "starter": "Should I register an LLP or a private limited company?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "What are the steps to incorporate a private limited company?"
+    },
+    {
+     "kind": "rights",
+     "q": "When do I have to register for GST?"
+    },
+    {
+     "kind": "rights",
+     "q": "Am I personally liable for an LLP's debts?"
+    },
+    {
+     "kind": "process",
+     "q": "What does MSME registration get me?"
+    },
+    {
+     "kind": "documents",
+     "q": "What should a founders' agreement cover?"
+    }
+   ],
+   "related": [
+    "trademark",
+    "contract",
+    "tax"
+   ],
+   "help": []
+  },
+  {
+   "id": "trademark",
+   "label": "Brand, copyright and patents",
+   "group": "Business and online",
+   "signals": [
+    "trademark",
+    "trade mark",
+    "brand name",
+    "logo copied",
+    "copyright",
+    "copied my work",
+    "patent",
+    "plagiarised",
+    "my invention",
+    "copied my content"
+   ],
+   "anchors": [
+    "TRADEMARKS:9",
+    "TRADEMARKS:11",
+    "TRADEMARKS:18",
+    "TRADEMARKS:25",
+    "TRADEMARKS:28",
+    "TRADEMARKS:29",
+    "TRADEMARKS:135",
+    "COPYRIGHT:13",
+    "COPYRIGHT:17",
+    "COPYRIGHT:51",
+    "COPYRIGHT:52",
+    "COPYRIGHT:55",
+    "PATENTS:3",
+    "PATENTS:53"
+   ],
+   "starter": "Someone is using my brand name. How do I stop them?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "How do I register a trademark?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How long does a trademark last?"
+    },
+    {
+     "kind": "rights",
+     "q": "Do I own the copyright in work I made for a client?"
+    },
+    {
+     "kind": "rights",
+     "q": "What counts as fair dealing under copyright law?"
+    },
+    {
+     "kind": "rights",
+     "q": "What cannot be patented in India?"
+    }
+   ],
+   "related": [
+    "start_business",
+    "contract"
+   ],
+   "help": []
+  },
+  {
+   "id": "contract",
+   "label": "Contracts",
+   "group": "Business and online",
+   "signals": [
+    "contract",
+    "breach of contract",
+    "agreement broken",
+    "penalty clause",
+    "freelance contract",
+    "client not paying",
+    "arbitration clause",
+    "void agreement"
+   ],
+   "anchors": [
+    "ICA:10",
+    "ICA:23",
+    "ICA:27",
+    "ICA:73",
+    "ICA:74",
+    "ICA:56",
+    "SRA:10",
+    "SRA:14",
+    "SRA:20",
+    "ACA:7",
+    "ACA:8",
+    "ACA:11"
+   ],
+   "starter": "The other side broke our contract. What can I claim?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "Is a verbal or WhatsApp agreement binding?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Can I force the other side to perform the contract?"
+    },
+    {
+     "kind": "rights",
+     "q": "Is the penalty clause in my contract enforceable?"
+    },
+    {
+     "kind": "forum",
+     "q": "What happens if the contract has an arbitration clause?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How long do I have to sue for breach of contract?"
+    }
+   ],
+   "related": [
+    "money_recovery",
+    "start_business",
+    "cheque"
+   ],
+   "help": []
+  },
+  {
+   "id": "data_privacy",
+   "label": "Data privacy",
+   "group": "Business and online",
+   "signals": [
+    "data privacy",
+    "personal data",
+    "data breach",
+    "dpdp",
+    "company sharing my data",
+    "delete my data",
+    "spam calls",
+    "leaked my data",
+    "aadhaar misuse"
+   ],
+   "anchors": [
+    "DPDPA:5",
+    "DPDPA:6",
+    "DPDPA:8",
+    "DPDPA:11",
+    "DPDPA:12",
+    "DPDPA:13",
+    "DPDPA:27",
+    "DPDPA:33",
+    "IT_ACT:43A",
+    "IT_ACT:72"
+   ],
+   "starter": "Can I make a company delete my personal data?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "Which parts of the data protection law are in force today?"
+    },
+    {
+     "kind": "process",
+     "q": "How do I complain about a data breach?"
+    },
+    {
+     "kind": "rights",
+     "q": "What must a company tell me before collecting my data?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What penalties can a company face?"
+    },
+    {
+     "kind": "rights",
+     "q": "What are my rights over my children's data?"
+    }
+   ],
+   "related": [
+    "fraud",
+    "online_abuse",
+    "rti"
+   ],
+   "help": []
+  },
+  {
+   "id": "tax",
+   "label": "Income tax and GST",
+   "group": "Business and online",
+   "signals": [
+    "income tax",
+    "tax return",
+    "itr",
+    "tax notice",
+    "gst notice",
+    "tds",
+    "old tax regime",
+    "new tax regime",
+    "tax refund",
+    "file my taxes"
+   ],
+   "anchors": [
+    "ITA:263",
+    "ITA:19",
+    "ITA:202",
+    "ITA:399",
+    "ITA:432",
+    "CGST:73",
+    "CGST:74A",
+    "CGST:107",
+    "CGST:122"
+   ],
+   "starter": "How does the new Income-tax Act affect my tax return?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "When is my income tax return due?"
+    },
+    {
+     "kind": "rights",
+     "q": "What deductions do I get on my salary?"
+    },
+    {
+     "kind": "process",
+     "q": "I got a tax notice. What do I do?"
+    },
+    {
+     "kind": "rights",
+     "q": "Is the new tax regime the default?"
+    },
+    {
+     "kind": "forum",
+     "q": "How do I appeal a GST order?"
+    }
+   ],
+   "related": [
+    "start_business",
+    "salary"
+   ],
+   "help": []
+  },
+  {
+   "id": "gaming",
+   "label": "Online gaming",
+   "group": "Business and online",
+   "signals": [
+    "online gaming",
+    "online betting",
+    "rummy app",
+    "fantasy sports",
+    "betting app",
+    "real money game"
+   ],
+   "anchors": [
+    "ONLINE_GAMING_2025:5",
+    "ONLINE_GAMING_2025:6",
+    "ONLINE_GAMING_2025:7",
+    "ONLINE_GAMING_2025:9",
+    "ONLINE_GAMING_2025:2"
+   ],
+   "starter": "Are real money gaming apps legal now?",
+   "follow_ups": [
+    {
+     "kind": "rights",
+     "q": "What counts as an online money game?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What is the penalty for running or promoting one?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can a player be punished?"
+    },
+    {
+     "kind": "process",
+     "q": "How do I recover a balance stuck in a gaming app?"
+    },
+    {
+     "kind": "rights",
+     "q": "Are esports and casual games treated differently?"
+    }
+   ],
+   "related": [
+    "fraud",
+    "consumer"
+   ],
+   "help": []
+  },
+  {
+   "id": "debt",
+   "label": "Insolvency and loan recovery",
+   "group": "Money and consumer",
+   "signals": [
+    "loan default",
+    "recovery agent",
+    "bankruptcy",
+    "insolvency",
+    "cannot repay loan",
+    "emi missed",
+    "sarfaesi",
+    "bank seize house",
+    "recovery agents harass",
+    "credit card debt"
+   ],
+   "anchors": [
+    "SARFAESI:13",
+    "SARFAESI:17",
+    "IBC:94",
+    "IBC:95",
+    "IBC:7",
+    "IBC:9",
+    "RDBA:19",
+    "BNS:351"
+   ],
+   "starter": "I cannot repay my loan. What can the bank do?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How much notice must a bank give before taking my house?"
+    },
+    {
+     "kind": "rights",
+     "q": "What can recovery agents not do?"
+    },
+    {
+     "kind": "forum",
+     "q": "Where do I challenge a bank's possession notice?"
+    },
+    {
+     "kind": "process",
+     "q": "Can an individual file for insolvency?"
+    },
+    {
+     "kind": "rights",
+     "q": "Is loan default a crime?"
+    }
+   ],
+   "related": [
+    "cheque",
+    "threats",
+    "money_recovery"
+   ],
+   "help": []
+  }
+ ]
+}

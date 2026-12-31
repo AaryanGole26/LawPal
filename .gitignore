@@ -1,7 +1,6 @@
 node_modules
 node_modules/
 .env
-supabase.js
 venv/
 pdfs
 .venv
@@ -13,3 +12,6 @@ __pycache__/
 .pytest_cache/
 dist/
 *.sqlite3
+.index/
+.data/
+*.sqlite3-journal
