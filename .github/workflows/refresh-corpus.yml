@@ -1,0 +1,42 @@
+# Optional. The running server updates itself (Server/updater.py). This brings the copy
+# in the repository up to date as well, as a pull request. Start it by hand.
+name: Refresh the law
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: corpus/refresh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r Server/requirements.txt -r Server/requirements-dev.txt
+      - name: Fetch and check the new text
+        working-directory: Server
+        run: |
+          set -o pipefail
+          python corpus/refresh.py | tee "$RUNNER_TEMP/report.txt"
+      - name: Test against it
+        working-directory: Server
+        run: python -m pytest tests -q
+      - name: Open a pull request
+        run: |
+          if git diff --quiet; then echo "Nothing changed."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git commit -am "Refresh statute text"
+          git push --force origin "$BRANCH"
+          { echo "Review each changed section against India Code before merging."; echo; echo '```'; head -c 50000 "$RUNNER_TEMP/report.txt"; echo '```'; } > "$RUNNER_TEMP/body.md"
+          gh pr view "$BRANCH" --json state --jq .state 2>/dev/null | grep -q OPEN \
+            && gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/body.md" \
+            || gh pr create --title "Refresh statute text" --body-file "$RUNNER_TEMP/body.md" --head "$BRANCH"

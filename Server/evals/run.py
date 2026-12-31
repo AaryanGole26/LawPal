@@ -1,0 +1,47 @@
+"""Score retrieval on evals/retrieval.jsonl.
+
+    python evals/run.py            # summary
+    python evals/run.py --misses   # and list the questions that failed
+
+A question is a hit at k if any acceptable section is in the first k results.
+Tune against "dev" only. "test" is its held-out half. "hard" is story-like phrasing that
+search alone handles poorly; the planner in llm.py exists to close that gap, and this
+script does not call it.
+"""
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+import retrieval  # noqa: E402
+
+
+def load():
+    lines = (Path(__file__).resolve().parent / "retrieval.jsonl").read_text(encoding="utf-8").splitlines()
+    return [json.loads(line) for line in lines if line.strip()]
+
+
+def score(cases, search=retrieval.search):
+    at1 = at6 = reciprocal = 0
+    misses = []
+    for case in cases:
+        got = [f"{s['act']}:{s['n']}" for s in search(case["q"], limit=6)["sections"]]
+        rank = next((i for i, ref in enumerate(got) if ref in case["any"]), None)
+        if rank is None:
+            misses.append((case, got))
+            continue
+        at6 += 1
+        at1 += rank == 0
+        reciprocal += 1 / (rank + 1)
+    n = len(cases)
+    return {"n": n, "hit@1": at1 / n, "hit@6": at6 / n, "mrr": reciprocal / n}, misses
+
+
+if __name__ == "__main__":
+    for split in ("dev", "test", "hard"):
+        result, missed = score([c for c in load() if c["split"] == split])
+        print(f"{split:5} n={result['n']}  hit@1 {result['hit@1']:.0%}  hit@6 {result['hit@6']:.0%}  MRR {result['mrr']:.2f}")
+        if "--misses" in sys.argv:
+            for case, got in missed:
+                print(f"   {case['q']}\n      wanted {' '.join(case['any'])}, got {' '.join(got)}")

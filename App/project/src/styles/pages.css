@@ -1,0 +1,621 @@
+/* Home: the converter ------------------------------------------------------ */
+.hero {
+  padding: clamp(1rem, 3vw, 2.5rem) var(--gutter) clamp(2.5rem, 5vw, 4rem);
+  background: var(--cloth);
+  color: var(--on-cloth);
+}
+.hero :focus-visible {
+  outline-color: var(--on-cloth);
+}
+
+.converter__line {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: end;
+  column-gap: clamp(0.8rem, 3vw, 2.8rem);
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+.converter__side {
+  display: grid;
+  justify-items: start;
+}
+.converter__code {
+  display: flex;
+  align-items: center;
+  min-height: 2.4rem;
+}
+.converter__code,
+.converter__code select {
+  font-size: clamp(1.05rem, 0.9rem + 0.6vw, 1.4rem);
+  font-weight: 600;
+  font-stretch: 100%;
+}
+.converter__code select {
+  field-sizing: content;
+  margin-left: -0.45rem;
+  padding: 0.1rem 0.2rem;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.converter__code option {
+  background: var(--sheet);
+  color: var(--ink);
+}
+.converter__number {
+  height: 0.96em;
+  font-size: clamp(4.6rem, 19vw, 19rem);
+  font-weight: 700;
+  font-stretch: 75%;
+  /* The face sits high in its line box; this puts the figures on the rule. */
+  line-height: 1.04;
+  letter-spacing: -0.012em;
+  white-space: nowrap;
+}
+.converter__number--old {
+  display: block;
+  /* Wide enough for three digits; "498A" and "354D" get room from field-sizing. */
+  /* Inputs centre their text a little higher than a span does. */
+  position: relative;
+  top: 0.036em;
+  width: 2em;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-shadow: 0 3px 0 var(--on-cloth-soft);
+  border-radius: 0;
+  background: transparent;
+  color: var(--on-cloth-soft);
+  outline: none;
+}
+@supports (field-sizing: content) {
+  .converter__number--old {
+    width: auto;
+    min-width: 0.9em;
+    max-width: 2.4em;
+    field-sizing: content;
+  }
+}
+.converter__number--old:focus {
+  box-shadow: 0 6px 0 var(--on-cloth);
+  color: var(--on-cloth);
+}
+.converter__number--new {
+  animation: settle 380ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.converter__number--gone {
+  font-size: clamp(2.8rem, 11vw, 11rem);
+}
+/* The figures arrive wide and pull themselves in. */
+@keyframes settle {
+  from {
+    font-stretch: 125%;
+    opacity: 0.2;
+  }
+}
+.converter__is {
+  padding-bottom: clamp(0.4rem, 1.6vw, 1.5rem);
+  font-size: clamp(1.2rem, 2.6vw, 2.4rem);
+  font-weight: 500;
+  font-stretch: 85%;
+}
+.converter__detail {
+  display: grid;
+  gap: 0.6rem;
+  min-height: 6.6rem;
+  max-width: 46rem;
+  margin-top: 1.6rem;
+}
+.hero a {
+  color: inherit;
+}
+.converter__try button {
+  margin: 0 0.15rem;
+  padding: 0.1rem 0.3rem;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.converter__try button[aria-pressed="true"] {
+  text-decoration-thickness: 3px;
+}
+
+.hero__ask {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  align-items: end;
+  gap: 1.5rem var(--gutter);
+  margin-top: clamp(1.6rem, 4vw, 3rem);
+}
+.hero__ask p {
+  max-width: 34rem;
+}
+
+@media (max-width: 760px) {
+  .converter__line {
+    grid-template-columns: 1fr;
+    row-gap: 0.4rem;
+  }
+  .converter__is {
+    padding: 0;
+  }
+  .converter__number {
+    font-size: clamp(4.6rem, 29vw, 9rem);
+  }
+  .converter__number--gone {
+    font-size: clamp(3rem, 19vw, 6rem);
+  }
+  .converter__is {
+    margin-top: 0.7rem;
+  }
+  .converter__side + .converter__is + .converter__side .converter__code {
+    min-height: 0;
+  }
+  .hero__ask {
+    grid-template-columns: 1fr;
+  }
+  /* On a phone the question comes first; the background can wait. */
+  .hero__ask .ask {
+    order: -1;
+  }
+}
+
+/* The box people type into ------------------------------------------------- */
+.ask {
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.9rem 1rem 0.7rem;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: var(--sheet);
+  color: var(--ink);
+}
+.ask:focus-within {
+  border-color: var(--stamp);
+  box-shadow: 0 0 0 1px var(--stamp);
+}
+.ask textarea {
+  width: 100%;
+  max-height: 14rem;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  resize: none;
+  background: transparent;
+  font-size: 1.125rem;
+  line-height: 1.45;
+}
+.ask textarea::placeholder {
+  color: var(--ink-soft);
+  opacity: 1;
+}
+.ask__tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+.ask__voice {
+  display: flex;
+  align-items: center;
+  margin-left: -0.6rem;
+}
+.ask__voice select {
+  max-width: 7.5rem;
+  min-height: 2.4rem;
+  border: 0;
+  background: var(--sheet);
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+.ask__send {
+  margin-left: auto;
+}
+.ask :focus-visible:not(textarea) {
+  outline-color: var(--stamp);
+}
+.ask__problem {
+  color: var(--alert);
+  font-size: 0.95rem;
+}
+
+/* Home: index of problems -------------------------------------------------- */
+.index,
+.specimen,
+.recent {
+  padding: clamp(2.8rem, 6vw, 5rem) var(--gutter) 0;
+}
+.index__intro {
+  max-width: var(--measure);
+  margin-top: 0.6rem;
+}
+.index__modes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 2.8rem clamp(1.6rem, 4vw, 3.4rem);
+  margin-top: 2rem;
+}
+.index__mode {
+  border-top: 5px solid var(--cloth);
+}
+.index__mode h3 {
+  font-size: 1.45rem;
+  line-height: 1.2;
+}
+.index__mode h3 a {
+  display: inline-block;
+  padding-top: 0.8rem;
+}
+.index__mode > p {
+  margin-top: 0.4rem;
+  min-height: 3.1em;
+  color: var(--ink-soft);
+}
+.index__mode h4 {
+  margin-top: 1.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--ink);
+  font-size: 1.0625rem;
+}
+.index__mode li {
+  border-bottom: 1px solid var(--rule);
+}
+.index__mode button {
+  width: 100%;
+  padding: 0.6rem 0;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+.index__mode button:hover {
+  color: var(--stamp);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Home: example answer ------------------------------------------------------ */
+.specimen__intro {
+  max-width: var(--measure);
+  margin-top: 0.7rem;
+}
+.specimen__sheet {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  margin: 1.6rem 0 0;
+  background: var(--sheet);
+}
+.specimen__answer {
+  display: grid;
+  align-content: start;
+  gap: 0.9rem;
+  padding: clamp(1.2rem, 3vw, 2.2rem);
+}
+.specimen__answer p {
+  max-width: 36rem;
+}
+.specimen__question {
+  font-size: 1.35rem;
+  font-weight: 650;
+  font-stretch: 88%;
+  line-height: 1.25;
+}
+.specimen__answer sup {
+  margin-left: 0.15em;
+  color: var(--stamp);
+  font-weight: 650;
+}
+.specimen__margin {
+  display: grid;
+  align-content: start;
+  gap: 1.3rem;
+  padding: clamp(1.2rem, 3vw, 2.2rem);
+  border-left: 5px double var(--margin-rule);
+}
+.specimen figcaption {
+  grid-column: 1 / -1;
+  padding: 0.6rem clamp(1.2rem, 3vw, 2.2rem);
+  border-top: 1px solid var(--rule);
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+@media (max-width: 760px) {
+  .specimen__sheet {
+    grid-template-columns: 1fr;
+  }
+  .specimen__margin {
+    margin-left: 1.2rem;
+    padding: 0 1.2rem 1.4rem;
+  }
+}
+
+/* Home: recent changes ------------------------------------------------------ */
+.recent__list {
+  max-width: 54rem;
+  margin: 1.2rem 0;
+}
+.recent__list li {
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  gap: 0.2rem 1.5rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.recent__list time,
+.changes__when {
+  color: var(--ink-soft);
+}
+@media (max-width: 560px) {
+  .recent__list li {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Ordinary pages ------------------------------------------------------------- */
+.page {
+  max-width: 78rem;
+  margin: 0 auto;
+  min-height: 60vh;
+  padding: clamp(1.8rem, 4vw, 3.2rem) var(--gutter) 0;
+}
+.page--reading {
+  max-width: calc(48rem + 2 * var(--gutter));
+}
+.page--narrow {
+  max-width: calc(32rem + 2 * var(--gutter));
+}
+.page > * + * {
+  margin-top: 1.1rem;
+}
+.page > * + h2 {
+  margin-top: 2.6rem;
+}
+.page p,
+.page--reading ul:not(.notices) li {
+  max-width: var(--measure);
+}
+.page--reading > ul:not(.notices) {
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+.page--reading > ul:not(.notices) li + li,
+.steps li + li {
+  margin-top: 0.5rem;
+}
+.steps {
+  max-width: var(--measure);
+  padding-left: 1.4rem;
+  list-style: decimal;
+}
+.steps ::marker {
+  font-weight: 650;
+}
+.lead {
+  color: var(--ink-soft);
+  font-size: 1.15rem;
+}
+.crumbs {
+  font-size: 0.95rem;
+}
+.load {
+  padding: 1.4rem 0;
+}
+.load .button {
+  margin-top: 0.7rem;
+}
+
+.search {
+  display: grid;
+  gap: 0.3rem;
+  max-width: var(--measure);
+  font-weight: 600;
+}
+.search input,
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  min-height: 2.9rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--ink-soft);
+  border-radius: 3px;
+  background: var(--sheet);
+  font-weight: 400;
+}
+
+.shelves {
+  columns: 3 19rem;
+  column-gap: 3rem;
+  padding-top: 1rem;
+}
+.shelves section {
+  break-inside: avoid;
+  margin-bottom: 2.2rem;
+}
+.shelves h2 {
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--ink);
+  font-size: 1.15rem;
+}
+.shelves li {
+  padding: 0.42rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.shelves a,
+.contents a,
+.results a {
+  color: inherit;
+  text-decoration: none;
+}
+.shelves a:hover,
+.contents a:hover span:last-child,
+.results a:hover {
+  color: var(--stamp);
+  text-decoration: underline;
+}
+
+.contents h2 {
+  margin-top: 1.8rem;
+  font-size: 1.15rem;
+  text-transform: lowercase;
+}
+.contents h2::first-letter {
+  text-transform: uppercase;
+}
+.contents ol {
+  margin-top: 0.4rem;
+  border-top: 2px solid var(--ink);
+}
+.contents li {
+  border-bottom: 1px solid var(--rule);
+}
+.contents a {
+  display: grid;
+  grid-template-columns: 3.6rem 1fr;
+  padding: 0.42rem 0;
+}
+.contents__number {
+  font-weight: 650;
+}
+.contents__gone {
+  color: var(--ink-soft);
+}
+
+.results li {
+  max-width: 50rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.results .law {
+  max-width: none;
+  color: var(--ink-soft);
+}
+
+.section-title {
+  display: grid;
+  gap: 0.2rem;
+  font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.2rem);
+}
+.section-title__number {
+  color: var(--cloth);
+  font-size: clamp(4.5rem, 12vw, 8rem);
+  font-weight: 750;
+  font-stretch: 75%;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+}
+@media (prefers-color-scheme: dark) {
+  .section-title__number {
+    color: var(--ink);
+  }
+}
+.page--reading > .law {
+  padding: clamp(1.1rem, 3vw, 2rem);
+  border-left: 5px double var(--margin-rule);
+  background: var(--sheet);
+  font-size: 1.125rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  min-width: 40rem;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+caption {
+  padding-bottom: 0.5rem;
+  font-weight: 650;
+  text-align: left;
+}
+th,
+td {
+  padding: 0.5rem 0.9rem 0.5rem 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+thead th {
+  border-bottom: 2px solid var(--ink);
+}
+
+.pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--rule);
+}
+.pager a {
+  color: inherit;
+}
+.pager a:last-child {
+  text-align: right;
+}
+.pager small {
+  display: block;
+  color: var(--ink-soft);
+}
+
+.changes li {
+  display: grid;
+  grid-template-columns: 10.5rem 1fr;
+  gap: 0.4rem 1.5rem;
+  padding: 1.4rem 0;
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 1rem;
+}
+.changes li:target {
+  border-top: 3px solid var(--margin-rule);
+}
+.changes__when span {
+  display: block;
+}
+.changes h2 {
+  font-size: 1.25rem;
+}
+.changes div p {
+  margin-top: 0.45rem;
+}
+.changes__links a {
+  margin-right: 0.9rem;
+}
+@media (max-width: 640px) {
+  .changes li {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form {
+  display: grid;
+  gap: 1.1rem;
+}
+.form label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 600;
+}
+.form small {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+.form__pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1.1rem;
+}
+.form__error {
+  color: var(--alert);
+}
+.form__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+}
+.form .button {
+  justify-self: start;
+}
