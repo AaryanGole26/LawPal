@@ -1,0 +1,512 @@
+/* One screen: chats on the left, conversation in the middle, sources in the margin. */
+.shell--chat {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+.shell--chat .header {
+  flex: none;
+}
+.chat {
+  display: grid;
+  grid-template-columns: 16.5rem minmax(0, 1fr);
+  flex: 1;
+  min-height: 0;
+}
+
+.chats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  min-height: 0;
+  padding: 1.1rem 0.9rem;
+  border-right: 1px solid var(--rule);
+}
+.chats__list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+.chats__list li {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--rule);
+}
+.chats__list a {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0.55rem 0.3rem;
+  color: inherit;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chats__list a:hover {
+  text-decoration: underline;
+}
+.chats__current a {
+  font-weight: 650;
+}
+.chats__delete {
+  flex: none;
+  padding: 0.55rem 0.4rem;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+}
+.chats__delete:hover {
+  color: var(--alert);
+}
+.chats__confirm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.8rem;
+  padding: 0.55rem 0.3rem;
+}
+.chats__where {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+.chats__close,
+.chat__panel {
+  display: none;
+}
+
+.chat__body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+.chat__scroll {
+  container-type: size;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+.chat__empty {
+  max-width: 62rem;
+  padding: clamp(1.5rem, 5vh, 3.5rem) var(--gutter) 2rem;
+}
+.chat__empty > p {
+  max-width: var(--measure);
+  margin-top: 0.7rem;
+}
+.chat__problem {
+  margin: 0.8rem var(--gutter) 0;
+  color: var(--alert);
+}
+.chat__ask {
+  flex: none;
+  padding: 0.7rem var(--gutter) 0.8rem;
+}
+.chat__ask .ask {
+  max-width: 46rem;
+}
+.chat__caution {
+  margin-top: 0.45rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.chat__mode {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+  color: var(--ink-soft);
+  font-size: 0.97rem;
+}
+.chat__mode select {
+  padding: 0.25rem 0.4rem;
+  border: 1px solid var(--rule);
+  background: var(--sheet);
+  color: var(--ink);
+}
+.chats__list a span {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  font-weight: 400;
+}
+
+/* The kinds of chat, as tabs on a set of files. The open one joins its sheet. */
+.files {
+  margin-top: 1.6rem;
+}
+.files__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0 0.8rem;
+  border: 0;
+}
+.files__tab {
+  position: relative;
+  cursor: pointer;
+}
+.files__tab input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.files__tab span {
+  display: block;
+  padding: 0.55rem 0.95rem 0.5rem;
+  border-radius: 5px 5px 0 0;
+  background: var(--cloth);
+  color: var(--on-cloth);
+}
+.files__tab:hover span {
+  background: var(--cloth-deep);
+}
+.files__tab input:checked + span {
+  background: var(--sheet);
+  color: var(--ink);
+  font-weight: 650;
+}
+.files__tab input:focus-visible + span {
+  outline: 3px solid var(--stamp);
+  outline-offset: 2px;
+}
+.files__sheet {
+  padding: 1.2rem clamp(1rem, 2.5vw, 1.8rem) 1.6rem;
+  border-top: 5px solid var(--sheet);
+  background: var(--sheet);
+}
+.files__sheet > p {
+  max-width: var(--measure);
+}
+@media (max-width: 44rem) {
+  .files__tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    padding: 0;
+  }
+  .files__tab span {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0.6rem 0.8rem;
+    border-radius: 0;
+    line-height: 1.2;
+  }
+}
+
+.turn__move {
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--rule);
+}
+
+.openers {
+  min-height: 18rem;
+}
+.openers section {
+  margin-top: 1.8rem;
+}
+.openers h2 {
+  font-size: 1.0625rem;
+}
+.openers ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  column-gap: 2rem;
+  margin-top: 0.4rem;
+}
+.openers li,
+.next li {
+  border-bottom: 1px solid var(--rule);
+}
+.openers button,
+.next button {
+  width: 100%;
+  height: 100%;
+  padding: 0.7rem 0;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+.openers button:hover,
+.next button:hover {
+  color: var(--stamp);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* A question and its answer ------------------------------------------------- */
+.turn {
+  display: grid;
+  grid-template-columns: minmax(0, 44rem) minmax(15rem, 21rem);
+  align-items: start;
+  padding: clamp(1.2rem, 3vh, 2rem) var(--gutter);
+}
+.turn-slot + .turn-slot {
+  border-top: 1px solid var(--rule);
+}
+/* Room for a new question to reach the top before its answer has any length. */
+.turn-slot--live {
+  min-height: 100cqh;
+}
+.turn__main {
+  display: grid;
+  gap: 1rem;
+  padding-right: clamp(1.2rem, 2.5vw, 2.4rem);
+}
+.turn__question {
+  font-size: 1.4rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.turn__margin {
+  align-self: stretch;
+  padding-left: 1.2rem;
+  border-left: 5px double var(--margin-rule);
+  font-size: 0.97rem;
+}
+.turn__status {
+  color: var(--ink-soft);
+}
+.turn__error {
+  display: grid;
+  justify-items: start;
+  gap: 0.7rem;
+  color: var(--alert);
+}
+.turn__notice {
+  padding: 0.6rem 0.9rem;
+  background: var(--stamp-wash);
+}
+.turn__actions {
+  display: flex;
+  margin-left: -0.6rem;
+}
+.turn__also {
+  padding: 0.7rem 0;
+}
+.turn__rest {
+  padding-top: 0.6rem;
+}
+.turn__rest summary {
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.answer {
+  overflow-wrap: anywhere;
+}
+.answer > * + * {
+  margin-top: 0.85rem;
+}
+.answer h1,
+.answer h2,
+.answer h3,
+.answer h4 {
+  margin-top: 1.4rem;
+  font-size: 1.15rem;
+}
+.answer ul,
+.answer ol {
+  padding-left: 1.4rem;
+}
+.answer ul {
+  list-style: disc;
+}
+.answer ol {
+  list-style: decimal;
+}
+.answer li + li {
+  margin-top: 0.4rem;
+}
+.answer li > ul,
+.answer li > ol {
+  margin-top: 0.4rem;
+}
+.answer strong {
+  font-weight: 650;
+}
+.answer table {
+  display: block;
+  min-width: 0;
+  overflow-x: auto;
+}
+.answer blockquote {
+  margin: 0;
+  padding-left: 1rem;
+  border-left: 1px solid var(--rule);
+  font-family: var(--statute);
+}
+
+.cite {
+  position: relative;
+  margin: 0 0.05em 0 0.15em;
+  padding: 0.1em 0.38em;
+  border-radius: 2px;
+  background: var(--stamp-wash);
+  color: var(--stamp);
+  font-size: 0.78em;
+  font-weight: 650;
+  line-height: 1;
+  text-decoration: none;
+  vertical-align: 0.3em;
+}
+/* A bigger target than it looks. */
+.cite::after {
+  position: absolute;
+  inset: -0.7em -0.25em;
+  content: "";
+}
+.cite:hover {
+  background: var(--stamp);
+  color: var(--sheet);
+}
+
+/* Margin notes ---------------------------------------------------------------- */
+.note {
+  display: grid;
+  gap: 0.35rem;
+}
+.turn__margin .note {
+  padding: 0.7rem 0 0.8rem;
+  border-bottom: 1px solid var(--rule);
+}
+.turn__margin > ol:first-child > .note:first-child {
+  padding-top: 0.2rem;
+}
+.note:focus {
+  outline: none;
+}
+.note__head {
+  display: grid;
+  grid-template-columns: 1.5rem 1fr;
+  gap: 0.35rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  line-height: 1.35;
+  text-align: left;
+}
+.note__number {
+  color: var(--stamp);
+  font-weight: 700;
+}
+.note > :not(.note__head) {
+  margin-left: 1.85rem;
+}
+.note__text .law {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--ink-soft);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+.note--open .note__text .law {
+  display: block;
+  color: var(--ink);
+}
+.note--active .note__number {
+  align-self: start;
+  border-radius: 2px;
+  background: var(--stamp);
+  color: var(--sheet);
+  text-align: center;
+}
+.note .notices {
+  padding: 0.4rem 0.6rem;
+}
+.specimen .note .law {
+  color: var(--ink-soft);
+}
+
+.next h3 {
+  color: var(--ink-soft);
+  font-weight: 600;
+  font-stretch: 100%;
+}
+.next button {
+  font-weight: 550;
+}
+
+.help {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.6rem;
+}
+.help__phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 650;
+}
+.urgent {
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.9rem 1.1rem;
+  background: var(--cloth);
+  color: var(--on-cloth);
+}
+.urgent p {
+  font-weight: 650;
+}
+.urgent a {
+  color: inherit;
+}
+.records li {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.records p {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1180px) {
+  .turn {
+    grid-template-columns: minmax(0, 44rem);
+    gap: 1.2rem;
+  }
+  .turn__main {
+    padding-right: 0;
+  }
+  /* Below the answer there is no room to show every excerpt at once. */
+  .note:not(.note--open) .note__text,
+  .turn__margin .note:not(.note--open) > a {
+    display: none;
+  }
+  .turn__margin .note {
+    padding: 0.55rem 0;
+  }
+}
+
+@media (max-width: 860px) {
+  .chat {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .chats {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: none;
+    background: var(--paper);
+  }
+  .chats--open {
+    display: flex;
+  }
+  .chats__close {
+    display: inline-flex;
+    align-self: flex-end;
+  }
+  .chat__panel {
+    display: inline-flex;
+    align-self: flex-start;
+    margin: 0.3rem 0 0 calc(var(--gutter) - 0.6rem);
+  }
+  .chat__ask {
+    padding-bottom: max(0.8rem, env(safe-area-inset-bottom));
+  }
+}

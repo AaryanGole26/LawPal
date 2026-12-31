@@ -1,0 +1,795 @@
+{
+ "ARMS": {
+  "name": "Arms Act, 1959",
+  "short": "Arms Act",
+  "year": 1959,
+  "domain": "Crime and police",
+  "status": "in force"
+ },
+ "BNS": {
+  "name": "Bharatiya Nyaya Sanhita, 2023",
+  "short": "BNS",
+  "year": 2023,
+  "domain": "Crime and police",
+  "status": "in force",
+  "since": "2024-07-01",
+  "except": "106(2)"
+ },
+ "BNSS": {
+  "name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+  "short": "BNSS",
+  "year": 2023,
+  "domain": "Crime and police",
+  "status": "in force",
+  "since": "2024-07-01"
+ },
+ "BSA": {
+  "name": "Bharatiya Sakshya Adhiniyam, 2023",
+  "short": "BSA",
+  "year": 2023,
+  "domain": "Crime and police",
+  "status": "in force",
+  "since": "2024-07-01"
+ },
+ "CONTEMPT_COURTS": {
+  "name": "Contempt of Courts Act, 1971",
+  "short": "Contempt of Courts Act",
+  "year": 1971,
+  "domain": "Crime and police",
+  "status": "in force"
+ },
+ "CRPC": {
+  "name": "Code of Criminal Procedure, 1973",
+  "short": "CrPC",
+  "year": 1973,
+  "domain": "Crime and police",
+  "status": "repealed",
+  "until": "2024-07-01",
+  "replaced_by": "BNSS"
+ },
+ "DPA": {
+  "name": "Dowry Prohibition Act, 1961",
+  "short": "Dowry Prohibition Act",
+  "year": 1961,
+  "domain": "Crime and police",
+  "status": "in force"
+ },
+ "IEA": {
+  "name": "Indian Evidence Act, 1872",
+  "short": "Evidence Act",
+  "year": 1872,
+  "domain": "Crime and police",
+  "status": "repealed",
+  "until": "2024-07-01",
+  "replaced_by": "BSA"
+ },
+ "IPC": {
+  "name": "Indian Penal Code, 1860",
+  "short": "IPC",
+  "year": 1860,
+  "domain": "Crime and police",
+  "status": "repealed",
+  "until": "2024-07-01",
+  "replaced_by": "BNS"
+ },
+ "NDPS": {
+  "name": "Narcotic Drugs and Psychotropic Substances Act, 1985",
+  "short": "NDPS Act",
+  "year": 1985,
+  "domain": "Crime and police",
+  "status": "in force"
+ },
+ "PCA": {
+  "name": "Prevention of Corruption Act, 1988",
+  "short": "Prevention of Corruption Act",
+  "year": 1988,
+  "domain": "Crime and police",
+  "status": "in force"
+ },
+ "PMLA": {
+  "name": "Prevention of Money Laundering Act, 2002",
+  "short": "PMLA",
+  "year": 2002,
+  "domain": "Crime and police",
+  "status": "in force"
+ },
+ "POCSO": {
+  "name": "Protection of Children from Sexual Offences Act, 2012",
+  "short": "POCSO Act",
+  "year": 2012,
+  "domain": "Crime and police",
+  "status": "in force"
+ },
+ "UAPA": {
+  "name": "Unlawful Activities (Prevention) Act, 1967",
+  "short": "UAPA",
+  "year": 1967,
+  "domain": "Crime and police",
+  "status": "in force"
+ },
+ "ADVOCATES": {
+  "name": "Advocates Act, 1961",
+  "short": "Advocates Act",
+  "year": 1961,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "ATA": {
+  "name": "Administrative Tribunals Act, 1985",
+  "short": "Administrative Tribunals Act",
+  "year": 1985,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "COI": {
+  "name": "Constitution of India",
+  "short": "Constitution",
+  "year": 1950,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "LSAA": {
+  "name": "Legal Services Authorities Act, 1987",
+  "short": "Legal Services Authorities Act",
+  "year": 1987,
+  "domain": "Courts and civil procedure",
+  "status": "in force"
+ },
+ "PCRA": {
+  "name": "Protection of Civil Rights Act, 1955",
+  "short": "Protection of Civil Rights Act",
+  "year": 1955,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "PHRA": {
+  "name": "Protection of Human Rights Act, 1993",
+  "short": "Protection of Human Rights Act",
+  "year": 1993,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "RPA": {
+  "name": "Representation of the People Act, 1951",
+  "short": "Representation of the People Act",
+  "year": 1951,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "RTI": {
+  "name": "Right to Information Act, 2005",
+  "short": "RTI Act",
+  "year": 2005,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "SCST": {
+  "name": "Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989",
+  "short": "SC/ST Act",
+  "year": 1989,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "ACA": {
+  "name": "Arbitration and Conciliation Act, 1996",
+  "short": "Arbitration Act",
+  "year": 1996,
+  "domain": "Courts and civil procedure",
+  "status": "in force"
+ },
+ "CA": {
+  "name": "Companies Act, 2013",
+  "short": "Companies Act",
+  "year": 2013,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "CHIT": {
+  "name": "Chit Funds Act, 1982",
+  "short": "Chit Funds Act",
+  "year": 1982,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "COMMERCIAL_COURTS": {
+  "name": "Commercial Courts Act, 2015",
+  "short": "Commercial Courts Act",
+  "year": 2015,
+  "domain": "Courts and civil procedure",
+  "status": "in force"
+ },
+ "COMPETITION": {
+  "name": "Competition Act, 2002",
+  "short": "Competition Act",
+  "year": 2002,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "CPA": {
+  "name": "Consumer Protection Act, 2019",
+  "short": "Consumer Protection Act",
+  "year": 2019,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "IBC": {
+  "name": "Insolvency and Bankruptcy Code, 2016",
+  "short": "IBC",
+  "year": 2016,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "IPA": {
+  "name": "Indian Partnership Act, 1932",
+  "short": "Partnership Act",
+  "year": 1932,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "LLP": {
+  "name": "Limited Liability Partnership Act, 2008",
+  "short": "LLP Act",
+  "year": 2008,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "MSMED": {
+  "name": "Micro, Small and Medium Enterprises Development Act, 2006",
+  "short": "MSMED Act",
+  "year": 2006,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "RERA": {
+  "name": "Real Estate (Regulation and Development) Act, 2016",
+  "short": "RERA",
+  "year": 2016,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "SCRA": {
+  "name": "Securities Contracts (Regulation) Act, 1956",
+  "short": "Securities Contracts (Regulation) Act",
+  "year": 1956,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "SEBI": {
+  "name": "Securities and Exchange Board of India Act, 1992",
+  "short": "Securities and Exchange Board of India Act",
+  "year": 1992,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "SGA": {
+  "name": "Sale of Goods Act, 1930",
+  "short": "Sale of Goods Act",
+  "year": 1930,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "BRA": {
+  "name": "Banking Regulation Act, 1949",
+  "short": "Banking Regulation Act",
+  "year": 1949,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "CGST": {
+  "name": "Central Goods and Services Tax Act, 2017",
+  "short": "CGST Act",
+  "year": 2017,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "CUSTOMS": {
+  "name": "Customs Act, 1962",
+  "short": "Customs Act",
+  "year": 1962,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "FCRA": {
+  "name": "Foreign Contribution (Regulation) Act, 2010",
+  "short": "Foreign Contribution (Regulation) Act",
+  "year": 2010,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "FEMA": {
+  "name": "Foreign Exchange Management Act, 1999",
+  "short": "Foreign Exchange Management Act",
+  "year": 1999,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "IGST": {
+  "name": "Integrated Goods and Services Tax Act, 2017",
+  "short": "Integrated Goods and Services Tax Act",
+  "year": 2017,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "INSURANCE": {
+  "name": "Insurance Act, 1938",
+  "short": "Insurance Act",
+  "year": 1938,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "IRDAI": {
+  "name": "Insurance Regulatory and Development Authority Act, 1999",
+  "short": "Insurance Regulatory and Development Authority Act",
+  "year": 1999,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "ITA": {
+  "name": "Income-tax Act, 2025",
+  "short": "Income-tax Act 2025",
+  "year": 2025,
+  "domain": "Money and tax",
+  "status": "in force",
+  "since": "2026-04-01"
+ },
+ "NIA": {
+  "name": "Negotiable Instruments Act, 1881",
+  "short": "NI Act",
+  "year": 1881,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "PBPTA": {
+  "name": "Prohibition of Benami Property Transactions Act, 1988",
+  "short": "Prohibition of Benami Property Transactions Act",
+  "year": 1988,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "PSSA": {
+  "name": "Payment and Settlement Systems Act, 2007",
+  "short": "Payment and Settlement Systems Act",
+  "year": 2007,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "RBI": {
+  "name": "Reserve Bank of India Act, 1934",
+  "short": "Reserve Bank of India Act",
+  "year": 1934,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "RDBA": {
+  "name": "Recovery of Debts and Bankruptcy Act, 1993",
+  "short": "Recovery of Debts and Bankruptcy Act",
+  "year": 1993,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "SARFAESI": {
+  "name": "SARFAESI Act, 2002",
+  "short": "SARFAESI Act",
+  "year": 2002,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "STAMP": {
+  "name": "Indian Stamp Act, 1899",
+  "short": "Indian Stamp Act",
+  "year": 1899,
+  "domain": "Money and tax",
+  "status": "in force"
+ },
+ "CPC": {
+  "name": "Code of Civil Procedure, 1908",
+  "short": "CPC",
+  "year": 1908,
+  "domain": "Courts and civil procedure",
+  "status": "in force"
+ },
+ "EASEMENTS": {
+  "name": "Indian Easements Act, 1882",
+  "short": "Indian Easements Act",
+  "year": 1882,
+  "domain": "Property and contracts",
+  "status": "in force"
+ },
+ "ICA": {
+  "name": "Indian Contract Act, 1872",
+  "short": "Contract Act",
+  "year": 1872,
+  "domain": "Property and contracts",
+  "status": "in force"
+ },
+ "LA": {
+  "name": "Limitation Act, 1963",
+  "short": "Limitation Act",
+  "year": 1963,
+  "domain": "Courts and civil procedure",
+  "status": "in force"
+ },
+ "MVA": {
+  "name": "Motor Vehicles Act, 1988",
+  "short": "Motor Vehicles Act",
+  "year": 1988,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "REGISTRATION": {
+  "name": "Registration Act, 1908",
+  "short": "Registration Act",
+  "year": 1908,
+  "domain": "Property and contracts",
+  "status": "in force"
+ },
+ "RFCTLARR": {
+  "name": "Right to Fair Compensation & Transparency in Land Acquisition (RFCTLARR) Act, 2013",
+  "short": "Right to Fair Compensation & Transparency in Land Acquisition (RFCTLARR) Act",
+  "year": 2013,
+  "domain": "Property and contracts",
+  "status": "in force"
+ },
+ "SRA": {
+  "name": "Specific Relief Act, 1963",
+  "short": "Specific Relief Act",
+  "year": 1963,
+  "domain": "Property and contracts",
+  "status": "in force"
+ },
+ "TPA": {
+  "name": "Transfer of Property Act, 1882",
+  "short": "Transfer of Property Act",
+  "year": 1882,
+  "domain": "Property and contracts",
+  "status": "in force"
+ },
+ "CALPRA": {
+  "name": "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986",
+  "short": "Child and Adolescent Labour (Prohibition and Regulation) Act",
+  "year": 1986,
+  "domain": "Work and wages",
+  "status": "in force"
+ },
+ "COW": {
+  "name": "Code on Wages, 2019",
+  "short": "Code on Wages",
+  "year": 2019,
+  "domain": "Work and wages",
+  "status": "in force",
+  "since": "2025-11-21"
+ },
+ "CSS": {
+  "name": "Code on Social Security, 2020",
+  "short": "Code on Social Security",
+  "year": 2020,
+  "domain": "Work and wages",
+  "status": "in force",
+  "since": "2025-11-21"
+ },
+ "IRC": {
+  "name": "Industrial Relations Code, 2020",
+  "short": "Industrial Relations Code",
+  "year": 2020,
+  "domain": "Work and wages",
+  "status": "in force",
+  "since": "2025-11-21"
+ },
+ "OSH": {
+  "name": "Occupational Safety, Health and Working Conditions Code, 2020",
+  "short": "OSH Code",
+  "year": 2020,
+  "domain": "Work and wages",
+  "status": "in force",
+  "since": "2025-11-21"
+ },
+ "AADHAAR": {
+  "name": "Aadhaar (Targeted Delivery of Financial and Other Subsidies) Act, 2016",
+  "short": "Aadhaar (Targeted Delivery of Financial and Other Subsidies) Act",
+  "year": 2016,
+  "domain": "Technology and data",
+  "status": "in force"
+ },
+ "DPDPA": {
+  "name": "Digital Personal Data Protection Act, 2023",
+  "short": "DPDP Act",
+  "year": 2023,
+  "domain": "Technology and data",
+  "status": "partly in force"
+ },
+ "IT_ACT": {
+  "name": "Information Technology Act, 2000",
+  "short": "IT Act",
+  "year": 2000,
+  "domain": "Technology and data",
+  "status": "in force"
+ },
+ "TELECOM": {
+  "name": "Telecommunications Act, 2023",
+  "short": "Telecommunications Act",
+  "year": 2023,
+  "domain": "Technology and data",
+  "status": "in force"
+ },
+ "COPYRIGHT": {
+  "name": "Copyright Act, 1957",
+  "short": "Copyright Act",
+  "year": 1957,
+  "domain": "Intellectual property",
+  "status": "in force"
+ },
+ "DESIGNS": {
+  "name": "Designs Act, 2000",
+  "short": "Designs Act",
+  "year": 2000,
+  "domain": "Intellectual property",
+  "status": "in force"
+ },
+ "GI": {
+  "name": "Geographical Indications of Goods (Registration and Protection) Act, 1999",
+  "short": "Geographical Indications of Goods (Registration and Protection) Act",
+  "year": 1999,
+  "domain": "Intellectual property",
+  "status": "in force"
+ },
+ "PATENTS": {
+  "name": "Patents Act, 1970",
+  "short": "Patents Act",
+  "year": 1970,
+  "domain": "Intellectual property",
+  "status": "in force"
+ },
+ "TRADEMARKS": {
+  "name": "Trade Marks Act, 1999",
+  "short": "Trade Marks Act",
+  "year": 1999,
+  "domain": "Intellectual property",
+  "status": "in force"
+ },
+ "FCA": {
+  "name": "Family Courts Act, 1984",
+  "short": "Family Courts Act",
+  "year": 1984,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "GWA": {
+  "name": "Guardians and Wards Act, 1890",
+  "short": "Guardians and Wards Act",
+  "year": 1890,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "HAMA": {
+  "name": "Hindu Adoptions and Maintenance Act, 1956",
+  "short": "Hindu Adoptions and Maintenance Act",
+  "year": 1956,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "HMA": {
+  "name": "Hindu Marriage Act, 1955",
+  "short": "Hindu Marriage Act",
+  "year": 1955,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "HSA": {
+  "name": "Hindu Succession Act, 1956",
+  "short": "Hindu Succession Act",
+  "year": 1956,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "ISA": {
+  "name": "Indian Succession Act, 1925",
+  "short": "Indian Succession Act",
+  "year": 1925,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "MWPRDA": {
+  "name": "Muslim Women (Protection of Rights on Divorce) Act, 1986",
+  "short": "Muslim Women (Protection of Rights on Divorce) Act",
+  "year": 1986,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "MWPRMA": {
+  "name": "Muslim Women (Protection of Rights on Marriage) Act, 2019",
+  "short": "Muslim Women (Protection of Rights on Marriage) Act",
+  "year": 2019,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "PCMA": {
+  "name": "Prohibition of Child Marriage Act, 2006",
+  "short": "Prohibition of Child Marriage Act",
+  "year": 2006,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "SMA": {
+  "name": "Special Marriage Act, 1954",
+  "short": "Special Marriage Act",
+  "year": 1954,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "AIR": {
+  "name": "Air (Prevention and Control of Pollution) Act, 1981",
+  "short": "Air (Prevention and Control of Pollution) Act",
+  "year": 1981,
+  "domain": "Environment",
+  "status": "in force"
+ },
+ "EPA": {
+  "name": "Environment (Protection) Act, 1986",
+  "short": "Environment (Protection) Act",
+  "year": 1986,
+  "domain": "Environment",
+  "status": "in force"
+ },
+ "NGT": {
+  "name": "National Green Tribunal Act, 2010",
+  "short": "National Green Tribunal Act",
+  "year": 2010,
+  "domain": "Environment",
+  "status": "in force"
+ },
+ "VSA": {
+  "name": "Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980",
+  "short": "Van (Sanrakshan Evam Samvardhan) Adhiniyam",
+  "year": 1980,
+  "domain": "Environment",
+  "status": "in force"
+ },
+ "WATER": {
+  "name": "Water (Prevention and Control of Pollution) Act, 1974",
+  "short": "Water (Prevention and Control of Pollution) Act",
+  "year": 1974,
+  "domain": "Environment",
+  "status": "in force"
+ },
+ "WPA": {
+  "name": "Wild Life (Protection) Act, 1972",
+  "short": "Wild Life (Protection) Act",
+  "year": 1972,
+  "domain": "Environment",
+  "status": "in force"
+ },
+ "DCA": {
+  "name": "Drugs and Cosmetics Act, 1940",
+  "short": "Drugs and Cosmetics Act",
+  "year": 1940,
+  "domain": "Health and food",
+  "status": "in force"
+ },
+ "FSSA": {
+  "name": "Food Safety and Standards Act, 2006",
+  "short": "Food Safety and Standards Act",
+  "year": 2006,
+  "domain": "Health and food",
+  "status": "in force"
+ },
+ "MHA": {
+  "name": "Mental Healthcare Act, 2017",
+  "short": "Mental Healthcare Act",
+  "year": 2017,
+  "domain": "Health and food",
+  "status": "in force"
+ },
+ "DV": {
+  "name": "Protection of Women from Domestic Violence Act, 2005",
+  "short": "Domestic Violence Act",
+  "year": 2005,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "JJ": {
+  "name": "Juvenile Justice (Care and Protection of Children) Act, 2015",
+  "short": "Juvenile Justice Act",
+  "year": 2015,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "MWPSC": {
+  "name": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+  "short": "Senior Citizens Act",
+  "year": 2007,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "POSH": {
+  "name": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+  "short": "POSH Act",
+  "year": 2013,
+  "domain": "Work and wages",
+  "status": "in force"
+ },
+ "RPWDA": {
+  "name": "Rights of Persons with Disabilities Act, 2016",
+  "short": "Disabilities Act",
+  "year": 2016,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "RTE": {
+  "name": "Right of Children to Free and Compulsory Education Act, 2009",
+  "short": "RTE Act",
+  "year": 2009,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "EA": {
+  "name": "Electricity Act, 2003",
+  "short": "Electricity Act",
+  "year": 2003,
+  "domain": "Business and consumers",
+  "status": "in force"
+ },
+ "IMMIGRATION_2025": {
+  "name": "Immigration and Foreigners Act, 2025",
+  "short": "Immigration and Foreigners Act",
+  "year": 2025,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "ONLINE_GAMING_2025": {
+  "name": "Promotion and Regulation of Online Gaming Act, 2025",
+  "short": "Promotion and Regulation of Online Gaming Act",
+  "year": 2025,
+  "domain": "Technology and data",
+  "status": "in force"
+ },
+ "VBG_RAMG_2025": {
+  "name": "Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025",
+  "short": "Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act",
+  "year": 2025,
+  "domain": "Work and wages",
+  "status": "in force",
+  "since": "2026-07-01"
+ },
+ "MEDIATION_2023": {
+  "name": "Mediation Act, 2023",
+  "short": "Mediation Act",
+  "year": 2023,
+  "domain": "Courts and civil procedure",
+  "status": "in force"
+ },
+ "POST_OFFICE_2023": {
+  "name": "Post Office Act, 2023",
+  "short": "Post Office Act",
+  "year": 2023,
+  "domain": "Constitution and public law",
+  "status": "in force"
+ },
+ "PUB_EXAM_2024": {
+  "name": "Public Examinations (Prevention of Unfair Means) Act, 2024",
+  "short": "Public Examinations (Prevention of Unfair Means) Act",
+  "year": 2024,
+  "domain": "Crime and police",
+  "status": "in force"
+ },
+ "CRPI_2022": {
+  "name": "Criminal Procedure (Identification) Act, 2022",
+  "short": "Criminal Procedure (Identification) Act",
+  "year": 2022,
+  "domain": "Crime and police",
+  "status": "in force"
+ },
+ "ART_2021": {
+  "name": "Assisted Reproductive Technology (Regulation) Act, 2021",
+  "short": "Assisted Reproductive Technology (Regulation) Act",
+  "year": 2021,
+  "domain": "Family and succession",
+  "status": "in force"
+ },
+ "SURROGACY_2021": {
+  "name": "Surrogacy (Regulation) Act, 2021",
+  "short": "Surrogacy (Regulation) Act",
+  "year": 2021,
+  "domain": "Family and succession",
+  "status": "in force"
+ }
+}

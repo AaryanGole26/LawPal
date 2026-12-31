@@ -1,0 +1,375 @@
+/*
+ * The look comes from the Indian courthouse: the red cloth case files are tied
+ * in, green ledger paper with its double margin rule, stamp-pad ink.
+ */
+:root {
+  --cloth: #9e1530;
+  --cloth-deep: #7c0f25;
+  --on-cloth: #ffffff;
+  --on-cloth-soft: #f6d9de;
+  --paper: #e4ece1;
+  --sheet: #fbfdfa;
+  --ink: #16231c;
+  --ink-soft: #46574c;
+  --rule: #b4c6b5;
+  --margin-rule: #c9465c;
+  --stamp: #37339a;
+  --stamp-wash: #dedff3;
+  --alert: #9e1530;
+
+  --sans: "Anek Latin Variable", "Anek Devanagari Variable", "Nirmala UI", "Noto Sans", system-ui, sans-serif;
+  --statute: "Tiro Devanagari Hindi", "Noto Serif", Georgia, serif;
+
+  --gutter: clamp(1.1rem, 4vw, 3.5rem);
+  --measure: 40rem;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cloth: #a81c38;
+    --cloth-deep: #821329;
+    --paper: #15201a;
+    --sheet: #1d2a22;
+    --ink: #e6eee6;
+    --ink-soft: #a9baad;
+    --rule: #3a4c40;
+    --margin-rule: #b8475b;
+    --stamp: #b9b8ff;
+    --stamp-wash: #2f3158;
+    --alert: #ff9aaa;
+    color-scheme: dark;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.0625rem/1.55 var(--sans);
+  font-stretch: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-weight: 650;
+  font-stretch: 88%;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(2.2rem, 1.6rem + 2.4vw, 3.4rem);
+  letter-spacing: -0.015em;
+}
+h2 {
+  font-size: clamp(1.45rem, 1.25rem + 0.8vw, 1.95rem);
+}
+h3 {
+  font-size: 1.0625rem;
+}
+p,
+ul,
+ol {
+  margin: 0;
+}
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+a,
+.link {
+  color: var(--stamp);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+a:hover,
+.link:hover {
+  text-decoration-thickness: 2px;
+}
+.link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+:focus-visible {
+  outline: 3px solid var(--stamp);
+  outline-offset: 2px;
+}
+
+.visually-hidden:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip {
+  position: absolute;
+  left: -100vw;
+  z-index: 20;
+  padding: 0.6rem 1rem;
+  background: var(--sheet);
+}
+.skip:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 2.6rem;
+  padding: 0.35rem 1.1rem;
+  border: 1px solid var(--cloth);
+  border-radius: 3px;
+  background: var(--cloth);
+  color: var(--on-cloth);
+  font-weight: 600;
+  text-decoration: none;
+}
+.button:hover:not(:disabled) {
+  background: var(--cloth-deep);
+}
+.button--quiet {
+  border-color: currentColor;
+  background: transparent;
+  color: var(--ink);
+}
+.button--quiet:hover:not(:disabled) {
+  background: var(--stamp-wash);
+}
+
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.4rem;
+  padding: 0.2rem 0.6rem;
+  border: 0;
+  border-radius: 3px;
+  background: none;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+.icon-button:hover {
+  background: var(--stamp-wash);
+  color: var(--ink);
+}
+.icon-button--on {
+  color: var(--alert);
+}
+
+/* Header ------------------------------------------------------------------ */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 4rem;
+  padding: 0.5rem var(--gutter);
+  border-bottom: 1px solid var(--rule);
+}
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: inherit;
+  font-size: 1.5rem;
+  font-weight: 750;
+  font-stretch: 80%;
+  text-decoration: none;
+}
+/* The double margin rule from legal ledger paper. */
+.wordmark__rule {
+  width: 5px;
+  height: 1.5rem;
+  border: solid var(--margin-rule);
+  border-width: 0 1.5px;
+}
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.9rem, 2vw, 1.8rem);
+}
+.header__nav > a,
+.header__account > a:not(.button) {
+  padding: 0.35rem 0;
+  color: inherit;
+  text-decoration: none;
+}
+.header__nav a:not(.button):hover,
+.header__nav a[aria-current="page"]:not(.button) {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4em;
+}
+.header__account {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.header__toggle {
+  display: none;
+}
+.header--cloth {
+  border-color: transparent;
+  background: var(--cloth);
+  color: var(--on-cloth);
+}
+.header--cloth .button--quiet,
+.header--cloth .wordmark__rule {
+  border-color: var(--on-cloth);
+  color: var(--on-cloth);
+}
+.header--cloth .button--quiet:hover {
+  background: var(--cloth-deep);
+}
+.header--cloth :focus-visible {
+  outline-color: var(--on-cloth);
+}
+
+@media (max-width: 820px) {
+  .header {
+    flex-wrap: wrap;
+  }
+  .header__toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.75rem;
+    border: 0;
+    background: none;
+  }
+  .header__nav {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding-bottom: 0.75rem;
+  }
+  .header--open .header__nav {
+    display: flex;
+  }
+  .header__nav > a {
+    width: 100%;
+    padding: 0.7rem 0;
+  }
+  .header__account {
+    padding-top: 0.75rem;
+  }
+}
+
+/* Footer ------------------------------------------------------------------ */
+.footer {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem var(--gutter);
+  margin-top: 5rem;
+  padding: 2.5rem var(--gutter);
+  border-top: 1px solid var(--rule);
+}
+.footer h2 {
+  margin-bottom: 0.7rem;
+  font-size: 1.15rem;
+}
+.footer li {
+  padding: 0.15rem 0;
+}
+.footer__help {
+  columns: 2 15rem;
+}
+.footer__help a {
+  display: inline-block;
+  min-width: 3.6rem;
+  font-weight: 650;
+}
+.footer__note {
+  grid-column: 1 / -1;
+  max-width: 46rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+@media (max-width: 640px) {
+  .footer {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Statute text and its marks ---------------------------------------------- */
+.law {
+  font-family: var(--statute);
+  line-height: 1.6;
+}
+.law p + p {
+  margin-top: 0.55em;
+}
+.law__clause {
+  padding-left: 1.6em;
+}
+
+.stamp {
+  display: inline-block;
+  margin-left: 0.3em;
+  padding: 0 0.4em;
+  border: 2px solid var(--stamp);
+  border-radius: 3px;
+  color: var(--stamp);
+  font: 650 0.8rem/1.4 var(--sans);
+  letter-spacing: 0;
+  rotate: -3deg;
+  vertical-align: middle;
+}
+
+.notices {
+  max-width: var(--measure);
+  padding: 0.6rem 0.9rem;
+  background: var(--stamp-wash);
+}
+.notices li + li {
+  margin-top: 0.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

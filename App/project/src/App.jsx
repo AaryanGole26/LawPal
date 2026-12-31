@@ -1,34 +1,35 @@
-import React, { useEffect, useState } from "react";
-import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
-import { Hero, Services as LandingServices, Footer } from "./LandingPage";
-import { Header } from "./Header.jsx";
-import ServicesPage from "./ServicesPage";
-import ServiceChatPage from "./ServiceChatPage";
-import Login from "./Login";
-import Signup from "./SignUp";
-import ResetPassword from "./ResetPassword";
-import ContactUs from "./ContactUs";
-import AboutUs from "./AboutUs";
-import Resources from "./Resources";
-import { supabase } from "./supabase";
-import { I18nextProvider } from "react-i18next";
-import i18n from "./i18n";
+import { Component, lazy, Suspense, useEffect } from "react";
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from "react-router-dom";
+import { AuthProvider } from "./lib/auth";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
+import Home from "./pages/Home";
+import { askPath, modeFromOldAddress } from "./lib/modes";
 
-const NotFound = () => (
-  <div className="min-h-screen flex flex-col items-center justify-center gap-4 bg-[#0d0d0d] text-white px-4 text-center">
-    <h1 className="text-4xl font-bold">Page not found</h1>
-    <Link to="/" className="underline text-purple-300 hover:text-white">
-      Back to home
-    </Link>
-  </div>
+const Chat = lazy(() => import("./pages/Chat"));
+const Library = lazy(() => import("./pages/Library"));
+const Act = lazy(() => import("./pages/Act"));
+const Section = lazy(() => import("./pages/Section"));
+const Changes = lazy(() => import("./pages/Changes"));
+const About = lazy(() => import("./pages/About"));
+const Contact = lazy(() => import("./pages/Contact"));
+const Login = lazy(() => import("./pages/Login"));
+const Signup = lazy(() => import("./pages/Signup"));
+const ResetPassword = lazy(() => import("./pages/ResetPassword"));
+
+const Message = ({ title, children }) => (
+  <main id="main" className="page page--narrow">
+    <h1>{title}</h1>
+    {children}
+  </main>
 );
 
-// Keeps a rendering error in one page from blanking the whole app.
-class ErrorBoundary extends React.Component {
-  state = { hasError: false };
+// Keeps a rendering error in one page from blanking the whole site.
+class ErrorBoundary extends Component {
+  state = { failed: false };
 
   static getDerivedStateFromError() {
-    return { hasError: true };
+    return { failed: true };
   }
 
   componentDidCatch(error) {
@@ -36,64 +37,76 @@ class ErrorBoundary extends React.Component {
   }
 
   render() {
-    if (!this.state.hasError) return this.props.children;
+    if (!this.state.failed) return this.props.children;
     return (
-      <div role="alert" className="min-h-screen flex flex-col items-center justify-center gap-4 bg-[#0d0d0d] text-white px-4 text-center">
-        <h1 className="text-3xl font-bold">Something went wrong</h1>
-        <p className="text-gray-300">This page could not be displayed.</p>
-        <a href="/" className="underline text-purple-300 hover:text-white">
-          Back to home
-        </a>
-      </div>
+      <Message title="This page could not be shown">
+        <p>
+          Reload the page. If it happens again, <a href="/contact">tell us what you were doing</a>.
+        </p>
+      </Message>
     );
   }
 }
 
-function App() {
-  const [user, setUser] = useState(null);
+const OldChat = () => <Navigate to={askPath(modeFromOldAddress(useParams().name ?? ""))} replace />;
+
+const Pages = () => {
+  const { pathname, hash } = useLocation();
+  const isChat = pathname.startsWith("/ask");
 
   useEffect(() => {
-    const { data: { subscription } } = supabase.auth.onAuthStateChange((event, session) => {
-      setUser(session?.user ?? null);
-      // Recovery emails can land on any page: the Site URL is used when this
-      // deployment's URL is not on the Supabase redirect allow list.
-      if (event === "PASSWORD_RECOVERY" && window.location.pathname !== "/reset-password") {
-        window.location.assign("/reset-password");
-      }
-    });
-    return () => subscription.unsubscribe();
-  }, []);
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
+    else window.scrollTo(0, 0);
+  }, [pathname, hash]);
 
   return (
-    <I18nextProvider i18n={i18n}>
-      <Router>
-        <Header user={user} />
-        <ErrorBoundary>
-        <Routes>
-          <Route
-            path="/"
-            element={
-              <>
-                <Hero />
-                <LandingServices />
-              </>
-            }
-          />
-          <Route path="/services" element={<ServicesPage />} />
-          <Route path="/service-chat/:serviceTitle" element={<ServiceChatPage />} />
-          <Route path="/login" element={<Login />} />
-          <Route path="/signup" element={<Signup />} />
-          <Route path="/contact" element={<ContactUs />} />
-          <Route path="/resources" element={<Resources />} />
-          <Route path="/about" element={<AboutUs />} />
-          <Route path="/reset-password" element={<ResetPassword />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-        </ErrorBoundary>
-        <Footer />
-      </Router>
-    </I18nextProvider>
+    <div className={isChat ? "shell shell--chat" : "shell"}>
+      <a className="skip" href="#main">
+        Skip to content
+      </a>
+      <Header onCloth={pathname === "/"} />
+      <ErrorBoundary key={isChat ? "/ask" : pathname}>
+        <Suspense fallback={<main id="main" className="page" aria-busy="true" />}>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/ask/:chatId?" element={<Chat />} />
+            <Route path="/library" element={<Library />} />
+            <Route path="/library/:act" element={<Act />} />
+            <Route path="/library/:act/:number" element={<Section />} />
+            <Route path="/changes" element={<Changes />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="/signup" element={<Signup />} />
+            <Route path="/reset-password" element={<ResetPassword />} />
+            {/* Addresses from the first version of the site. */}
+            <Route path="/services" element={<Navigate to="/#problems" replace />} />
+            <Route path="/service-chat/:name?" element={<OldChat />} />
+            <Route path="/resources" element={<Navigate to="/library" replace />} />
+            <Route
+              path="*"
+              element={
+                <Message title="There is no page here">
+                  <p>
+                    <a href="/">Go to the home page</a> or <a href="/library">look through the library</a>.
+                  </p>
+                </Message>
+              }
+            />
+          </Routes>
+        </Suspense>
+      </ErrorBoundary>
+      {!isChat && <Footer />}
+    </div>
+  );
+};
+
+export default function App() {
+  return (
+    <AuthProvider>
+      <BrowserRouter>
+        <Pages />
+      </BrowserRouter>
+    </AuthProvider>
   );
 }
-
-export default App;

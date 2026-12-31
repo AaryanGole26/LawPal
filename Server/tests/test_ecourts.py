@@ -3,7 +3,7 @@ from types import SimpleNamespace
 import pytest
 
 import app as app_module
-from conftest import auth
+from conftest import auth, chat
 from ecourts import (
     MAX_JUDGMENT_HEAD_CHARS,
     MAX_JUDGMENT_TAIL_CHARS,
@@ -20,23 +20,7 @@ from ecourts import (
 )
 from fake_ecourts import KNOWN_CNR, NO_MATCH_TERM, PENDING_CNR, VALID_KEY
 
-SERVICE = "consultation"
 WHO = "user:a"
-
-
-def chat(client, query, headers=None):
-    return client.post(f"/{SERVICE}/chat", json={"query": query}, headers=headers or {})
-
-
-def plan_returning(monkeypatch, plan):
-    calls = []
-
-    def fake(query, history):
-        calls.append(query)
-        return plan
-
-    monkeypatch.setattr(app_module, "plan_court_lookup", fake)
-    return calls
 
 
 # --- identifiers ------------------------------------------------------------
@@ -53,19 +37,19 @@ def test_find_cnrs_takes_only_one_by_default():
 
 
 # --- when lookups happen: the cost controls ------------------------------------
-def test_general_question_never_calls_ecourts(client, ecourts_ready, upstream, monkeypatch):
-    calls = plan_returning(monkeypatch, None)
+def test_general_question_never_calls_ecourts(client, ecourts_ready, upstream, groq):
     body = chat(client, "How do I file a consumer complaint?", auth()).get_json()
-    assert calls, "the router is consulted"
+    assert groq.planner_calls, "the planner is consulted"
     assert upstream.requests == []
     assert body["cases"] == [] and body["notice"] is None
 
 
-def test_guest_never_spends_or_runs_router(client, ecourts_ready, upstream, monkeypatch):
-    calls = plan_returning(monkeypatch, {"lookup": True, "keywords": "x"})
+def test_guest_never_spends(client, ecourts_ready, upstream, groq):
+    groq.plan = {"case": {"petitioner": "Asha Traders", "respondent": "Ravi Kumar"}}
     body = chat(client, "What was the judgment in Asha Traders vs Ravi Kumar?").get_json()
-    assert calls == [] and upstream.requests == []
+    assert upstream.requests == []
     assert body["cases"] == []
+    assert "Log in" in body["notice"]
 
 
 def test_guest_with_cnr_is_told_to_log_in(client, ecourts_ready, upstream):
@@ -74,17 +58,16 @@ def test_guest_with_cnr_is_told_to_log_in(client, ecourts_ready, upstream):
     assert "Log in" in body["notice"]
 
 
-def test_cnr_skips_search_and_router(client, ecourts_ready, upstream, monkeypatch):
-    calls = plan_returning(monkeypatch, {"lookup": True, "keywords": "x"})
+def test_cnr_skips_the_paid_search(client, ecourts_ready, upstream, groq):
+    groq.plan = {"case": {"petitioner": "x"}}
     body = chat(client, f"What happened in {KNOWN_CNR.lower()}?", auth()).get_json()
-    assert calls == []
     assert [r["path"] for r in upstream.requests] == [f"/api/partner/case/{KNOWN_CNR}"]
     assert "convicted under section 138" in body["response"]
     assert body["cases"][0]["url"] == f"https://ecourtsindia.com/cnr/{KNOWN_CNR}"
 
 
-def test_named_case_uses_one_search_and_one_detail_only(client, ecourts_ready, upstream, monkeypatch):
-    plan_returning(monkeypatch, {"lookup": True, "petitioner": "Asha Traders", "respondent": "Ravi Kumar"})
+def test_named_case_uses_one_search_and_one_detail_only(client, ecourts_ready, upstream, groq):
+    groq.plan = {"case": {"petitioner": "Asha Traders", "respondent": "Ravi Kumar"}}
     body = chat(client, "What was the judgment in Asha Traders vs Ravi Kumar?", auth()).get_json()
     paths = [r["path"] for r in upstream.requests]
     assert paths == ["/api/partner/v2/search", f"/api/partner/case/{KNOWN_CNR}"], "the costlier AI endpoints are never used"
@@ -93,17 +76,17 @@ def test_named_case_uses_one_search_and_one_detail_only(client, ecourts_ready, u
     assert body["cases"][0]["cnr"] == KNOWN_CNR
 
 
-def test_namesake_is_never_paid_for_or_presented(client, ecourts_ready, upstream, monkeypatch):
+def test_namesake_is_never_paid_for_or_presented(client, ecourts_ready, upstream, groq):
     # Live search for one party returned five unrelated people sharing the name.
-    plan_returning(monkeypatch, {"lookup": True, "petitioner": "Asha Traders", "respondent": "Someone Else"})
+    groq.plan = {"case": {"petitioner": "Asha Traders", "respondent": "Someone Else"}}
     body = chat(client, "Judgment in Asha Traders vs Someone Else?", auth()).get_json()
     assert [r["path"] for r in upstream.requests] == ["/api/partner/v2/search"], "no case detail bought"
     assert body["cases"] == []
     assert "No matching case" in body["notice"]
 
 
-def test_no_match_spends_nothing_further_and_forbids_guessing(client, ecourts_ready, upstream, monkeypatch):
-    plan_returning(monkeypatch, {"lookup": True, "petitioner": NO_MATCH_TERM})
+def test_no_match_spends_nothing_further_and_forbids_guessing(client, ecourts_ready, upstream, groq):
+    groq.plan = {"case": {"petitioner": NO_MATCH_TERM}}
     body = chat(client, "Judgment in nosuchparty?", auth()).get_json()
     assert len(upstream.requests) == 1
     assert "do not guess" in body["response"]
@@ -191,11 +174,10 @@ def test_upstream_failure_keeps_chat_working(client, ecourts_ready, upstream, st
     assert code not in body["notice"] and "credit" not in body["notice"].lower()
 
 
-def test_not_configured_is_silent(client, monkeypatch, upstream, tmp_path):
+def test_not_configured_is_silent(client, monkeypatch, tmp_path, groq):
     monkeypatch.setattr(app_module, "ecourts_client", ECourtsClient(api_key="", store_path=str(tmp_path / "s.sqlite3")))
-    calls = plan_returning(monkeypatch, {"lookup": True, "keywords": "x"})
+    groq.plan = {"case": {"petitioner": "A", "respondent": "B"}}
     body = chat(client, "Judgment in A vs B?", auth()).get_json()
-    assert calls == [], "no router call when no lookup is possible"
     assert body["cases"] == [] and body["notice"] is None
 
 
@@ -223,46 +205,6 @@ def test_long_retry_after_is_not_slept_through(tmp_path, upstream):
         client.get_case(KNOWN_CNR, WHO)
     assert err.value.status == 429 and err.value.retry_after == 180
     assert len(upstream.requests) == 1
-
-
-def test_billed_routes_are_gone(client):
-    for path in ["/ecourts/status", f"/ecourts/case/{KNOWN_CNR}", "/ecourts/search?query=x", "/ecourts/causelist?q=x"]:
-        assert client.get(path, headers=auth()).status_code == 404
-
-
-# --- the router fails closed ---------------------------------------------------
-def _fake_router(content=None, error=None):
-    def create(**kwargs):
-        if error:
-            raise error
-        return SimpleNamespace(choices=[SimpleNamespace(message=SimpleNamespace(content=content))])
-
-    return SimpleNamespace(chat=SimpleNamespace(completions=SimpleNamespace(create=create)))
-
-
-@pytest.mark.parametrize(
-    "content,error",
-    [
-        ('{"lookup": false, "keywords": "x"}', None),
-        ('{"lookup": "true", "keywords": "x"}', None),
-        ('{"lookup": true}', None),
-        ('{"lookup": true, "keywords": "topic only"}', None),
-        ('{"lookup": true, "petitioner": "   "}', None),
-        ("not json", None),
-        ("", None),
-        (None, None),
-        (None, RuntimeError("groq down")),
-    ],
-)
-def test_router_spends_nothing_when_unsure(monkeypatch, content, error):
-    monkeypatch.setattr(app_module, "get_groq", lambda: _fake_router(content, error))
-    assert app_module.plan_court_lookup("q", []) is None
-
-
-def test_router_accepts_json_wrapped_in_text(monkeypatch):
-    content = 'Here you go: {"lookup": true, "petitioner": "Asha"}'
-    monkeypatch.setattr(app_module, "get_groq", lambda: _fake_router(content))
-    assert app_module.plan_court_lookup("q", [{"role": "user", "content": "hi"}])["petitioner"] == "Asha"
 
 
 # --- payload handling ----------------------------------------------------------

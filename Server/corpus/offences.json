@@ -1,0 +1,4137 @@
+{
+ "49": [
+  {
+   "offence": "Abetment of any offence, if the act abetted is committed in consequence, and where no express provision is made for its punishment",
+   "punishment": "Same as for offence abetted",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "According as offence abetted is bailable or non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "50": [
+  {
+   "offence": "Abetment of any offence, if the person abetted does act with different intention from that of abettor",
+   "punishment": "Same as for offence abetted",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "According as offence abetted is bailable or non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "51": [
+  {
+   "offence": "Abetment of any offence, when one act is abetted and a different act is done; subject to the proviso",
+   "punishment": "Same as for offence intended to be abetted",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "According as offence abetted is bailable or non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "52": [
+  {
+   "offence": "Abettor when liable to cumulative punishment for act abetted and for act done",
+   "punishment": "Same as for offence abetted",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "According as offence abetted is bailable or non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "53": [
+  {
+   "offence": "Abetment of any offence, when an effect is caused by the act abetted different from that intended by the abettor",
+   "punishment": "Same as for offence committed",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "According as offence abetted is bailable or non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "54": [
+  {
+   "offence": "Abetment of any offence, if abettor present when offence is committed",
+   "punishment": "Same as for offence committed",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "According as offence abetted is bailable or non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "55": [
+  {
+   "offence": "Abetment of an offence, punishable with death or imprisonment for life, if the offence be not committed in consequence of the abetment",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  },
+  {
+   "offence": "If an act which causes harm to be done in consequence of the abetment",
+   "punishment": "Imprisonment for 14 years and fine",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "56": [
+  {
+   "offence": "Abetment of an offence, punishable with imprisonment, if the offence be not committed in consequence of the abetment",
+   "punishment": "Imprisonment extending to one-fourth of the longest term provided for the offence, or fine, or both",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "According as offence abetted is bailable or non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  },
+  {
+   "offence": "If the abettor or the person abetted be a public servant whose duty it is to prevent the offence",
+   "punishment": "Imprisonment extending to one-half of the longest term provided for the offence, or fine, or both",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "According as offence abetted is bailable or non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "57": [
+  {
+   "offence": "Abetting commission of an offence by the public or by more than ten persons",
+   "punishment": "Imprisonment which may extend to 7 years and fine",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "According as offence abetted is bailable or non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "58(a)": [
+  {
+   "offence": "Concealing design to commit offence punishable with death or imprisonment for life, if the offence be committed",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "58(b)": [
+  {
+   "offence": "If offence be not committed",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "59(a)": [
+  {
+   "offence": "A public servant concealing a design to commit an offence which it is his duty to prevent, if the offence be committed",
+   "punishment": "Imprisonment extending to one-half of the longest term provided for the offence, or fine, or both",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "According as offence abetted is bailable or non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "59(b)": [
+  {
+   "offence": "If the offence be punishable with death or imprisonment for life",
+   "punishment": "Imprisonment for 10 years",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "59(c)": [
+  {
+   "offence": "If the offence be not committed",
+   "punishment": "Imprisonment extending to one-fourth of the longest term provided for the offence, or fine, or both",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "60(a)": [
+  {
+   "offence": "Concealing a design to commit an offence punishable with imprisonment, if offence be committed",
+   "punishment": "Imprisonment extending to one-fourth of the longest term provided for the offence, or fine, or both",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "According as offence abetted is bailable or non-bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "60(b)": [
+  {
+   "offence": "If the offence be not committed",
+   "punishment": "Imprisonment extending to one-eighth part of the longest term provided for the offence, or fine, or both",
+   "cognizable": "According as offence abetted is cognizable or non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court by which offence abetted is triable"
+  }
+ ],
+ "61(2)(a)": [
+  {
+   "offence": "Criminal conspiracy to commit an offence punishable with death, imprisonment for life or rigorous imprisonment for a term of 2 years or upwards",
+   "punishment": "Same as for abetment of the offence which is the object of the conspiracy",
+   "cognizable": "According as the offence which is the object of conspiracy is cognizable or non-cognizable",
+   "bailable": "According as offence which is object of conspiracy is bailable or non-bailable",
+   "triable_by": "Court by which abetment of the offence which is the object of conspiracy is triable"
+  }
+ ],
+ "61(2)(b)": [
+  {
+   "offence": "Any other criminal conspiracy",
+   "punishment": "Imprisonment for 6 months, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "62": [
+  {
+   "offence": "Attempting to commit offence punishable with imprisonment for life, or imprisonment, and in such attempt doing any act towards the commission of the offence",
+   "punishment": "One half of the imprisonment for life, or imprisonment not exceeding one-half of the longest term, provided for the offence, or fine, or both",
+   "cognizable": "According as the offence is cognizable or non-cognizable",
+   "bailable": "According as the offence attempted by the offender is bailable or non-bailable",
+   "triable_by": "The court by which the offence attempted is triable"
+  }
+ ],
+ "64(1)": [
+  {
+   "offence": "Rape",
+   "punishment": "Rigorous imprisonment for not less than 10 years but which may extend to imprisonment for life, and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "64(2)": [
+  {
+   "offence": "Rape by a police officer or a public servant or member of armed forces or a person being on the management or on the staff of a jail, remand home or other place of custody or women's or children's institution or by a person on the management or on the staff of a hospital, and rape committed by a person in a position of trust or authority towards the person raped or by a near relative of the person raped",
+   "punishment": "Rigorous imprisonment for not less than 10 years but which may extend to imprisonment for life which shall mean the remainder of that person's natural life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "65(1)": [
+  {
+   "offence": "Persons committing offence of rape on a woman under sixteen years of age",
+   "punishment": "Rigorous imprisonment for not less than 20 years but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "65(2)": [
+  {
+   "offence": "Persons committing offence of rape on a woman under twelve years of age",
+   "punishment": "Rigorous imprisonment for not less than 20 years but which may extend to imprisonment for life which shall mean imprisonment for the remainder of that person's natural life and with fine or death",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "66": [
+  {
+   "offence": "Person committing an offence of rape and inflicting injury which causes death or causes the woman to be in a persistent vegetative state",
+   "punishment": "Rigorous imprisonment for not less than 20 years but which may extend to imprisonment for life which shall mean imprisonment for the remainder of that person's natural life or death",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "67": [
+  {
+   "offence": "Sexual intercourse by husband upon his wife during separation",
+   "punishment": "Imprisonment for not less than 2 years but which may extend to 7 years and fine",
+   "cognizable": "Cognizable (only on the complaint of the victim)",
+   "bailable": "Bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "68": [
+  {
+   "offence": "Sexual intercourse by a person in authority, etc",
+   "punishment": "Rigorous imprisonment for not less than 5 years, but which may extend to 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "69": [
+  {
+   "offence": "Sexual intercourse by employing deceitful means, etc",
+   "punishment": "Imprisonment which may extend to 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "70(1)": [
+  {
+   "offence": "Gang rape",
+   "punishment": "Rigorous imprisonment for not less than 20 years but which may extend to imprisonment for life which shall mean imprisonment for the remainder of that person's natural life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "70(2)": [
+  {
+   "offence": "Gang rape on a woman under eighteen years of age",
+   "punishment": "Imprisonment for life which shall mean imprisonment for the remainder of that person's natural life and with fine or with death",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "71": [
+  {
+   "offence": "Repeat offenders",
+   "punishment": "Imprisonment for life which shall mean imprisonment for the remainder of that person's natural life or with death",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "72(1)": [
+  {
+   "offence": "Disclosure of identity of the victim of certain offences, etc",
+   "punishment": "Imprisonment for 2 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "73": [
+  {
+   "offence": "Printing or publication of a proceeding without prior permission of court",
+   "punishment": "Imprisonment for 2 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "74": [
+  {
+   "offence": "Assault or use of criminal force to woman with intent to outrage her modesty",
+   "punishment": "Imprisonment for 1 year which may extend to 5 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "75(2)": [
+  {
+   "offence": "Sexual harassment and punishment for sexual harassment specified in clause (i) or clause (ii) or clause (iii) of sub-section (1)",
+   "punishment": "Rigorous imprisonment with 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "75(3)": [
+  {
+   "offence": "Sexual harassment and punishment for sexual harassment specified in clause (iv) of sub-section (1)",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "76": [
+  {
+   "offence": "Assault or use of criminal force to woman with intent to disrobe",
+   "punishment": "Imprisonment for not less than 3 years but which may extend to 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "77": [
+  {
+   "offence": "Voyeurism",
+   "punishment": "Imprisonment for not less than 1 year but which may extend to 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court of Session"
+  },
+  {
+   "offence": "Second or subsequent conviction",
+   "punishment": "Imprisonment for not less than 3 years but which may extend to 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "78(2)": [
+  {
+   "offence": "Stalking",
+   "punishment": "Imprisonment up to 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  },
+  {
+   "offence": "Second or subsequent conviction",
+   "punishment": "Imprisonment up to 5 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "79": [
+  {
+   "offence": "Uttering any word or making any gesture intended to insult the modesty of a woman, etc",
+   "punishment": "Simple imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "80(2)": [
+  {
+   "offence": "Dowry death",
+   "punishment": "Imprisonment for not less than 7 years but which may extend to imprisonment for life",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "81": [
+  {
+   "offence": "A man by deceit causing a woman not lawfully married to him to believe, that she is lawfully married to him and to cohabit with him in that belief",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "82(1)": [
+  {
+   "offence": "Marrying again during the life time of a husband or wife",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "82(2)": [
+  {
+   "offence": "Same offence with concealment of the former marriage from the person with whom subsequent marriage is contracted",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "83": [
+  {
+   "offence": "A person with fraudulent intention going through the ceremony of being married, knowing that he is not thereby lawfully married",
+   "punishment": "Imprisonment up to 7 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "84": [
+  {
+   "offence": "Enticing or taking away or detaining with a criminal intent a married woman",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "85": [
+  {
+   "offence": "Punishment for subjecting a married woman to cruelty",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable if information relating to the commission of the offence is given to an officer in charge of a police station by the person aggrieved by the offence or by any person related to her by blood, marriage or adoption or if there is no such relative, by any public servant belonging to such class or category as may be notified by the State Government in this behalf",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "87": [
+  {
+   "offence": "Kidnapping, abducting or inducing woman to compel her marriage, etc",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "88": [
+  {
+   "offence": "Causing miscarriage",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  },
+  {
+   "offence": "If the woman be quick with child",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "89": [
+  {
+   "offence": "Causing miscarriage without women's consent",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "90(1)": [
+  {
+   "offence": "Death caused by an act done with intent to cause miscarriage",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "90(2)": [
+  {
+   "offence": "If act done without women's consent",
+   "punishment": "Imprisonment for life, or as above",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "91": [
+  {
+   "offence": "Act done with intent to prevent a child being born alive, or to cause it to die after its birth",
+   "punishment": "Imprisonment for 10 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "92": [
+  {
+   "offence": "Causing death of a quick unborn child by an act amounting to culpable homicide",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "93": [
+  {
+   "offence": "Exposure of a child under 12 years of age by parent or person having care of it with intention of wholly abandoning it",
+   "punishment": "Imprisonment for 7 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "94": [
+  {
+   "offence": "Concealment of birth by secret disposal of dead body",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "95": [
+  {
+   "offence": "Hiring, employing or engaging a child to commit an offence",
+   "punishment": "Imprisonment for not less than 3 years but which may extend to 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  },
+  {
+   "offence": "If offence be committed",
+   "punishment": "Same as for the offence committed",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court by which offence committed is triable"
+  }
+ ],
+ "96": [
+  {
+   "offence": "Procuration of child",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "97": [
+  {
+   "offence": "Kidnapping or abducting a child under ten years with intent to steal from its person",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "98": [
+  {
+   "offence": "Selling child for purposes of prostitution, etc",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "99": [
+  {
+   "offence": "Buying child for purposes of prostitution, etc",
+   "punishment": "Imprisonment for not less than 7 years but which may extend to 14 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "103(1)": [
+  {
+   "offence": "Murder",
+   "punishment": "Death or imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "103(2)": [
+  {
+   "offence": "Murder by group of five or more persons",
+   "punishment": "Death or with imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "104": [
+  {
+   "offence": "Murder by life-convict",
+   "punishment": "Death or imprisonment for life, which shall mean the remainder of that person's natural life",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "105": [
+  {
+   "offence": "Culpable homicide not amounting to murder, if act by which the death is caused is done with intention of causing death, etc",
+   "punishment": "Imprisonment for life, or Imprisonment for not less than 5 years but which may extend to 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  },
+  {
+   "offence": "If act be done with knowledge that it is likely to cause death, but without any intention to cause death, etc",
+   "punishment": "Imprisonment for 10 years and with fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "106(1)": [
+  {
+   "offence": "Causing death by negligence",
+   "punishment": "Imprisonment for 5 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  },
+  {
+   "offence": "Causing death by negligence by registered medical practitioner",
+   "punishment": "Imprisonment for 2 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "107": [
+  {
+   "offence": "Abetment of suicide of child or person of unsound mind, etc",
+   "punishment": "Death, or imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "108": [
+  {
+   "offence": "Abetment of suicide",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "109(1)": [
+  {
+   "offence": "Attempt to murder",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  },
+  {
+   "offence": "If such act causes hurt to any person",
+   "punishment": "Imprisonment for life, or as above",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "109(2)": [
+  {
+   "offence": "Attempt by life-convict to murder, if hurt is caused",
+   "punishment": "Death, or imprisonment for life which shall mean the remainder of that person's natural life",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "110": [
+  {
+   "offence": "Attempt to commit culpable homicide",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  },
+  {
+   "offence": "If such act causes hurt to any person",
+   "punishment": "Imprisonment for 7 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "111(2)(a)": [
+  {
+   "offence": "Organised crime resulting in death of any person",
+   "punishment": "Death or imprisonment for life and fine of not less than 10 lakh rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "111(2)(b)": [
+  {
+   "offence": "In any other case",
+   "punishment": "Imprisonment for not less than 5 years but which may extend to imprisonment for life and fine of not less than 5 lakh rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "111(3)": [
+  {
+   "offence": "Abetting, attempting, conspiring or knowingly facilitating the commission of organised crime",
+   "punishment": "Imprisonment for not less than 5 years but which may extend to imprisonment for life and fine of not less than 5 lakh rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "111(4)": [
+  {
+   "offence": "Being a member of an organised crime syndicate",
+   "punishment": "Imprisonment for not less than 5 years but which may extend to imprisonment for life and fine of not less than 5 lakh rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "111(5)": [
+  {
+   "offence": "Intentionally harbouring or concealing any person who committed offence of organised crime",
+   "punishment": "Imprisonment for not less than 3 years but which may extend to imprisonment for life and fine of not less than 5 lakh rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "111(6)": [
+  {
+   "offence": "Possessing property derived, or obtained from the commission of organised crime",
+   "punishment": "Imprisonment for not less than 3 years but which may extend to imprisonment for life and fine of not less than 2 lakh rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "111(7)": [
+  {
+   "offence": "Possessing property on behalf of a member of an organised crime syndicate",
+   "punishment": "Imprisonment for not less than 3 years but which may extend to imprisonment for 10 years and fine of not less than 1 lakh rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "112": [
+  {
+   "offence": "Petty Organised crime",
+   "punishment": "Imprisonment for not less than 1 year but which may extend to 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "113(2)(a)": [
+  {
+   "offence": "Terrorist act resulting in the death of any person",
+   "punishment": "Death or imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "113(2)(b)": [
+  {
+   "offence": "In any other case",
+   "punishment": "Imprisonment for not less than 5 years but which may extend to imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "113(3)": [
+  {
+   "offence": "Conspiring, attempting, abetting, etc., or knowingly facilitating the commission of terrorist act",
+   "punishment": "Imprisonment for not less than 5 years but which may extend to imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "113(4)": [
+  {
+   "offence": "Organising camps, training, etc., for commission of terrorist act",
+   "punishment": "Imprisonment for not less than 5 years but which may extend to imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "113(5)": [
+  {
+   "offence": "Being a member of an organisation involved in terrorist act",
+   "punishment": "Imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "113(6)": [
+  {
+   "offence": "Harbouring, concealing, etc., of any person who committed a terrorist act",
+   "punishment": "Imprisonment for not less than 3 years but which may extend to imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "113(7)": [
+  {
+   "offence": "Possessing property derived or obtained from commission of terrorist act",
+   "punishment": "Imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "115(2)": [
+  {
+   "offence": "Voluntarily causing hurt",
+   "punishment": "Imprisonment for 1 year or fine of 10,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "117(2)": [
+  {
+   "offence": "Voluntarily causing grievous hurt",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "117(3)": [
+  {
+   "offence": "If hurt to results in permanent disability or persistent vegetative state",
+   "punishment": "Rigorous imprisonment for not less than 10 years but which may extend to imprisonment for life which shall mean the remainder of that person's natural life",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "117(4)": [
+  {
+   "offence": "Grievous hurt caused by a group of 5 or more persons",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "118(1)": [
+  {
+   "offence": "Voluntarily causing hurt by dangerous weapons or means",
+   "punishment": "Imprisonment for 3 years, or fine of 20,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "118(2)": [
+  {
+   "offence": "Voluntarily causing grievous hurt by dangerous weapons or means [except as provided in section 122(2)]",
+   "punishment": "Imprisonment for life or imprisonment of not less than 1 year but which may extend to 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "119(1)": [
+  {
+   "offence": "Voluntarily causing hurt to extort property, or to constrain to an illegal act",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "119(2)": [
+  {
+   "offence": "Voluntarily causing grievous hurt for any purpose referred to in sub-section (1)",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "120(1)": [
+  {
+   "offence": "Voluntarily causing hurt to extort confession or information, or to compel restoration of property, etc",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "120(2)": [
+  {
+   "offence": "Voluntarily causing grievous hurt to extort confession or information, or to compel restoration of property, etc",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "121(1)": [
+  {
+   "offence": "Voluntarily causing hurt to deter public servant from his duty",
+   "punishment": "Imprisonment for 5 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "121(2)": [
+  {
+   "offence": "Voluntarily causing grievous hurt to deter public servant from his duty",
+   "punishment": "Imprisonment not less than 1 year, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "122(1)": [
+  {
+   "offence": "Voluntarily causing hurt on grave and sudden provocation, not intending to hurt any other than the person who gave the provocation",
+   "punishment": "Imprisonment for 1 month, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "122(2)": [
+  {
+   "offence": "Causing grievous hurt on grave and sudden provocation, not intending to hurt any other than the person who gave the provocation",
+   "punishment": "Imprisonment for 5 years, or fine of 10,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "123": [
+  {
+   "offence": "Causing hurt by means of poison, etc., with intent to commit an offence",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "124(1)": [
+  {
+   "offence": "Voluntarily causing grievous hurt by use of acid, etc",
+   "punishment": "Imprisonment for not less than 10 years but which may extend to imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "124(2)": [
+  {
+   "offence": "Voluntarily throwing or attempting to throw acid",
+   "punishment": "Imprisonment for 5 years but which may extend to 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "125": [
+  {
+   "offence": "Doing any act endangering human life or personal safety of others",
+   "punishment": "Imprisonment for 3 months, or fine of 2,500 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "125(a)": [
+  {
+   "offence": "Where hurt is caused",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "125(b)": [
+  {
+   "offence": "Where grievous hurt is caused",
+   "punishment": "Imprisonment for 3 years, or fine of 10,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "126(2)": [
+  {
+   "offence": "Wrongfully restraining any person",
+   "punishment": "Simple imprisonment for 1 month, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "127(2)": [
+  {
+   "offence": "Wrongfully confining any person",
+   "punishment": "Imprisonment for 1 year, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "127(3)": [
+  {
+   "offence": "Wrongfully confining for three or more days",
+   "punishment": "Imprisonment for 3 years, or fine of 10,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "127(4)": [
+  {
+   "offence": "Wrongfully confining for 10 or more days",
+   "punishment": "Imprisonment for 5 years and fine of 10,000 rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "127(5)": [
+  {
+   "offence": "Keeping any person in wrongful confinement, knowing that a writ has been issued for his liberation",
+   "punishment": "Imprisonment for 2 years in addition to any term of imprisonment to under any other section and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "127(6)": [
+  {
+   "offence": "Wrongful confinement in secret",
+   "punishment": "Imprisonment for 3 years in addition to other punishment which he is liable to and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "127(7)": [
+  {
+   "offence": "Wrongful confinement for the purpose of extorting property, or constraining to an illegal act, etc",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "127(8)": [
+  {
+   "offence": "Wrongful confinement for the purpose of extorting confession or information, or for compelling restoration of property, etc",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "131": [
+  {
+   "offence": "Assault or criminal force otherwise than on grave provocation",
+   "punishment": "Imprisonment for 3 months, or fine of 1,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "132": [
+  {
+   "offence": "Assault or use of criminal force to deter public servant from discharge of his duty",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "133": [
+  {
+   "offence": "Assault or criminal force with intent to dishonour a person, otherwise than on grave and sudden provocation",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "134": [
+  {
+   "offence": "Assault or criminal force in attempt to commit theft of property worn or carried by a person",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "135": [
+  {
+   "offence": "Assault or use of criminal force in attempt wrongfully to confine a person",
+   "punishment": "Imprisonment for 1 year, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "136": [
+  {
+   "offence": "Assault or use of criminal force on grave and sudden provocation",
+   "punishment": "Simple imprisonment for one month, or fine of 1,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "137(2)": [
+  {
+   "offence": "Kidnapping",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "139(1)": [
+  {
+   "offence": "Kidnapping a child for purposes of begging",
+   "punishment": "Rigorous imprisonment not be less than 10 years but which may extend to imprisonment for life, and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "139(2)": [
+  {
+   "offence": "Maiming a child for purposes of begging",
+   "punishment": "Imprisonment not be less than 20 years which may extend to remainder of that person's natural life, and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "140(1)": [
+  {
+   "offence": "Kidnapping or abducting in order to murder",
+   "punishment": "Imprisonment for life, or rigorous imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "140(2)": [
+  {
+   "offence": "Kidnapping for ransom, etc",
+   "punishment": "Death, or imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "140(3)": [
+  {
+   "offence": "Kidnapping or abducting with intent secretly and wrongfully to confine a person",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "140(4)": [
+  {
+   "offence": "Kidnapping or abducting in order to subject a person to grievous hurt, slavery, etc",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "141": [
+  {
+   "offence": "Importation of a girl or boy from foreign country",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "142": [
+  {
+   "offence": "Wrongfully concealing or keeping in confinement, kidnapped or abducted person",
+   "punishment": "Punishment for kidnapping or abduction",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court by which the kidnapping or abduction is triable"
+  }
+ ],
+ "143(2)": [
+  {
+   "offence": "Trafficking of person",
+   "punishment": "Rigorous imprisonment for not less than 7 years but which may extend to 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "143(3)": [
+  {
+   "offence": "Trafficking of more than one person",
+   "punishment": "Rigorous imprisonment for not less than 10 years but which may extend to imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "143(4)": [
+  {
+   "offence": "Trafficking of a child",
+   "punishment": "Rigorous imprisonment for not less than 10 years but which may extend to imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "143(5)": [
+  {
+   "offence": "Trafficking of more than one child",
+   "punishment": "Rigorous imprisonment for not less than 14 years but which may extend to imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "143(6)": [
+  {
+   "offence": "Person convicted of offence of trafficking of child on more than one occasion",
+   "punishment": "Imprisonment for life which shall mean the remainder of that person's natural life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "143(7)": [
+  {
+   "offence": "Public servant or a police officer involved in trafficking of child",
+   "punishment": "Imprisonment for life which shall mean the remainder of that person's natural life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "144(1)": [
+  {
+   "offence": "Exploitation of a trafficked child",
+   "punishment": "Rigorous imprisonment for not less than 5 years but which may extend to 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "144(2)": [
+  {
+   "offence": "Exploitation of a trafficked person",
+   "punishment": "Rigorous imprisonment for not less than 3 years but which may extend to 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "145": [
+  {
+   "offence": "Habitual dealing in slaves",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "146": [
+  {
+   "offence": "Unlawful compulsory labour",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "147": [
+  {
+   "offence": "Waging or attempting to wage war, or abetting the waging of war, against the Government of India",
+   "punishment": "Death, or imprisonment for life and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "148": [
+  {
+   "offence": "Conspiring to commit certain offences against the State",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "149": [
+  {
+   "offence": "Collecting arms, etc., with the intention of waging war against the Government of India",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "150": [
+  {
+   "offence": "Concealing with intent to facilitate a design to wage war",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "151": [
+  {
+   "offence": "Assaulting President, Governor, etc., with intent to compel or restrain the exercise of any lawful power",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "152": [
+  {
+   "offence": "Act endangering sovereignty, unity and integrity of India",
+   "punishment": "Imprisonment for life, or imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "153": [
+  {
+   "offence": "Waging war against Government of any foreign State at peace with the Government of India",
+   "punishment": "Imprisonment for life and fine, or imprisonment for 7 years and fine, or fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "154": [
+  {
+   "offence": "Committing depredation on the territories of any foreign state at peace with the Government of India",
+   "punishment": "Imprisonment for 7 years and fine, and forfeiture of certain property",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "155": [
+  {
+   "offence": "Receiving property taken by war or depredation mentioned in sections 153 and 154",
+   "punishment": "Imprisonment for 7 years and fine, and forfeiture of certain property",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "156": [
+  {
+   "offence": "Public servant voluntarily allowing prisoner of state or war in his custody to escape",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "157": [
+  {
+   "offence": "Public servant negligently suffering prisoner of State or war in his custody to escape",
+   "punishment": "Simple imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "158": [
+  {
+   "offence": "Aiding escape of, rescuing or harbouring such prisoner",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "159": [
+  {
+   "offence": "Abetting mutiny, or attempting to seduce an officer, soldier, sailor or airman from his allegiance or duty",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "160": [
+  {
+   "offence": "Abetment of mutiny, if mutiny is committed in consequence thereof",
+   "punishment": "Death, or imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "161": [
+  {
+   "offence": "Abetment of assault by an officer, soldier, sailor or airman on his superior officer, when in execution of his office",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "162": [
+  {
+   "offence": "Abetment of such assault, if the assault committed",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "163": [
+  {
+   "offence": "Abetment of the desertion of an officer, soldier, sailor or airman",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "164": [
+  {
+   "offence": "Harbouring deserter",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "165": [
+  {
+   "offence": "Deserter concealed on board merchant vessel through negligence of master or person in charge thereof",
+   "punishment": "Fine of 3,000 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "166": [
+  {
+   "offence": "Abetment of act of insubordination by an officer, soldier, sailor or airman if the offence be committed in consequence",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "168": [
+  {
+   "offence": "Wearing garb or carrying token used by soldier, sailor or airman",
+   "punishment": "Imprisonment for 3 months, or fine of 2,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "173": [
+  {
+   "offence": "Bribery",
+   "punishment": "Imprisonment for 1 year or fine, or both, or if treating only, fine only",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "174": [
+  {
+   "offence": "Undue influence or personation at an election",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "175": [
+  {
+   "offence": "False statement in connection with an election",
+   "punishment": "Fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "176": [
+  {
+   "offence": "Illegal payments in connection with elections",
+   "punishment": "Fine of 10,000 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "177": [
+  {
+   "offence": "Failure to keep election accounts",
+   "punishment": "Fine of 5,000 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "178": [
+  {
+   "offence": "Counterfeiting coins, government stamps, currency-notes or bank-notes",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "179": [
+  {
+   "offence": "Using as genuine forged or counterfeit coin, Government stamp currency-notes or bank-notes",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "180": [
+  {
+   "offence": "Possession of forged or counterfeit coin, Government stamp, currency-notes or bank-notes",
+   "punishment": "Imprisonment for 7 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "181": [
+  {
+   "offence": "Making, buying, selling or possessing machinery, instrument or material for forging or counterfeiting coins, Government stamp, currency-notes or bank-notes",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "182(1)": [
+  {
+   "offence": "Making or using documents resembling currency-notes or bank-notes",
+   "punishment": "Fine of 300 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "182(2)": [
+  {
+   "offence": "On refusal to disclose the name and address of the printer",
+   "punishment": "Fine of 600 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "183": [
+  {
+   "offence": "Effacing any writing from a substance bearing a Government stamp, removing from a document a stamp used for it, with intent to cause a loss to Government",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "184": [
+  {
+   "offence": "Using a Government stamp known to have been before used",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "185": [
+  {
+   "offence": "Erasure of mark denoting that stamps have been used",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "186": [
+  {
+   "offence": "Fictitious stamps",
+   "punishment": "Fine of 200 rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "187": [
+  {
+   "offence": "Person employed in a Mint causing coin to be of a different weight or composition from that fixed by law",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "188": [
+  {
+   "offence": "Unlawfully taking from a Mint any coining instrument",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "189(2)": [
+  {
+   "offence": "Being member of an unlawful assembly",
+   "punishment": "Imprisonment for 6 months, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "189(3)": [
+  {
+   "offence": "Joining or continuing in an unlawful assembly, knowing that it has been commanded to disperse",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "189(4)": [
+  {
+   "offence": "Joining an unlawful assembly armed with any deadly weapon",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "189(5)": [
+  {
+   "offence": "Knowingly joining or continuing in any assembly of five or more persons after it has been commanded to disperse",
+   "punishment": "Imprisonment for 6 months, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "189(6)": [
+  {
+   "offence": "Hiring, engaging or employing persons to take part in an unlawful assembly",
+   "punishment": "The same as for a member of such assembly, and for any offence committed by any member of such assembly",
+   "cognizable": "Cognizable",
+   "bailable": "According as offence is bailable or non-bailable",
+   "triable_by": "The Court by which the offence is triable"
+  }
+ ],
+ "189(7)": [
+  {
+   "offence": "Harbouring persons hired for an unlawful assembly",
+   "punishment": "Imprisonment for 6 months, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "189(8)": [
+  {
+   "offence": "Being hired to take part in an unlawful assembly or riot",
+   "punishment": "Imprisonment for 6 months, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "189(9)": [
+  {
+   "offence": "Or to go armed",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "190": [
+  {
+   "offence": "Every member of unlawful assembly guilty of offence committed in prosecution of common object",
+   "punishment": "The same as for the offence",
+   "cognizable": "According as offence is cognizable or non-cognizable",
+   "bailable": "According as offence is bailable or non-bailable",
+   "triable_by": "The Court by which the offence is triable"
+  }
+ ],
+ "191(2)": [
+  {
+   "offence": "Rioting",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "191(3)": [
+  {
+   "offence": "Rioting, armed with a deadly weapon",
+   "punishment": "Imprisonment for 5 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "192": [
+  {
+   "offence": "Wantonly giving provocation with intent to cause riot, if rioting be committed",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  },
+  {
+   "offence": "If not committed",
+   "punishment": "Imprisonment for 6 months, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "193(1)": [
+  {
+   "offence": "Owner or occupier of land not giving information of riot, etc",
+   "punishment": "Fine of 1,000 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "193(2)": [
+  {
+   "offence": "Person for whose benefit or on whose behalf a riot takes place not using all lawful means to prevent it",
+   "punishment": "Fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "193(3)": [
+  {
+   "offence": "Agent of owner or occupier for whose benefit a riot is committed not using all lawful means to prevent it",
+   "punishment": "Fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "194(2)": [
+  {
+   "offence": "Committing affray",
+   "punishment": "Imprisonment for one month, or fine of 1,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "195(1)": [
+  {
+   "offence": "Assaulting or obstructing public servant when suppressing riot, etc",
+   "punishment": "Imprisonment for 3 years, or fine not less than 25,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "195(2)": [
+  {
+   "offence": "Threatening to assault or attempting to obstruct public servant when suppressing riot, etc",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "196(1)": [
+  {
+   "offence": "Promoting enmity between different groups on ground of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "196(2)": [
+  {
+   "offence": "Promoting enmity between classes in place of worship, etc",
+   "punishment": "Imprisonment for 5 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "197(1)": [
+  {
+   "offence": "Imputations, assertions prejudicial to national integration",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "197(2)": [
+  {
+   "offence": "If committed in a place of public worship, etc",
+   "punishment": "Imprisonment for 5 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "198": [
+  {
+   "offence": "Public servant disobeying direction of the law with intent to cause injury to any person",
+   "punishment": "Simple imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "199": [
+  {
+   "offence": "Public servant disobeying direction under law",
+   "punishment": "Rigorous imprisonment for not less than 6 months which may extend to 2 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "200": [
+  {
+   "offence": "Non-treatment of victim by hospital",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "201": [
+  {
+   "offence": "Public servant framing an incorrect document with intent to cause injury",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "202": [
+  {
+   "offence": "Public servant unlawfully engaging in trade",
+   "punishment": "Simple imprisonment for 1 year, or fine, or both, or community service",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "203": [
+  {
+   "offence": "Public servant unlawfully buying or bidding for property",
+   "punishment": "Simple imprisonment for 2 years, or fine, or both and confiscation of property, if purchased",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "204": [
+  {
+   "offence": "Personating a public servant",
+   "punishment": "Imprisonment for not less than 6 months but which may extend to 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "205": [
+  {
+   "offence": "Wearing garb or carrying token used by public servant with fraudulent intent",
+   "punishment": "Imprisonment for 3 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "206(a)": [
+  {
+   "offence": "Absconding to avoid service of summons or other proceeding from a public servant",
+   "punishment": "Simple imprisonment for 1 month, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "206(b)": [
+  {
+   "offence": "If summons or notice require attendance in person, etc., in a Court",
+   "punishment": "Simple imprisonment for 6 months, or fine of 10,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "207(a)": [
+  {
+   "offence": "Preventing service of summons or other proceeding, or preventing publication thereof",
+   "punishment": "Simple imprisonment for 1 month, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "207(b)": [
+  {
+   "offence": "If summons, etc., require attendance in person, etc., in a Court",
+   "punishment": "Simple imprisonment for 6 months, or fine of 10,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "208(a)": [
+  {
+   "offence": "Non-attendance in obedience to an order from public servant",
+   "punishment": "Simple imprisonment for 1 month, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "208(b)": [
+  {
+   "offence": "If the order requires personal attendance, etc., in a Court",
+   "punishment": "Simple imprisonment for 6 months, or fine of 10,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "209": [
+  {
+   "offence": "Non-appearance in response to a proclamation under section 84 of this Sanhita",
+   "punishment": "Imprisonment for 3 years, or fine, or both, or community service",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  },
+  {
+   "offence": "In a case where declaration has been made under sub-section (4) of section 84 of this Sanhita pronouncing a person as proclaimed offender",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "210(a)": [
+  {
+   "offence": "Omission to produce document to public servant by person legally bound to produce or deliver it",
+   "punishment": "Simple imprisonment for 1 month, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "The Court in which the offence is committed, subject to the provisions of Chapter XXVIII; or, if not committed, in a Court, any Magistrate"
+  }
+ ],
+ "210(b)": [
+  {
+   "offence": "If the document is required to be produced in or delivered to a Court",
+   "punishment": "Simple imprisonment for 6 months, or fine of 10,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "The Court in which the offence is committed, subject to the provisions of Chapter XXVIII; or, if not committed, in a Court, any Magistrate"
+  }
+ ],
+ "211(a)": [
+  {
+   "offence": "Intentional omission to give notice or information to public servant by person legally bound to give it",
+   "punishment": "Simple imprisonment for 1 month, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "211(b)": [
+  {
+   "offence": "If the notice or information required respects the commission of an offence, etc",
+   "punishment": "Simple imprisonment for 6 months, or fine of 10,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "211(c)": [
+  {
+   "offence": "If the notice or information is required by an order passed under sub-section (1) of section 394 of this Sanhita",
+   "punishment": "Imprisonment for 6 months, or fine of 1,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "212(a)": [
+  {
+   "offence": "Knowingly furnishing false information to public servant",
+   "punishment": "Simple imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "212(b)": [
+  {
+   "offence": "If the information required respects the commission of an offence, etc",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "213": [
+  {
+   "offence": "Refusing oath when duly required to take oath by a public servant",
+   "punishment": "Simple imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "The Court in which the offence is committed, subject to the provisions of Chapter XXVIII; or, if not committed, in a Court, any Magistrate"
+  }
+ ],
+ "214": [
+  {
+   "offence": "Being legally bound to state truth, and refusing to answer public servant authorised to question",
+   "punishment": "Simple imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "The Court in which the offence is committed, subject to the provisions of Chapter XXVIII; or, if not committed, in a Court, any Magistrate"
+  }
+ ],
+ "215": [
+  {
+   "offence": "Refusing to sign a statement made to a public servant when legally required to do so",
+   "punishment": "Simple imprisonment for 3 months, or fine of 3,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "The Court in which the offence is committed, subject to the provisions of Chapter XXVIII; or, if not committed, in a Court, any Magistrate"
+  }
+ ],
+ "216": [
+  {
+   "offence": "Knowingly stating to a public servant on oath as true that which is false",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "217": [
+  {
+   "offence": "Giving false information to a public servant in order to cause him to use his lawful power to the injury or annoyance of any person",
+   "punishment": "Imprisonment for 1 year, or with fine of 10,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "218": [
+  {
+   "offence": "Resistance to the taking of property by the lawful authority of a public servant",
+   "punishment": "Imprisonment for 6 months, or fine of 10,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "219": [
+  {
+   "offence": "Obstructing sale of property offered for sale by authority of a public servant",
+   "punishment": "Imprisonment for 1 month, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "220": [
+  {
+   "offence": "Illegal purchase or bid for property offered for sale by authority of public servant",
+   "punishment": "Imprisonment for 1 month, or fine of 200 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "221": [
+  {
+   "offence": "Obstructing public servant in discharge of his public functions",
+   "punishment": "Imprisonment for 3 months, or fine of 2,500 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "222(a)": [
+  {
+   "offence": "Omission to assist public servant when bound by law to give such assistance",
+   "punishment": "Simple imprisonment for 1 month, or fine of 2,500 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "222(b)": [
+  {
+   "offence": "Wilfully neglecting to aid a public servant who demands aid in the execution of process, the prevention of offences, etc",
+   "punishment": "Simple imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "223(a)": [
+  {
+   "offence": "Disobedience to an order lawfully promulgated by a public servant, if such disobedience causes obstruction, annoyance or injury to persons lawfully employed",
+   "punishment": "Simple imprisonment for 6 months, or fine of 2,500 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "223(b)": [
+  {
+   "offence": "If such disobedience causes danger to human life, health or safety, or causes or tends to cause a riot or affray",
+   "punishment": "Imprisonment for 1 year, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "224": [
+  {
+   "offence": "Threat of injury to public servant, etc",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "225": [
+  {
+   "offence": "Threat of injury to induce person to refrain from applying for protection to public servant",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "226": [
+  {
+   "offence": "Attempt to commit suicide to compel or restraint exercise of lawful power",
+   "punishment": "Imprisonment for 1 year, or fine, or both, or community service",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "229(1)": [
+  {
+   "offence": "Intentionally giving or fabricating false evidence in a judicial proceeding",
+   "punishment": "Imprisonment for 7 years and 10,000 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "229(2)": [
+  {
+   "offence": "Giving or fabricating false evidence in any other case",
+   "punishment": "Imprisonment for 3 years and 5,000 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "230(1)": [
+  {
+   "offence": "Giving or fabricating false evidence with intent to cause any person to be convicted of capital offence",
+   "punishment": "Imprisonment for life, or rigorous imprisonment for 10 years and 50,000 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "230(2)": [
+  {
+   "offence": "If innocent person be thereby convicted and executed",
+   "punishment": "Death, or as above",
+   "cognizable": "Non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "231": [
+  {
+   "offence": "Giving or fabricating false evidence with intent to procure conviction of an offence punishable with imprisonment for life or with imprisonment for 7 years, or upwards",
+   "punishment": "The same as for the offence",
+   "cognizable": "Non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "232(1)": [
+  {
+   "offence": "Threatening any person to give false evidence",
+   "punishment": "Imprisonment for 7 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court by which offence of giving false evidence is triable"
+  }
+ ],
+ "232(2)": [
+  {
+   "offence": "If innocent person is convicted and sentenced in consequence of false evidence with death, or imprisonment for more than 7 years",
+   "punishment": "The same as for the offence",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court by which offence of giving false evidence is triable"
+  }
+ ],
+ "233": [
+  {
+   "offence": "Using in a judicial proceeding evidence known to be false or fabricated",
+   "punishment": "The same as for giving or fabricating false evidence",
+   "cognizable": "Non-cognizable",
+   "bailable": "According as offence of giving such evidence is bailable or non-bailable",
+   "triable_by": "Court by which offence of giving or fabricating false evidence is triable"
+  }
+ ],
+ "234": [
+  {
+   "offence": "Knowingly issuing or signing a false certificate relating to any fact of which such certificate is by law admissible in evidence",
+   "punishment": "The same as for giving false evidence",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court by which offence of giving false evidence is triable"
+  }
+ ],
+ "235": [
+  {
+   "offence": "Using as a true certificate one known to be false in a material point",
+   "punishment": "The same as for giving false evidence",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court by which offence of giving false evidence is triable"
+  }
+ ],
+ "236": [
+  {
+   "offence": "False statement made in any declaration which is by law receivable as evidence",
+   "punishment": "The same as for giving false evidence",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court by which offence of giving false evidence is triable"
+  }
+ ],
+ "237": [
+  {
+   "offence": "Using as true any such declaration known to be false",
+   "punishment": "The same as for giving false evidence",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court by which offence of giving false evidence is triable"
+  }
+ ],
+ "238(a)": [
+  {
+   "offence": "Causing disappearance of evidence of an offence committed, or giving false information touching it to screen the offender, if a capital offence",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "According as the offence in relation to which disappearance of evidence is caused is cognizable or non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "238(b)": [
+  {
+   "offence": "If punishable with imprisonment for life or imprisonment for 10 years",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "238(c)": [
+  {
+   "offence": "If punishable with less than 10 years' imprisonment",
+   "punishment": "Imprisonment for one-fourth of the longest term provided for the offence, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court by which the offence is triable"
+  }
+ ],
+ "239": [
+  {
+   "offence": "Intentional omission to give information of an offence by a person legally bound to inform",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "240": [
+  {
+   "offence": "Giving false information respecting an offence committed",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "241": [
+  {
+   "offence": "Secreting or destroying any document to prevent its production as evidence",
+   "punishment": "Imprisonment for 3 years, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "242": [
+  {
+   "offence": "False personation for the purpose of any act or proceeding in a suit or criminal prosecution, or for becoming bail or security",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "243": [
+  {
+   "offence": "Fraudulent removal or concealment, etc., of property to prevent its seizure as a forfeiture or in satisfaction of a fine under sentence, or in execution of a decree",
+   "punishment": "Imprisonment for 3 years, or fine, of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "244": [
+  {
+   "offence": "Claiming property without right, or practising deception touching any right to it, to prevent its being taken as a forfeiture, or in satisfaction of a fine under sentence, or in execution of a decree",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "245": [
+  {
+   "offence": "Fraudulently suffering a decree to pass for a sum not due, or suffering decree to be executed after it has been satisfied",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "246": [
+  {
+   "offence": "False claim in a Court",
+   "punishment": "Imprisonment for 2 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "247": [
+  {
+   "offence": "Fraudulently obtaining a decree for a sum not due, or causing a decree to be executed after it has been satisfied",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "248(a)": [
+  {
+   "offence": "False charge of offence made with intent to injure",
+   "punishment": "Imprisonment for 5 years, or fine of 2 lakh rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "248(b)": [
+  {
+   "offence": "Criminal proceeding instituted on a false charge of an offence punishable with death, imprisonment for life, or imprisonment for ten years or upwards",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "249(a)": [
+  {
+   "offence": "Harbouring an offender, if the offence is punishable with death",
+   "punishment": "Imprisonment for 5 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "249(b)": [
+  {
+   "offence": "If punishable with imprisonment for life or with imprisonment for 10 years",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "249(c)": [
+  {
+   "offence": "If punishable with imprisonment for 1 year and not for 10 years",
+   "punishment": "Imprisonment for one-fourth of the longest term, and of the descriptions, provided for the offence, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "250(a)": [
+  {
+   "offence": "Taking gift, etc., to screen an offender from punishment if the offence is punishable with death",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "250(b)": [
+  {
+   "offence": "If punishable with imprisonment for life or with imprisonment for 10 years",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "250(c)": [
+  {
+   "offence": "If punishable with imprisonment for less than 10 years",
+   "punishment": "Imprisonment for one-fourth of the longest term provided for the offence, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "251(a)": [
+  {
+   "offence": "Offering gift or restoration of property in consideration of screening offender if the offence is punishable with death",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "251(b)": [
+  {
+   "offence": "If punishable with imprisonment for life or with imprisonment for 10 years",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "251(c)": [
+  {
+   "offence": "If punishable with imprisonment for less than 10 years",
+   "punishment": "Imprisonment for one-fourth of the longest term, provided for the offence, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "252": [
+  {
+   "offence": "Taking gift to help to recover movable property of which a person has been deprived by an offence without causing apprehension of offender",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "253(a)": [
+  {
+   "offence": "Harbouring an offender who has escaped from custody, or whose apprehension has been ordered, if the offence is punishable with death",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "253(b)": [
+  {
+   "offence": "If punishable with imprisonment for life or with imprisonment for 10 years",
+   "punishment": "Imprisonment for 3 years, with or without fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "253(c)": [
+  {
+   "offence": "If punishable with imprisonment for 1 year and not for 10 years",
+   "punishment": "Imprisonment for one-fourth of the longest term provided for the offence, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "254": [
+  {
+   "offence": "Harbouring robbers or dacoits",
+   "punishment": "Rigorous imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "255": [
+  {
+   "offence": "Public servant disobeying a direction of law with intent to save person from punishment, or property from forfeiture",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "256": [
+  {
+   "offence": "Public servant framing an incorrect record or writing with intent to save person from punishment, or property from forfeiture",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "257": [
+  {
+   "offence": "Public servant in a judicial proceeding corruptly making and pronouncing an order, report, etc. contrary to law",
+   "punishment": "Imprisonment for 7 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "258": [
+  {
+   "offence": "Commitment for trial or confinement by a person having authority, who knows that he is acting contrary to law",
+   "punishment": "Imprisonment for 7 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "259(a)": [
+  {
+   "offence": "Intentional omission to apprehend on the part of a public servant bound by law to apprehend an offender, if the offence is punishable with death",
+   "punishment": "Imprisonment for 7 years, with or without fine",
+   "cognizable": "According as the offence in relation to which such omission has been made is cognizable or non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "259(b)": [
+  {
+   "offence": "If punishable with imprisonment for life or imprisonment for 10 years",
+   "punishment": "Imprisonment for 3 years, with or without fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "259(c)": [
+  {
+   "offence": "If punishable with imprisonment for less than 10 years",
+   "punishment": "Imprisonment for 2 years, with or without fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "260(a)": [
+  {
+   "offence": "Intentional omission to apprehend on the part of a public servant bound by law to apprehend person under sentence of a Court if under sentence of death",
+   "punishment": "Imprisonment for life, or imprisonment for 14 years, with or without fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "260(b)": [
+  {
+   "offence": "If under sentence of imprisonment for life or imprisonment for 10 years, or upwards",
+   "punishment": "Imprisonment for 7 years, with or without fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "260(c)": [
+  {
+   "offence": "If under sentence of imprisonment for less than 10 years or lawfully committed to custody",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "261": [
+  {
+   "offence": "Escape from confinement negligently suffered by a public servant",
+   "punishment": "Simple imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "262": [
+  {
+   "offence": "Resistance or obstruction by a person to his lawful apprehension",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "263(a)": [
+  {
+   "offence": "Resistance or obstruction to the lawful apprehension of any person, or rescuing him from lawful custody",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "263(b)": [
+  {
+   "offence": "If charged with an offence punishable with imprisonment for life or imprisonment for 10 years",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "263(c)": [
+  {
+   "offence": "If charged with offence punishable with death",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "263(d)": [
+  {
+   "offence": "If the person is sentenced to imprisonment for life, or imprisonment for 10 years, or upwards",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "263(e)": [
+  {
+   "offence": "If under sentence of death",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "264": [
+  {
+   "offence": "Omission to apprehend, or sufferance of escape on part of public servant, in cases not otherwise provided for:—",
+   "punishment": "",
+   "cognizable": "",
+   "bailable": "",
+   "triable_by": ""
+  },
+  {
+   "offence": "(a) in case of intentional omission or sufferance;",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  },
+  {
+   "offence": "(b) in case of negligent omission or sufferance",
+   "punishment": "Simple imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "265": [
+  {
+   "offence": "Resistance or obstruction to lawful apprehension, or escape or rescue in cases not otherwise provided for",
+   "punishment": "Imprisonment for 6 months, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "266": [
+  {
+   "offence": "Violation of condition of remission of punishment",
+   "punishment": "Punishment of original sentence, or if part of the punishment has been undergone, the residue",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "The Court by which the original offence was triable"
+  }
+ ],
+ "267": [
+  {
+   "offence": "Intentional insult or interruption to a public servant sitting in any stage of a judicial proceeding",
+   "punishment": "Simple imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "The Court in which the offence is committed, subject to the provisions of Chapter XXVIII; or, if not committed, in a Court, any Magistrate"
+  }
+ ],
+ "268": [
+  {
+   "offence": "Personation of an assessor",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "269": [
+  {
+   "offence": "Failure by person released on bond or bail bond to appear in Court",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "271": [
+  {
+   "offence": "Negligently doing any act known to be likely to spread infection of any disease dangerous to life",
+   "punishment": "Imprisonment for 6 months, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "272": [
+  {
+   "offence": "Malignantly doing any act known to be likely to spread infection of any disease dangerous to life",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "273": [
+  {
+   "offence": "Knowingly disobeying any quarantine rule",
+   "punishment": "Imprisonment for 6 months, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "274": [
+  {
+   "offence": "Adulterating food or drink intended for sale, so as to make the same noxious",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "275": [
+  {
+   "offence": "Selling any food or drink as food and drink, knowing the same to be noxious",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "276": [
+  {
+   "offence": "Adulterating any drug or medical preparation intended for sale so as to lessen its efficacy, or to change its operation, or to make it noxious",
+   "punishment": "Imprisonment for 1 year, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "277": [
+  {
+   "offence": "Sale of adulterated drugs",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "278": [
+  {
+   "offence": "Knowingly selling of drug as a different drug or preparation",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "279": [
+  {
+   "offence": "Fouling water of public spring or reservoir",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "280": [
+  {
+   "offence": "Making atmosphere noxious to health",
+   "punishment": "Fine of 1,000 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "281": [
+  {
+   "offence": "Rash driving or riding on a public way",
+   "punishment": "Imprisonment for 6 months, or fine of 1,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "282": [
+  {
+   "offence": "Rash navigation of vessel",
+   "punishment": "Imprisonment for 6 months, or fine of 10,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "283": [
+  {
+   "offence": "Exhibition of a false light, mark or buoy",
+   "punishment": "Imprisonment for 7 years, and fine which shall not be less than 10,000 rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "284": [
+  {
+   "offence": "Conveying person by water for hire in unsafe or overloaded vessel",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "285": [
+  {
+   "offence": "Causing danger or obstruction in public way or line of navigation",
+   "punishment": "Fine of 5,000 rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "286": [
+  {
+   "offence": "Negligent conduct with respect to poisonous substance",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "287": [
+  {
+   "offence": "Negligent conduct with respect to fire or combustible matter",
+   "punishment": "Imprisonment for 6 months, or fine of 2,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "288": [
+  {
+   "offence": "Negligent conduct with respect to explosive substance",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "289": [
+  {
+   "offence": "Negligent conduct with respect to machinery",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "290": [
+  {
+   "offence": "Negligent conduct with respect to pulling down, repairing or constructing buildings, etc",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "291": [
+  {
+   "offence": "Negligent conduct with respect to animal",
+   "punishment": "Imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "292": [
+  {
+   "offence": "Committing public nuisance in cases not otherwise provided for",
+   "punishment": "Fine of 1,000 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "293": [
+  {
+   "offence": "Continuance of nuisance after injunction to discontinue",
+   "punishment": "Simple imprisonment for 6 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "294(2)": [
+  {
+   "offence": "Sale, etc., of obscene books, etc",
+   "punishment": "On first conviction, with imprisonment for 2 years, and with fine of 5,000 rupees, and, in the event of second or subsequent conviction, with imprisonment for 5 years, and with fine of 10,000 rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "295": [
+  {
+   "offence": "Sale, etc., of obscene objects to child",
+   "punishment": "On first conviction, with imprisonment for 3 years, and with fine of 2,000 rupees, and in the event of second or subsequent conviction, with imprisonment for 7 years, and with fine of 5,000 rupees",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "296": [
+  {
+   "offence": "Obscene acts and songs",
+   "punishment": "Imprisonment for 3 months, or fine of 1,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "297(1)": [
+  {
+   "offence": "Keeping a lottery office",
+   "punishment": "Imprisonment for 6 months, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "297(2)": [
+  {
+   "offence": "Publishing proposals relating to lotteries",
+   "punishment": "Fine of 5,000 rupees",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "298": [
+  {
+   "offence": "Defiling, etc., place of worship, with intent to insult the religion of any class",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "299": [
+  {
+   "offence": "Deliberate and malicious acts, intended to outrage religious feelings of any class by insulting its religion or religious beliefs",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "300": [
+  {
+   "offence": "Disturbing religious assembly",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "301": [
+  {
+   "offence": "Trespassing on burial places, etc",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "302": [
+  {
+   "offence": "Uttering words, etc., with deliberate intent to wound religious feelings",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "303(2)": [
+  {
+   "offence": "Theft",
+   "punishment": "Rigorous imprisonment for not be less than 1 year but which may extend to 5 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  },
+  {
+   "offence": "Where value of property is less than 5,000 rupees",
+   "punishment": "Upon return of the value of property or restoration of the stolen property, shall be punished with community service",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "304(2)": [
+  {
+   "offence": "Snatching",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "305": [
+  {
+   "offence": "Theft in a dwelling house, or means of transportation or place of worship, etc",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "306": [
+  {
+   "offence": "Theft by clerk or servant of property in possession of master or employer",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "307": [
+  {
+   "offence": "Theft after preparation made for causing death, hurt or restraint in order to the committing of theft",
+   "punishment": "Rigorous imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "308(2)": [
+  {
+   "offence": "Extortion",
+   "punishment": "Imprisonment for 7 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "308(3)": [
+  {
+   "offence": "Putting or attempting to put in fear of injury, in order to commit extortion",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "308(4)": [
+  {
+   "offence": "Putting or attempting to put a person in fear of death or grievous hurt in order to commit extortion",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "308(5)": [
+  {
+   "offence": "Extortion by putting a person in fear of death or grievous hurt",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "308(6)": [
+  {
+   "offence": "Putting a person in fear of accusation of an offence punishable with death, imprisonment for life, or imprisonment for 10 years in order to commit extortion",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "308(7)": [
+  {
+   "offence": "Extortion by threat of accusation of an offence punishable with death, imprisonment for life, or imprisonment for 10 years",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "309(4)": [
+  {
+   "offence": "Robbery",
+   "punishment": "Rigorous imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  },
+  {
+   "offence": "If robbery committed on highway between sunset and sunrise",
+   "punishment": "Rigorous imprisonment for 14 years",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "309(5)": [
+  {
+   "offence": "Attempt to commit robbery",
+   "punishment": "Rigorous imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "309(6)": [
+  {
+   "offence": "Causing hurt",
+   "punishment": "Imprisonment for life, or rigorous imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "310(2)": [
+  {
+   "offence": "Dacoity",
+   "punishment": "Imprisonment for life, or rigorous imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "310(3)": [
+  {
+   "offence": "Murder in dacoity",
+   "punishment": "Death, imprisonment for life, or rigorous imprisonment for not less than 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "310(4)": [
+  {
+   "offence": "Making preparation to commit dacoity",
+   "punishment": "Rigorous imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "310(5)": [
+  {
+   "offence": "Being one of five or more persons assembled for the purpose of committing dacoity",
+   "punishment": "Rigorous imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "310(6)": [
+  {
+   "offence": "Belonging to a gang of persons associated for the purpose of habitually committing dacoity",
+   "punishment": "Imprisonment for life, or rigorous imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "311": [
+  {
+   "offence": "Robbery or dacoity, with attempt to cause death or grievous hurt",
+   "punishment": "Imprisonment for not less than 7 years",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "312": [
+  {
+   "offence": "Attempt to commit robbery or dacoity when armed with deadly weapon",
+   "punishment": "Imprisonment for not less than 7 years",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "313": [
+  {
+   "offence": "Belonging to a wandering gang of persons associated for the purpose of habitually committing thefts",
+   "punishment": "Rigorous imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "314": [
+  {
+   "offence": "Dishonest misappropriation of movable property, or converting it to one's own use",
+   "punishment": "Imprisonment of not less than 6 months but which may extend to 2 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "315": [
+  {
+   "offence": "Dishonest misappropriation of property possessed by deceased person at the time of his death",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  },
+  {
+   "offence": "If by clerk or person employed by deceased",
+   "punishment": "Imprisonment for 7 years",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "316(2)": [
+  {
+   "offence": "Criminal breach of trust",
+   "punishment": "Imprisonment for 5 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "316(3)": [
+  {
+   "offence": "Criminal breach of trust by a carrier, wharfinger, etc",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "316(4)": [
+  {
+   "offence": "Criminal breach of trust by a clerk or servant",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "316(5)": [
+  {
+   "offence": "Criminal breach of trust by public servant or by banker, merchant or agent, etc",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "317(2)": [
+  {
+   "offence": "Dishonestly receiving stolen property knowing it to be stolen",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "317(3)": [
+  {
+   "offence": "Dishonestly receiving stolen property, knowing that it was obtained by dacoity",
+   "punishment": "Imprisonment for life, or rigorous imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "317(4)": [
+  {
+   "offence": "Habitually dealing in stolen property",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "317(5)": [
+  {
+   "offence": "Assisting in concealment or disposal of stolen property, knowing it to be stolen",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "318(2)": [
+  {
+   "offence": "Cheating",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "318(3)": [
+  {
+   "offence": "Cheating a person whose interest the offender was bound, either by law or by legal contract, to protect",
+   "punishment": "Imprisonment for 5 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "318(4)": [
+  {
+   "offence": "Cheating and dishonestly inducing delivery of property",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "319(2)": [
+  {
+   "offence": "Cheating by personation",
+   "punishment": "Imprisonment for 5 years, or with fine, or with both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "320": [
+  {
+   "offence": "Fraudulent removal or concealment of property, etc., to prevent distribution among creditors",
+   "punishment": "Imprisonment of not be less than 6 months but which may extend to 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "321": [
+  {
+   "offence": "Dishonest or fraudulently preventing from being made available for his creditors a debt or demand due to the offender",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "322": [
+  {
+   "offence": "Dishonest or fraudulent execution of deed of transfer containing a false statement of consideration",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "323": [
+  {
+   "offence": "Fraudulent removal or concealment of property, of himself or any other person or assisting in the doing thereof, or dishonestly releasing any demand or claim to which he is entitled",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "324(2)": [
+  {
+   "offence": "Mischief",
+   "punishment": "Imprisonment for 6 months, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "324(3)": [
+  {
+   "offence": "Mischief causing loss or damage to any property including property of Government or Local Authority",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "324(4)": [
+  {
+   "offence": "Mischief causing loss or damage to the amount of twenty thousand rupees but less than 2 lakh rupees",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "324(5)": [
+  {
+   "offence": "Mischief causing loss or damage to the amount of one lakh rupees or upwards",
+   "punishment": "Imprisonment for 5 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "324(6)": [
+  {
+   "offence": "Mischief with preparation for causing to any person death, or hurt, or wrongful restraint, or fear of death, or of hurt, or of wrongful restraint",
+   "punishment": "Imprisonment for 5 years, and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "325": [
+  {
+   "offence": "Mischief by killing or maiming animal",
+   "punishment": "Imprisonment for 5 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "326(a)": [
+  {
+   "offence": "Mischief by causing diminution of supply of water for agricultural purposes, etc",
+   "punishment": "Imprisonment for 5 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "326(b)": [
+  {
+   "offence": "Mischief by injury to public road, bridge, navigable river, or navigable channel, and rendering it impassable or less safe for travelling or conveying property",
+   "punishment": "Imprisonment for 5 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "326(c)": [
+  {
+   "offence": "Mischief by causing inundation or obstruction to public drainage attended with damage",
+   "punishment": "Imprisonment for 5 years, or with fine, or with both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "326(d)": [
+  {
+   "offence": "Mischief by destroying or moving or rendering less useful a lighthouse or seamark, or by exhibiting false lights",
+   "punishment": "Imprisonment for 7 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "326(e)": [
+  {
+   "offence": "Mischief by destroying or moving, etc., a landmark fixed by public authority",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "326(f)": [
+  {
+   "offence": "Mischief by fire or explosive substance with intent to cause damage",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "326(g)": [
+  {
+   "offence": "Mischief by fire or explosive substance with intent to destroy a house, etc",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "327(1)": [
+  {
+   "offence": "Mischief with intent to destroy or make unsafe a decked vessel or a vessel of 20 tonnes burden",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "327(2)": [
+  {
+   "offence": "The mischief described in the last section when committed by fire or any explosive substance",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "328": [
+  {
+   "offence": "Running vessel with intent to commit theft, etc",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "329(3)": [
+  {
+   "offence": "Criminal trespass",
+   "punishment": "Imprisonment for 3 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "329(4)": [
+  {
+   "offence": "House-trespass",
+   "punishment": "Imprisonment for 1 year, or fine of 5,000 rupees, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "331(1)": [
+  {
+   "offence": "Lurking house-trespass or house-breaking",
+   "punishment": "Imprisonment for 2 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "331(2)": [
+  {
+   "offence": "Lurking house-trespass or house-breaking by night",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "331(3)": [
+  {
+   "offence": "Lurking house-trespass or house-breaking in order to the commission of an offence punishable with imprisonment",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  },
+  {
+   "offence": "If the offence be theft",
+   "punishment": "Imprisonment for 10 years",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "331(4)": [
+  {
+   "offence": "Lurking house-trespass or house-breaking by night in order to the commission of an offence punishable with imprisonment",
+   "punishment": "Imprisonment for 5 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  },
+  {
+   "offence": "If the offence be theft",
+   "punishment": "Imprisonment for 14 years",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "331(5)": [
+  {
+   "offence": "Lurking house-trespass or house-breaking after preparation made for causing hurt, assault, etc",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "331(6)": [
+  {
+   "offence": "Lurking house-trespass or house-breaking by night, after preparation made for causing hurt, etc",
+   "punishment": "Imprisonment for 14 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "331(7)": [
+  {
+   "offence": "Grievous hurt caused whilst committing lurking house-trespass or house-breaking",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "331(8)": [
+  {
+   "offence": "Death or grievous hurt caused by one of several persons jointly concerned in house-breaking by night, etc",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "332(a)": [
+  {
+   "offence": "House-trespass in order to the commission of an offence punishable with death",
+   "punishment": "Imprisonment for life, or rigorous imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "332(b)": [
+  {
+   "offence": "House-trespass in order to the commission of an offence punishable with imprisonment for life",
+   "punishment": "Imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Court of Session"
+  }
+ ],
+ "332(c)": [
+  {
+   "offence": "House-trespass in order to the commission of an offence punishable with imprisonment",
+   "punishment": "Imprisonment for 2 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  },
+  {
+   "offence": "If the offence is theft",
+   "punishment": "Imprisonment for 7 years",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "333": [
+  {
+   "offence": "House-trespass, having made preparation for causing hurt, assault, etc",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "334(1)": [
+  {
+   "offence": "Dishonestly breaking open or unfastening any closed receptacle containing or supposed to contain property",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "334(2)": [
+  {
+   "offence": "Being entrusted with any closed receptacle containing or supposed to contain any property, and fraudulently opening the same",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "336(2)": [
+  {
+   "offence": "Forgery",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "336(3)": [
+  {
+   "offence": "Forgery for the purpose of cheating",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "336(4)": [
+  {
+   "offence": "Forgery for the purpose of harming the reputation of any person or knowing that it is likely to be used for that purpose",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "337": [
+  {
+   "offence": "Forgery of a record of a Court or of a Registrar of Births, etc., kept by a public servant",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "338": [
+  {
+   "offence": "Forgery of a valuable security, will, or authority to make or transfer any valuable security, or to receive any money, etc",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  },
+  {
+   "offence": "When the valuable security is a promissory note of the Central Government",
+   "punishment": "Imprisonment for life, or imprisonment for 10 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "339": [
+  {
+   "offence": "Having possession of a document, knowing it to be forged, with intent to use it as genuine; if the document is one of the description mentioned in section 337",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  },
+  {
+   "offence": "If the document is one of the description mentioned in section 338",
+   "punishment": "Imprisonment for life, or imprisonment for 7 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "340(2)": [
+  {
+   "offence": "Using as genuine a forged document which is known to be forged",
+   "punishment": "Punishment for forgery of such document",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "341(1)": [
+  {
+   "offence": "Making or counterfeiting a seal, plate, etc., with intent to commit a forgery punishable under section 338 or possessing with like intent any such seal, plate, etc., knowing the same to be counterfeit",
+   "punishment": "Imprisonment for life, or imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "341(2)": [
+  {
+   "offence": "Making or counterfeiting a seal, plate, etc., with intent to commit a forgery punishable otherwise than under section 338 or possessing with like intent any such seal, plate, etc., knowing the same to be counterfeit",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "341(3)": [
+  {
+   "offence": "Possesses any seal, plate or other instrument knowing the same to be counterfeit",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "341(4)": [
+  {
+   "offence": "Fraudulently or dishonestly uses as genuine any seal, plate or other instrument knowing or having reason to believe the same to be counterfeit",
+   "punishment": "Same as if he had made or counterfeited such seal, plate or other instrument",
+   "cognizable": "Cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "342(1)": [
+  {
+   "offence": "Counterfeiting a device or mark used for authenticating documents described in section 338 or possessing counterfeit marked material",
+   "punishment": "Imprisonment for life, or imprisonment for 7 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "342(2)": [
+  {
+   "offence": "Counterfeiting a device or mark used for authenticating documents other than those described in section 338 or possessing counterfeit marked material",
+   "punishment": "Imprisonment for 7 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "343": [
+  {
+   "offence": "Fraudulently destroying or defacing, or attempting to destroy or deface, or secreting, a will, etc",
+   "punishment": "Imprisonment for life, or imprisonment for 7 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "344": [
+  {
+   "offence": "Falsification of accounts",
+   "punishment": "Imprisonment for 7 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "345(3)": [
+  {
+   "offence": "Using a false property mark with intent to deceive or injure any person",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "346": [
+  {
+   "offence": "Removing, destroying or defacing property mark with intent to cause injury",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "347(1)": [
+  {
+   "offence": "Counterfeiting a property mark used by another, with intent to cause damage or injury",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "347(2)": [
+  {
+   "offence": "Counterfeiting a property mark used by a public servant, or any mark used by him to denote the manufacture, quality, etc., of any property",
+   "punishment": "Imprisonment for 3 years and fine",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "348": [
+  {
+   "offence": "Fraudulently making or having possession of any die, plate or other instrument for counterfeiting any public or private property mark",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "349": [
+  {
+   "offence": "Knowingly selling goods marked with a counterfeit property mark",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "350(1)": [
+  {
+   "offence": "Fraudulently making a false mark upon any package or receptacle containing goods, with intent to cause it to be believed that it contains goods, which it does not contain, etc",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "350(2)": [
+  {
+   "offence": "Making use of any such false mark",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "351(2)": [
+  {
+   "offence": "Criminal intimidation",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "351(3)": [
+  {
+   "offence": "If threat be to cause death or grievous hurt, etc",
+   "punishment": "Imprisonment for 7 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "351(4)": [
+  {
+   "offence": "Criminal intimidation by anonymous communication or having taken precaution to conceal whence the threat comes",
+   "punishment": "Imprisonment for 2 years, in addition to the punishment under section 351(1)",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "352": [
+  {
+   "offence": "Insult intended to provoke breach of the peace",
+   "punishment": "Imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "353(1)": [
+  {
+   "offence": "False statement, rumour, etc., circulated with intent to cause mutiny or offence against the public peace",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "353(2)": [
+  {
+   "offence": "False statement, rumour, etc., with intent to create enmity, hatred or ill-will between different classes",
+   "punishment": "Imprisonment for 3 years, or fine, or both",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "353(3)": [
+  {
+   "offence": "False statement, rumour, etc., made in place of worship, etc., with intent to create enmity, hatred or ill-will",
+   "punishment": "Imprisonment for 5 years and fine",
+   "cognizable": "Cognizable",
+   "bailable": "Non-bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "354": [
+  {
+   "offence": "Act caused by inducing a person to believe that he will be rendered an object of Divine displeasure",
+   "punishment": "Imprisonment for 1 year, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "355": [
+  {
+   "offence": "Appearing in a public place, etc., in a state of intoxication, and causing annoyance to any person",
+   "punishment": "Simple imprisonment for 24 hours, or fine of 1,000 rupees, or both or with community service",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ],
+ "356(2)": [
+  {
+   "offence": "Defamation against the President or the Vice-President or the Governor of a State or Administrator of a Union territory or a Minister in respect of his conduct in the discharge of his public functions when instituted upon a complaint made by the Public Prosecutor",
+   "punishment": "Simple imprisonment for 2 years, or fine or both, or community service",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court of Session"
+  },
+  {
+   "offence": "Defamation in any other case",
+   "punishment": "Simple imprisonment for 2 years, or fine or both, or community service",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "356(3)": [
+  {
+   "offence": "Printing or engraving matter knowing it to be defamatory against the President or the Vice-President or the Governor of a State or Administrator of a Union territory or a Minister in respect of his conduct in the discharge of his public functions when instituted upon a complaint made by the Public Prosecutor",
+   "punishment": "Simple imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court of Session"
+  },
+  {
+   "offence": "Printing or engraving matter knowing it to be defamatory, in any other case",
+   "punishment": "Simple imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "356(4)": [
+  {
+   "offence": "Sale of printed or engraved substance containing defamatory matter, knowing it to contain such matter against the President or the Vice-President or the Governor of a State or Administrator of a Union territory or a Minister in respect of his conduct in the discharge of his public functions when instituted upon a complaint made by the Public Prosecutor",
+   "punishment": "Simple imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Court of Session"
+  },
+  {
+   "offence": "Sale of printed or engraved substance containing defamatory matter, knowing it to contain such matter in any other case",
+   "punishment": "Simple imprisonment for 2 years, or fine, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Magistrate of the first class"
+  }
+ ],
+ "357": [
+  {
+   "offence": "Being bound to attend on or supply the wants of a person who is helpless from youth, unsoundness of mind or disease, and voluntarily omitting to do so",
+   "punishment": "Imprisonment for 3 months, or fine of 5,000 rupees, or both",
+   "cognizable": "Non-cognizable",
+   "bailable": "Bailable",
+   "triable_by": "Any Magistrate"
+  }
+ ]
+}
