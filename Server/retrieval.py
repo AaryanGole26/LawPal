@@ -587,6 +587,14 @@ class VectorIndex:
         self._lock = threading.Lock()
         self._pool = ThreadPoolExecutor(max_workers=8, thread_name_prefix="vector")
 
+    def read_env(self):
+        """Take the key from .env when run from the command line, as app.py does."""
+        import dotenv
+
+        dotenv.load_dotenv(Path(__file__).resolve().parent.parent / ".env")
+        self.api_key = os.getenv("PINECONE_API", "")
+        self.name = os.getenv("PINECONE_INDEX") or self.name
+
     @property
     def configured(self):
         return bool(self.api_key)
@@ -899,6 +907,9 @@ def main():
     elif command == "embed":
         import updater
 
+        vectors.read_env()
+        # Run as a script, this file is a second copy of the module updater uses.
+        updater.retrieval.vectors.read_env()
         updater.check_vectors()
     elif command == "search" and len(sys.argv) > 2:
         result = search(" ".join(sys.argv[2:]))

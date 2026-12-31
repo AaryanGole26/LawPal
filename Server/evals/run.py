@@ -47,6 +47,7 @@ def by_vector_alone(question, limit):
 
 def compare():
     """The same questions three ways. Needs PINECONE_API and a finished index."""
+    retrieval.vectors.read_env()
     if not retrieval.vectors.configured:
         sys.exit("PINECONE_API is not set.")
     retrieval.vectors.ready = True
