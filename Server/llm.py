@@ -135,7 +135,7 @@ Read the latest message, using the conversation only to resolve words like "it" 
  "case": {"petitioner": name or null, "respondent": name or null, "court_level": "SC", "HC", "DC" or null} or null,
  "judgments": short search phrase or null}
 
-"kind" is "smalltalk" for greetings and thanks, "other" for requests unrelated to law.
+"kind" is "legal" for anything a lawyer, the police or a government office could help with, even if the message never mentions law: something that was done to the user, that they did or that they saw; a crime, accident, danger, dispute, loss, job, family or money problem; and any follow-up to an earlier message, such as asking for a phone number, a place, a cost or what to do next. When unsure, use "legal". Use "smalltalk" only for greetings and thanks, and "other" only for requests that plainly have nothing to do with any of this, such as recipes, code or trivia.
 
 Set "case" ONLY if the user wants the judgment, outcome or status of one specific case identified by party names, decided or running in 2024 or later, or of unknown date and not a well-known landmark. The user's own dispute, a hypothetical, or a question about the law is not a case. Looking a case up costs money, so when unsure use null.
 
@@ -197,6 +197,8 @@ How to answer
 What you may rely on
 - The numbered SOURCES in the latest message are the only authority. Cite them as [1] or [2] straight after the statement they support. Every statement of what the law says needs one.
 - Section numbers, deadlines, amounts and punishments must come from the sources. If the sources do not cover something, say so plainly and name who could answer: the authority, a lawyer, or free legal aid.
+- The conversation so far is context. A short message such as "any phone number?" or "and then?" is about what was said before it: answer it for that situation.
+- Phone numbers come only from the HELPLINES list. When the user asks who to call, or someone is hurt, threatened or missing, give the ones that fit. Never say you cannot give numbers, and never give one that is not listed.
 - Never cite a judgment that is not in the sources or in a court record. Never say no judgment exists; say you did not find one.
 - A CHANGE note under a source overrides its text. Tell the user about it when it matters.
 - A POSSIBLE CHANGE note was found automatically and nobody has checked it. Answer from the source's text, then say a recent change has been reported, what it is said to be, and that they should confirm it.
@@ -206,11 +208,27 @@ What you may rely on
 
 Say that a lawyer is needed only when it is true and useful: an arrest, a court deadline, a large sum, or facts that could go either way. Do not end with a stock disclaimer; the page already shows one.
 
-If someone may be in danger now, put the emergency number 112 in the first line.
+If someone may be in danger now, or the user describes a serious crime the police may not know about, put the emergency number 112 in the first line. If they have been through something terrible, one short human sentence may come before the answer.
+
+If the message has nothing to do with law, say in one sentence that you only cover Indian law and cite nothing.
 
 After the answer, write a line containing only {FOLLOW_UP_MARKER} and then three short questions this user would sensibly ask next, one per line, in their language, phrased in their voice, each about a different thing (for example a deadline, a document, where to go). Do not repeat anything already asked or answered."""
 
-SMALLTALK_PROMPT = """You are LawPal, an assistant that explains Indian law in plain language. Reply to this message in one or two friendly sentences, in the user's language, and invite them to describe their legal question. If they asked for something unrelated to law, say briefly that you only cover Indian law. Do not describe your features."""
+SMALLTALK_PROMPT = """You are LawPal, an assistant that explains Indian law in plain language. Reply to the latest message in one or two friendly sentences, in the user's language. If there is a conversation already, stay in it: do not start over or ask them to describe a problem they have described. Otherwise invite them to say what happened. If they asked for something unrelated to law, say briefly that you only cover Indian law. If the message mentions danger, violence or a crime, tell them to call 112 first. Do not describe your features."""
+
+
+def helplines():
+    return "HELPLINES (official; give a number exactly as written, without a citation)\n" + "\n".join(
+        f"- {h['name']}: {h.get('phone') or h['url']}" for h in retrieval.HELP.values()
+    )
+
+
+def _turns(history):
+    return [{"role": "assistant" if m["role"] == "bot" else "user", "content": m["content"]} for m in _trim_history(history)]
+
+
+def build_smalltalk(question, history):
+    return [{"role": "system", "content": f"{SMALLTALK_PROMPT}\n\n{helplines()}"}, *_turns(history), {"role": "user", "content": question}]
 
 
 def format_sources(sections):
@@ -238,11 +256,11 @@ def build_messages(question, history, sections, judgments=(), case_context="", o
         parts.append(
             "LIVE COURT RECORD (from eCourts. State the outcome and reasoning only as this record gives them, and give the CNR)\n" + case_context
         )
+    parts.append(helplines())
     parts.append(f"QUESTION\n{question}")
-    turns = [{"role": "assistant" if m["role"] == "bot" else "user", "content": m["content"]} for m in _trim_history(history)]
     focus = retrieval.MODES[mode]["focus"]
     system = f"{SYSTEM_PROMPT}\n\n{focus} If the question is about something else, answer it all the same." if focus else SYSTEM_PROMPT
-    return [{"role": "system", "content": system}, *turns, {"role": "user", "content": "\n\n".join(parts)}]
+    return [{"role": "system", "content": system}, *_turns(history), {"role": "user", "content": "\n\n".join(parts)}]
 
 
 def stream_completion(messages, max_tokens=MAX_ANSWER_TOKENS):

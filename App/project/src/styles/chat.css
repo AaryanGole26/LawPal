@@ -133,6 +133,7 @@
 
 /* The kinds of chat, as tabs on a set of files. The open one joins its sheet. */
 .files {
+  container-type: inline-size;
   margin-top: 1.6rem;
 }
 .files__tabs {
@@ -181,7 +182,7 @@
 .files__sheet > p {
   max-width: var(--measure);
 }
-@media (max-width: 44rem) {
+@container (max-width: 47rem) {
   .files__tabs {
     display: grid;
     grid-template-columns: 1fr 1fr;

@@ -1,6 +1,6 @@
 """Keeps the law current while the server runs, with no deploy and nobody watching.
 
-Once a day a background thread does two things:
+Once a day a background thread does three things:
 
 1. Statute text. The upstream dataset publishes a small file with the fingerprint
    of its current version. If that has changed, a separate process downloads the
@@ -9,6 +9,9 @@ Once a day a background thread does two things:
    go ahead.
 
 2. News. news.py looks for recent changes that are not in the statute text yet.
+
+3. Vectors. If PINECONE_API is set, the Pinecone index is filled the first time and
+   kept in step after that. Until it is complete, search uses keywords alone.
 
 Everything is written to DATA_DIR. GET /health shows what happened last. Set
 UPDATE_HOURS=0 to turn all of this off.
@@ -42,7 +45,7 @@ logger = logging.getLogger(__name__)
 POINTER_URL = f"https://raw.githubusercontent.com/{refresh.KB}/sections.json"
 UPDATE_HOURS = float(os.getenv("UPDATE_HOURS", "24"))
 RETRY_SECONDS = 60 * 60
-WORK_TIMEOUT_SECONDS = 20 * 60
+WORK_TIMEOUT_SECONDS = 50 * 60  # The first Pinecone upload takes about 20 minutes on its free plan.
 LOCK_STALE_SECONDS = 60 * 60
 MAX_BYTES = 150 * 1024 * 1024
 
@@ -237,13 +240,20 @@ def check_text():
     save_status(checked=_now())
     retrieval.load()
     retrieval.library.reload()
-    if accepted and retrieval.vectors.configured:
-        try:
-            retrieval.vectors.sync(retrieval.library, create=False)
-        except Exception as exc:
-            # Keyword search has the new text either way.
-            logger.warning("Could not update the vector index: %s", type(exc).__name__)
     return bool(accepted)
+
+
+def check_vectors():
+    """Bring Pinecone in step with the text. None if it is not set up."""
+    if not retrieval.vectors.configured:
+        return None
+    save_status(vectors_tried=_now())
+    current = retrieval._fingerprint()
+    if read_status().get("vectors") == current:
+        return False
+    retrieval.vectors.sync(retrieval.library)
+    save_status(vectors=current)
+    return True
 
 
 # ---------------------------------------------------------------------------
@@ -283,18 +293,27 @@ def run_once():
             print("Another update is running.")
             return 0
         failed = {}
-        for name, step in (("text", check_text), ("news", news.check)):
+        for name, step in (("text", check_text), ("news", news.check), ("vectors", check_vectors)):
             try:
-                print(f"{name}: { {True: 'updated', False: 'nothing new', None: 'skipped, GROQ_API is not set'}[step()] }", flush=True)
+                print(f"{name}: { {True: 'updated', False: 'nothing new', None: 'skipped, its API key is not set'}[step()] }", flush=True)
             except Exception as exc:
                 logger.error("The %s check failed: %s: %s", name, type(exc).__name__, exc)
-                failed[name] = type(exc).__name__
+                failed[name] = f"{type(exc).__name__}: {str(exc)[:200]}"
         save_status(errors=failed, ran=_now())
     return 1 if failed else 0
 
 
+def _key_was_added(status):
+    """A key set after the last run should not have to wait a day."""
+    return bool(status.get("ran")) and (
+        (bool(os.getenv("GROQ_API")) and not status.get("news_tried")) or (retrieval.vectors.configured and not status.get("vectors_tried"))
+    )
+
+
 def _seconds_until_due():
     status = read_status()
+    if _key_was_added(status):
+        return 0
     try:
         age = time.time() - datetime.fromisoformat(status["ran"]).timestamp()
     except (KeyError, TypeError, ValueError):
@@ -320,7 +339,7 @@ def _loop(start_after):
                 # server should not keep, and must not slow down answers.
                 subprocess.run([sys.executable, str(Path(__file__).resolve())], timeout=WORK_TIMEOUT_SECONDS, check=False)
             status = read_status()
-            version = (status.get("upstream"), status.get("news_checked"), status.get("checked"))
+            version = (status.get("upstream"), status.get("news_checked"), status.get("checked"), status.get("vectors"))
             if version != seen:
                 seen = version
                 retrieval.load()
@@ -348,6 +367,7 @@ def summary():
         "errors": status.get("errors") or {},
         "held": status.get("held") or [],
         "recent": (status.get("log") or [])[:10],
+        "vectorsReady": retrieval.vectors.configured and bool(status.get("vectors")),
         "newsLastSearched": status.get("news_checked"),
         "newsLastResult": status.get("news_result"),
         "newsFound": len(retrieval._read_data("news.json", [])),

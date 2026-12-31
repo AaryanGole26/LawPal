@@ -2527,6 +2527,200 @@
     "money_recovery"
    ],
    "help": []
+  },
+  {
+   "id": "witness",
+   "label": "I witnessed a crime",
+   "group": "Police and crime",
+   "signals": [
+    "i witnessed",
+    "we witnessed",
+    "witnessed a",
+    "witnessed the",
+    "eyewitness",
+    "eye witness",
+    "i am a witness",
+    "called as a witness",
+    "witness protection",
+    "witness statement",
+    "saw a crime",
+    "saw a murder",
+    "saw someone",
+    "saw them kill",
+    "saw him kill"
+   ],
+   "anchors": [
+    "BNSS:33",
+    "BNSS:173",
+    "BNSS:398",
+    "BNSS:180",
+    "BNSS:179",
+    "BNSS:183",
+    "BNS:232",
+    "BNS:72"
+   ],
+   "starter": "I witnessed a serious crime. What must I do?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How soon must I report a serious crime I saw?"
+    },
+    {
+     "kind": "rights",
+     "q": "Can the police make me come to the station to give a statement?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What protection is there for witnesses?"
+    },
+    {
+     "kind": "process",
+     "q": "What happens after I give information for an FIR?"
+    },
+    {
+     "kind": "rights",
+     "q": "What if someone threatens me to change my statement?"
+    }
+   ],
+   "related": [
+    "violent_crime",
+    "sexual_offence",
+    "threats"
+   ],
+   "help": [
+    "emergency",
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "violent_crime",
+   "label": "Murder, kidnapping or a missing person",
+   "group": "Police and crime",
+   "signals": [
+    "murder",
+    "murdered",
+    "homicide",
+    "killed my",
+    "killed someone",
+    "someone was killed",
+    "kidnap",
+    "kidnapped",
+    "kidnapping",
+    "abducted",
+    "abduction",
+    "stabbed",
+    "shot dead",
+    "got shot",
+    "missing person",
+    "gone missing",
+    "attempt to murder"
+   ],
+   "anchors": [
+    "BNSS:173",
+    "BNSS:33",
+    "BNS:103",
+    "BNS:140",
+    "BNS:137",
+    "BNS:109",
+    "BNS:118",
+    "BNSS:396",
+    "BNSS:194"
+   ],
+   "starter": "Someone in my family was killed or taken. What happens now?",
+   "follow_ups": [
+    {
+     "kind": "process",
+     "q": "How do I get an FIR registered for a murder or kidnapping?"
+    },
+    {
+     "kind": "deadline",
+     "q": "How soon must I report a murder or kidnapping I know about?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Can the family of a victim get compensation?"
+    },
+    {
+     "kind": "rights",
+     "q": "Is the family entitled to know how the investigation is going?"
+    },
+    {
+     "kind": "remedy",
+     "q": "What is the punishment for kidnapping for ransom?"
+    }
+   ],
+   "related": [
+    "fir",
+    "witness",
+    "threats"
+   ],
+   "help": [
+    "emergency",
+    "legal_aid"
+   ]
+  },
+  {
+   "id": "sexual_offence",
+   "label": "Rape and sexual assault",
+   "group": "Police and crime",
+   "signals": [
+    "rape",
+    "raped",
+    "gang rape",
+    "gangrape",
+    "sexual assault",
+    "sexually assaulted",
+    "molested",
+    "molestation",
+    "groped",
+    "outraged my modesty",
+    "forced himself on me"
+   ],
+   "anchors": [
+    "BNSS:173",
+    "BNS:64",
+    "BNS:63",
+    "BNS:70",
+    "BNS:74",
+    "BNS:75",
+    "BNS:72",
+    "BNSS:184",
+    "BNSS:397",
+    "BNSS:396"
+   ],
+   "starter": "I was sexually assaulted. What can I do now?",
+   "follow_ups": [
+    {
+     "kind": "deadline",
+     "q": "How soon does a medical examination have to be done?"
+    },
+    {
+     "kind": "rights",
+     "q": "Must a hospital treat me for free?"
+    },
+    {
+     "kind": "process",
+     "q": "Can a woman officer record my statement?"
+    },
+    {
+     "kind": "rights",
+     "q": "Will my name be kept out of the news?"
+    },
+    {
+     "kind": "remedy",
+     "q": "Can I get compensation as a victim?"
+    }
+   ],
+   "related": [
+    "fir",
+    "witness",
+    "online_abuse"
+   ],
+   "help": [
+    "emergency",
+    "women",
+    "legal_aid"
+   ]
   }
  ]
 }

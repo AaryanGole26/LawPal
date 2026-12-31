@@ -2,6 +2,8 @@
 
 Ask a question about Indian law and get an answer in plain words, with the section it rests on beside it.
 
+**Live:** [law-pal.vercel.app](https://law-pal.vercel.app)
+
 ![Home page](ss/home.png)
 
 LawPal covers 111 central Acts, including the 2023 criminal codes, the four labour codes and the Income-tax Act, 2025. It began as the project described in [LawPal: A Retrieval Augmented Generation Based System for Enhanced Legal Accessibility in India](https://arxiv.org/abs/2502.16573).
@@ -62,7 +64,7 @@ That is enough for guests. Everything else is optional:
 | To add | Do this |
 |---|---|
 | Accounts, saved chats, contact form | Create a Supabase project, run `Server/schema.sql` in its SQL editor, enable email sign-in, and set the Supabase values in `.env` and `App/project/.env` |
-| Vector search | Set `PINECONE_API`, then run `python retrieval.py embed` in `Server/`. It creates a new index, `lawpal-acts`. The old `lawpal` index is not used and can be deleted |
+| Vector search | Set `PINECONE_API`. The server creates a new index, `lawpal-acts`, and fills it by itself, which takes about 20 minutes on Pinecone's free plan. Until `updates.vectorsReady` on `/health` is true, search uses keywords alone. The old `lawpal` index is not used and can be deleted |
 | Live court records | Set `ECOURTS_API_KEY` ([eCourtsIndia](https://ecourtsindia.com/api/docs)). A named case costs at most Rs 2.10 |
 | Judgment search | Set `INDIAN_KANOON_TOKEN` ([Indian Kanoon API](https://api.indiankanoon.org)). Rs 0.50 a search |
 
@@ -76,7 +78,7 @@ Paid lookups run only for signed-in users and stop at Rs 10 per user and Rs 50 i
 
 ## How the law stays current
 
-Nothing to merge or deploy. A background thread in the server runs one check at start-up and then every 24 hours:
+Nothing to merge or deploy. A background thread in the server runs one check at start-up, one when an API key is added, and then one every 24 hours:
 
 1. **Statute text.** It reads the fingerprint of the [upstream dataset](https://github.com/GSMS-B/indian-legal-knowledge-base-json). If that has changed, it downloads the text, checks each Act, rebuilds the search index beside the live one and switches over. An Act that lost sections, shrank, was mostly reworded or contains anything that is not statute text keeps its old version. New Acts are added by themselves.
 2. **News.** It asks a Groq model with web search for amendments, start dates and rules from the last 60 days. An item is kept only if it links to a `gov.in`, `nic.in` or PRS page, and that page names the Act. The server opens the page itself if the search did not return it.

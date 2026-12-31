@@ -75,10 +75,10 @@ def test_words_inside_a_signal_are_allowed():
 
 def test_a_vague_question_is_read_with_what_came_before():
     alone = retrieval.search("which court do I go to?")
-    together = retrieval.search("which court do I go to?", earlier="My cheque bounced last week")
+    together = retrieval.search("which court do I go to?", earlier=["My cheque bounced last week"])
     assert alone["topics"] == []
     assert "NIA" in {s["act"] for s in together["sections"][:3]}
-    changed = retrieval.search("my landlord wants me out", earlier="My cheque bounced last week")
+    changed = retrieval.search("my landlord wants me out", earlier=["My cheque bounced last week"])
     assert "NIA" not in {s["act"] for s in changed["sections"]}
 
 

@@ -24,6 +24,7 @@ import sqlite3
 import sys
 import tempfile
 import threading
+import time
 from concurrent.futures import ThreadPoolExecutor
 from concurrent.futures import TimeoutError as FutureTimeout
 from datetime import date
@@ -64,6 +65,7 @@ VECTOR_TIMEOUT_SECONDS = 6
 EMBED_MODEL = "multilingual-e5-large"
 EMBED_DIMENSION = 1024
 EMBED_BATCH = 96
+EMBED_WAIT_SECONDS = 30
 
 
 def _read(name):
@@ -137,6 +139,8 @@ def load():
     links = {u["source"]["url"] for u in reviewed}
     UPDATES[:] = reviewed + [u for u in _read_data("news.json", []) if u["source"]["url"] not in links]
     _replace(AUTO_CHANGED, status.get("sections") or {} if _overlay else {})
+    if "vectors" in globals():
+        vectors.ready = bool(status.get("vectors"))
     _compile_references()
 
 
@@ -575,6 +579,7 @@ class VectorIndex:
         # vectors from another model, which cannot be mixed with these.
         self.name = name or os.getenv("PINECONE_INDEX", "lawpal-acts")
         self.namespace = "acts"
+        self.ready = True  # False while the first upload is under way: half an index misleads.
         self._client = self._index = None
         self._lock = threading.Lock()
         self._pool = ThreadPoolExecutor(max_workers=8, thread_name_prefix="vector")
@@ -591,6 +596,18 @@ class VectorIndex:
                 self._client = Pinecone(api_key=self.api_key)
                 self._index = self._client.Index(self.name)
             return self._client, self._index
+
+    def _embed_patiently(self, texts):
+        """Embed passages, waiting out the per-minute limit of the free plan."""
+        for attempt in range(6):
+            try:
+                return self._embed(texts, "passage")
+            except Exception as exc:
+                if getattr(exc, "status", getattr(exc, "status_code", None)) != 429 or attempt == 5:
+                    raise
+                if getattr(exc, "reason", None) == "MONTHLY_LIMIT_EXCEEDED":
+                    raise  # Tomorrow's check carries on from here once the quota resets.
+                time.sleep(EMBED_WAIT_SECONDS)
 
     def _embed(self, texts, input_type):
         client, _ = self._connect()
@@ -609,7 +626,7 @@ class VectorIndex:
 
     def query(self, text, limit=20):
         """[(act, number)] by similarity. Never raises: search works without it."""
-        if not self.configured:
+        if not self.configured or not self.ready:
             return []
         future = self._pool.submit(self._query, text, limit)
         try:
@@ -621,16 +638,15 @@ class VectorIndex:
             logger.error("Vector search failed, using keyword search only: %s", type(exc).__name__)
         return []
 
-    def sync(self, library, create=True):
-        """Upload chunks that are new or changed and delete ones that are gone."""
+    def sync(self, library):
+        """Upload chunks that are new or changed and delete ones that are gone. If it
+        stops halfway, the next run carries on from there."""
         from pinecone import Pinecone, ServerlessSpec
 
         if not self.configured:
             raise SystemExit("PINECONE_API is not set.")
         client = Pinecone(api_key=self.api_key)
         if not client.has_index(self.name):
-            if not create:
-                return
             client.create_index(
                 name=self.name, dimension=EMBED_DIMENSION, metric="cosine",
                 spec=ServerlessSpec(cloud="aws", region=os.getenv("PINECONE_ENV", "us-east-1")),
@@ -655,7 +671,7 @@ class VectorIndex:
         print(f"{len(wanted)} chunks: {len(todo)} to embed, {len(existing - wanted.keys())} to delete")
         for start in range(0, len(todo), EMBED_BATCH):
             keys = todo[start : start + EMBED_BATCH]
-            vectors = self._embed([wanted[k][0] for k in keys], "passage")
+            vectors = self._embed_patiently([wanted[k][0] for k in keys])
             index.upsert(
                 vectors=[{"id": k, "values": v, "metadata": wanted[k][1]} for k, v in zip(keys, vectors)], namespace=self.namespace
             )
@@ -670,6 +686,7 @@ class VectorIndex:
 # ---------------------------------------------------------------------------
 library = Library()
 vectors = VectorIndex()
+vectors.ready = bool(_read_data("status.json", {}).get("vectors"))
 
 
 # A change reported for a whole Act is worth a note on each of its sections only
@@ -758,12 +775,35 @@ def mode_of_topic(topic_id):
     return next((m["id"] for m in MODES.values() if group in m["groups"]), "all")
 
 
-def search(question, extra_queries=(), limit=6, earlier="", mode="all"):
+# How many of a topic's sections, in the order topics.json lists them, are always read.
+ESSENTIALS = 2
+
+
+def _keep_essentials(chosen, topic_ids, anchored, excluded_acts):
+    """Make sure the main sections of the topic are among those the model reads. What
+    a witness must do is not found by the words a witness uses."""
+    chosen = list(chosen)
+    if not topic_ids:
+        return chosen
+    rows = [library.section(*ref.split(":")) for ref in TOPICS[topic_ids[0]]["anchors"][:ESSENTIALS]]
+    essential = [r["id"] for r in rows if r and not r["state"] and r["act"] not in excluded_acts]
+    for section_id in essential:
+        if section_id in chosen:
+            continue
+        # Give up the lowest-ranked section, sparing the best match and, if possible, the topic's own.
+        places = [i for i in range(len(chosen) - 1, 0, -1) if chosen[i] not in essential]
+        spare = next((i for i in places if chosen[i] not in anchored), places[0] if places else None)
+        if spare is not None:
+            chosen[spare] = section_id
+    return chosen
+
+
+def search(question, extra_queries=(), limit=6, earlier=(), mode="all"):
     """Return the sections most likely to answer the question, best first.
 
-    `earlier` is what the person asked before. "Which court do I go to?" means
-    nothing alone, so when the question names no topic or section of its own, it
-    is searched as part of what came before.
+    `earlier` is what the person asked before, oldest first. "Which court do I go
+    to?" means nothing alone, so when the question names no topic or section of its
+    own, it is searched as part of what came before.
 
     `mode` leans the results towards the Acts of the chat the person chose. It
     never hides others: people do ask about a bounced cheque in the family chat.
@@ -774,11 +814,17 @@ def search(question, extra_queries=(), limit=6, earlier="", mode="all"):
     wants_old_law = any(CATALOGUE[act]["status"] == "repealed" for act, _ in references)
     named_acts = {act for act, _ in references} | {ALIASES[m.lower()] for m in _NAMED_ACT.findall(combined)}
     topic_ids = _topics_for(question, references) or _topics_for(combined, references)
+    queries = [question, *extra_queries]
     if not topic_ids and not references and earlier:
-        topic_ids = detect_topics(earlier, limit=1)
-        if topic_ids and not extra_queries:
-            extra_queries = [f"{question} {TOPICS[topic_ids[0]]['label']}"]
-            combined = extra_queries[0]
+        # The latest question that had a topic. An older one may be a different matter.
+        topic_ids = next((found for text in reversed(earlier) if (found := detect_topics(text))), [])
+        if not extra_queries:
+            about = TOPICS[topic_ids[0]]["label"] if topic_ids else earlier[-1][:300]
+            extra_queries = queries = [f"{question} {about}"]
+            combined = queries[0]
+        else:
+            # The planner has said what the short question means. Its bare words only add noise.
+            queries = list(extra_queries)
 
     # A question that clearly belongs to another chat is answered on its own terms.
     elsewhere = topic_ids and all(mode_of_topic(t) != mode for t in topic_ids)
@@ -808,7 +854,7 @@ def search(question, extra_queries=(), limit=6, earlier="", mode="all"):
         vote(by_question, weight * 0.8)
 
     # 3. Keyword and vector search, once per phrasing.
-    for query in [question, *extra_queries]:
+    for query in queries:
         vote([s for s, _, _ in library.keyword(query)], 1.0)
         vote([s for s, _, _ in library.keyword(query, headings_only=True)], 0.8)
     vector_query = extra_queries[0] if extra_queries else question
@@ -832,7 +878,8 @@ def search(question, extra_queries=(), limit=6, earlier="", mode="all"):
         ranked[section_id] = score
     order += [s for s in sorted(ranked, key=lambda s: -ranked[s]) if s not in order]
 
-    sections = [describe(library.section_by_id(s), combined) for s in order[:limit]]
+    order = _keep_essentials(order[:limit], [] if references else topic_ids, anchored, other_community)
+    sections = [describe(library.section_by_id(s), combined) for s in order]
     return {"sections": sections, "topics": topic_ids, "references": references}
 
 
@@ -841,7 +888,9 @@ def main():
     if command == "build":
         print(library._ensure())
     elif command == "embed":
-        vectors.sync(library)
+        import updater
+
+        updater.check_vectors()
     elif command == "search" and len(sys.argv) > 2:
         result = search(" ".join(sys.argv[2:]))
         print("topics:", ", ".join(result["topics"]) or "none")

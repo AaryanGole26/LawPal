@@ -331,7 +331,7 @@ def test_one_part_failing_does_not_stop_the_other(upstream_text, monkeypatch):
     upstream_text.section("RTI", "7")["text"] += AMENDED
     assert updater.run_once() == 1
     assert "within ten days" in retrieval.library.section("RTI", "7")["text"]
-    assert updater.summary()["errors"] == {"news": "RuntimeError"}
+    assert updater.summary()["errors"] == {"news": "RuntimeError: search is down"}
     assert updater._seconds_until_due() > 20 * 3600  # News waits for tomorrow.
 
 

@@ -171,15 +171,25 @@ _DANGER = re.compile(
 _SELF_HARM = re.compile(r"\b(?:kill myself|end my life|ending my life|want to die|suicidal|commit suicide|take my own life)\b|आत्महत्या|मर जाना", re.I)
 
 
+# Topics where someone may be hurt or hunted, so 112 is worth showing.
+_EMERGENCY_TOPICS = {"domestic_violence", "threats", "accident", "juvenile", "witness", "violent_crime", "sexual_offence"}
+_WANTS_NUMBER = re.compile(
+    r"\b(?:phone|helplines?|help\s?lines?|toll.?free|hotline)\b|\bcontact (?:number|details)\b|\bnumbers? (?:to|for|i can|can i)\b|\bwhom? (?:do|should|can|to) (?:i )?(?:call|contact)\b", re.I
+)
+
+
 def help_for(question, topics):
     """Phone numbers and portals worth showing with this answer, most urgent first."""
     keys = []
+    asked = bool(_WANTS_NUMBER.search(question))
     if _SELF_HARM.search(question):
         keys += ["mental_health", "emergency"]
     if _DANGER.search(question):
         keys.append("emergency")
     for topic_id in topics[:1]:
-        keys += [k for k in TOPICS[topic_id]["help"] if k != "emergency" or topic_id in ("domestic_violence", "threats", "accident", "juvenile")]
+        keys += [k for k in TOPICS[topic_id]["help"] if k != "emergency" or asked or topic_id in _EMERGENCY_TOPICS]
+    if asked:
+        keys += ["emergency", "legal_aid"]
     unique = list(dict.fromkeys(keys))[:3]
     return [{"id": k, **HELP[k]} for k in unique]
 

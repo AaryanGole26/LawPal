@@ -16,6 +16,7 @@ import hashlib
 import html
 import json
 import logging
+import os
 import re
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import urljoin, urlsplit
@@ -210,6 +211,8 @@ def check():
     turn = int(status.get("news_turn") or 0)
     today = date.today()
     prompt = PROMPT.format(today=today.isoformat(), since=(today - timedelta(days=LOOK_BACK_DAYS)).isoformat(), area=AREAS[turn % len(AREAS)])
+    if os.getenv("GROQ_API"):
+        updater.save_status(news_tried=today.isoformat())
     try:
         message = llm.browse(prompt, timeout=TIMEOUT_SECONDS)
     except llm.NotConfigured:

@@ -244,14 +244,35 @@ def better_mode(topics, mode):
     return {"id": suited[0], "label": retrieval.MODES[suited[0]]["label"]}
 
 
+_PLEASANTRY = re.compile(
+    r"\W*(?:(?:hi+|hello|hey|namaste|namaskar|good (?:morning|afternoon|evening|night)|thanks?(?: you)?|thank u|ty|ok(?:ay)?|bye|great|cool|nice|got it|so much|a lot|very much|lawpal|there|नमस्ते|धन्यवाद|शुक्रिया|नमस्कार)\W*)+", re.I
+)
+
+
+def is_smalltalk(question, history, plan):
+    """Whether to skip the law and just chat.
+
+    The planner is a small model and gets this wrong, and the two mistakes are not
+    equal: looking up the law for a joke wastes a second, while chatting to someone
+    who has just seen a murder fails them. So its word is taken only when nothing
+    else points to a legal question, and inside a conversation only for a greeting
+    or thanks.
+    """
+    if plan["kind"] == "legal" or plan["queries"] or find_cnrs(question):
+        return False
+    if retrieval.parse_references(question) or retrieval.detect_topics(question):
+        return False
+    return not history or bool(_PLEASANTRY.fullmatch(question))
+
+
 def prepare(question, history, who, signed_in, mode="all"):
     """Everything that happens before the model starts writing."""
     plan = llm.plan(question, history, mode)
     notice = None
-    if plan["kind"] != "legal" and not find_cnrs(question) and not retrieval.parse_references(question):
-        return {"smalltalk": True, "sections": [], "topics": [], "judgments": [], "cases": [], "notice": None, "case_context": "", "offences": []}
+    if is_smalltalk(question, history, plan):
+        return {"legal": False, "smalltalk": True, "sections": [], "topics": [], "judgments": [], "cases": [], "notice": None, "case_context": "", "offences": []}
 
-    earlier = " ".join(m["content"] for m in history if m["role"] == "user")
+    earlier = [m["content"] for m in history if m["role"] == "user"]
     found = retrieval.search(question, plan["queries"], earlier=earlier, mode=mode)
 
     # Lookups are billed, so they are limited to signed-in users.
@@ -268,7 +289,7 @@ def prepare(question, history, who, signed_in, mode="all"):
     named = [(s["act"], s["n"]) for s in found["sections"][:3] if s["act"] == "BNS"]
     offences = [o for ref in named for o in retrieval.offences_for(*ref)][:6]
     return {
-        "smalltalk": False, "sections": found["sections"], "topics": found["topics"], "judgments": judgments,
+        "legal": plan["kind"] == "legal", "smalltalk": False, "sections": found["sections"], "topics": found["topics"], "judgments": judgments,
         "cases": cases, "notice": notice, "case_context": case_context, "offences": offences,
     }
 
@@ -278,10 +299,7 @@ def answer_events(question, history, who, signed_in, mode="all"):
     context = prepare(question, history, who, signed_in, mode)
     sections = context["sections"]
     if context["smalltalk"]:
-        messages = [
-            {"role": "system", "content": llm.SMALLTALK_PROMPT},
-            {"role": "user", "content": question},
-        ]
+        messages = llm.build_smalltalk(question, history)
     else:
         yield "sources", {"sources": sections, "judgments": context["judgments"], "cases": context["cases"]}
         messages = llm.build_messages(question, history, sections, context["judgments"], context["case_context"], context["offences"], mode)
@@ -304,7 +322,7 @@ def answer_events(question, history, who, signed_in, mode="all"):
     used = {int(n) for n in re.findall(r"\[(\d{1,2})\]", answer)}
     yield "done", {
         "response": answer,
-        "sources": sections,
+        "sources": sections if used or context["legal"] else [],
         "cited": sorted(used),
         "alsoMentioned": extra,
         "judgments": context["judgments"],
