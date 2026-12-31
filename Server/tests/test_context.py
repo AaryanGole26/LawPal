@@ -251,3 +251,38 @@ def test_indian_languages_are_planned_by_the_large_model(client, groq):
     chat(client, HINDI)
     chat(client, "my landlord kept my deposit")
     assert [c["model"] for c in groq.planner_calls] == [llm.ANSWER_MODEL, llm.PLANNER_MODEL]
+
+
+def test_a_figure_the_law_does_not_give_is_flagged(client, groq):
+    """Seen live: "RBI repo rate + 2%" for a rent deposit."""
+    groq.plan = {"english": "My landlord did not return my deposit"}
+    groq.answer = "15 दिवसांत नोटीस द्या [1]. व्याज 2% मागा."
+    notice = chat(client, "माझ्या घरमालकाने डिपॉझिट परत दिले नाही").json["notice"]
+    assert "2%" in notice and "15" not in notice
+    assert "not about claiming a deposit" in groq.prompt
+
+
+@pytest.mark.parametrize("answer, missing", [
+    ("Within 30 days, then 15 days, or 6 months.", []), ("Paid by the 7 day limit", []), ("Wait 45 days.", ["45 days"]), ("Interest at 18% a year.", ["18%"]),
+    ("Up to 3 years.", []), ("Section 138 and Rs 500.", []), ("Within 12 months.", []), ("30‑दिन के भीतर", []), ("90 दिन के भीतर", ["90 दिन"]),
+])
+def test_figures_are_looked_up_in_words_too(answer, missing):
+    law = "within thirty days; fifteen days' notice; six months; before the seventh day; three years; one year"
+    assert llm.unsupported_figures(answer, law) == missing
+
+
+def test_named_sections_get_their_marks(client, groq):
+    sections = [{"act": "COW", "n": "17"}, {"act": "COW", "n": "45"}]
+    text = "Wages are due by the 7th day (section 17 (1)(iv)). File under section 45 of the Code on Wages."
+    assert llm.add_missing_citations(text, sections) == (
+        "Wages are due by the 7th day (section 17 (1)(iv) [1]). File under section 45 [2] of the Code on Wages."
+    )
+    groq.answer = text + " Keep your payslips." * 20
+    body = chat(client, "mera boss salary nahi de raha").json
+    assert body["cited"] and "does not cite any law" not in (body["notice"] or "")
+
+
+def test_marks_are_not_added_for_another_act():
+    sections = [{"act": "COW", "n": "45"}]
+    assert "[1]" not in llm.add_missing_citations("Apply under section 45 of the BNSS.", sections)
+    assert llm.add_missing_citations("Already marked [1], section 45.", sections).count("[1]") == 1

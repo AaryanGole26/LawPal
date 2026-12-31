@@ -1409,7 +1409,8 @@
     "contract",
     "builder"
    ],
-   "help": []
+   "help": [],
+   "note": "Central law sets no deadline, interest or limit for returning a security deposit. That depends on the rent agreement and the State's rent law. Section 106 of the Transfer of Property Act is about notice to end a lease, not about claiming a deposit."
   },
   {
    "id": "builder",
@@ -1521,7 +1522,8 @@
     "builder",
     "inheritance"
    ],
-   "help": []
+   "help": [],
+   "note": "An agreement to sell is not a sale. The Transfer of Property Act does not say an agreement to sell must be in writing, but by itself it transfers no ownership (section 54)."
   },
   {
    "id": "neighbour",

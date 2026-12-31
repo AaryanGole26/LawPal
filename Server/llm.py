@@ -221,6 +221,9 @@ What you may rely on
 - The numbered SOURCES in the latest message are the only authority. Cite them as [1] or [2] straight after the statement they support. Every statement of what the law says needs one.
 - Name the Act every time you give a section number, as in "section 173 of the BNSS".
 - If the SOURCES are empty, or none of them fits, you do not know the law on this. Say so in one sentence, name who can help from the HELPLINES, and ask for the one detail that would help you search again. Give no steps, forum, deadline, fee, amount or document, because you would be guessing.
+- Use a section only for what it is about. A notice period for ending a lease is not a deadline for paying a debt, and a law about dangerous animals does not decide whether a pet is allowed. If a section only shares words with the question, leave it out.
+- A State amendment printed inside a section applies only in that State. Leave it out unless the user is there.
+- When you suggest a practical date or step that the law does not set, say that it is only a suggestion.
 - Section numbers, deadlines, amounts and punishments must come from the sources. If the sources do not cover something, say so plainly and name who could answer: the authority, a lawyer, or free legal aid.
 - The conversation so far is context. A short message such as "any phone number?" or "and then?" is about what was said before it: answer it for that situation.
 - Phone numbers come only from the HELPLINES list. When the user asks who to call, or someone is hurt, threatened or missing, give the ones that fit. Never say you cannot give numbers, and never give one that is not listed.
@@ -266,7 +269,7 @@ def format_sources(sections):
     return "\n\n".join(blocks) or "(Nothing relevant was found in the library.)"
 
 
-def build_messages(question, history, sections, judgments=(), case_context="", offences=(), mode="all"):
+def build_messages(question, history, sections, judgments=(), case_context="", offences=(), mode="all", notes=()):
     parts = [f"SOURCES\n\n{format_sources(sections)}"]
     if offences:
         lines = [f"- BNS {o['provision']}: {o['cognizable']}, {o['bailable']}, tried by {o['triable_by']}. Punishment: {o['punishment']}." for o in offences]
@@ -281,6 +284,8 @@ def build_messages(question, history, sections, judgments=(), case_context="", o
         parts.append(
             "LIVE COURT RECORD (from eCourts. State the outcome and reasoning only as this record gives them, and give the CNR)\n" + case_context
         )
+    if notes:
+        parts.append("BACKGROUND (checked by a person; rely on it, without a citation number)\n" + "\n".join(f"- {n}" for n in notes))
     parts.append(helplines())
     parts.append(f"QUESTION\n{question}")
     focus = retrieval.MODES[mode]["focus"]
@@ -378,6 +383,68 @@ class AnswerStream:
     def finish(self):
         answer, questions = split_follow_ups(self._raw)
         return normalise_citations(answer, self._count).strip(), questions
+
+
+_SECTION_WORD = r"(?:sections?|articles?|धारा|कलम|अनुच्छेद)"
+
+
+def add_missing_citations(answer, sections):
+    """Mark the first mention of each source in an answer whose writer named the
+    sections but left out the numbers. Answers with any marks are left alone."""
+    if re.search(r"\[\d{1,2}\]", answer):
+        return answer
+    nearby = {s["n"]: s["act"] for s in reversed(sections)}
+    for position, s in enumerate(sections, 1):
+        for match in re.finditer(rf"{_SECTION_WORD}\s*{re.escape(s['n'])}(?!\w)(?:\s?\([0-9a-z]{{1,4}}\))*", answer, re.I):
+            # Up to the next section named, which may belong to another Act.
+            rest = re.split(_SECTION_WORD, answer[match.end() : match.end() + 60], flags=re.I)[0]
+            named = retrieval.parse_references(match.group(0) + rest, nearby)
+            if named and named[0] == (s["act"], s["n"]):
+                answer = f"{answer[: match.end()]} [{position}]{answer[match.end() :]}"
+                break
+    return answer
+
+
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+_ORDINALS = {"one": "first", "two": "second", "three": "third", "five": "fifth", "eight": "eighth", "nine": "ninth", "twelve": "twelfth"}
+# Periods and percentages, with the units written in the languages people use here.
+_UNIT = (
+    r"(?:%|per\s?cent|hours?|days?|weeks?|months?|years?|घंट|दिन|दिवस|सप्ताह|हफ्त|आठवड|महीन|महिन|साल|वर्ष|प्रतिशत|टक्के"
+    r"|நாட்|நாள்|மாத|ஆண்டு|రోజు|నెల|సంవత్సర|ದಿನ|ತಿಂಗಳ|ವರ್ಷ|ദിവസ|മാസ|വർഷ|દિવસ|મહિન|વર્ષ|দিন|মাস|বছর|ਦਿਨ|ਮਹੀਨ|ਸਾਲ|ଦିନ|ମାସ|ବର୍ଷ)"
+)
+_FIGURE = re.compile(rf"(?<![\d.,/])(\d{{1,3}})\s?[-‑–]?\s?{_UNIT}", re.I)
+
+
+def _in_words(number):
+    if number >= 100:
+        return "one hundred" if number == 100 else str(number)
+    if number < 20:
+        return _ONES[number]
+    return _TENS[number // 10] + (f"-{_ONES[number % 10]}" if number % 10 else "")
+
+
+def _ordinal(words):
+    head, _, last = words.rpartition("-")
+    last = _ORDINALS.get(last) or (last[:-1] + "ieth" if last.endswith("y") else last + "th")
+    return f"{head}-{last}" if head else last
+
+
+def unsupported_figures(answer, basis):
+    """Periods and percentages in an answer that appear nowhere in what the model was
+    given. Statutes write "fifteen days", so numbers are looked for in words too."""
+    basis = re.sub(r"[\s‑–-]+", " ", basis.lower())
+    missing = []
+    for match in _FIGURE.finditer(answer):
+        number = int(match.group(1))
+        words = _in_words(number)
+        forms = [str(number), words, _ordinal(words)]
+        same = {12: "one year", 24: "two years"}.get(number)
+        if same and same in basis:
+            continue
+        if not any(re.search(rf"(?<!\w){re.escape(f.replace('-', ' '))}(?:\s\w+){{0,2}}?\s?{_UNIT}", basis) for f in forms) and match.group(0) not in missing:
+            missing.append(match.group(0))
+    return missing[:4]
 
 
 def check_references(answer, sections):

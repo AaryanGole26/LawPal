@@ -270,7 +270,7 @@ def prepare(question, history, who, signed_in, mode="all"):
     plan = llm.plan(question, history, mode)
     notice = None
     if is_smalltalk(question, history, plan):
-        return {"legal": False, "smalltalk": True, "sections": [], "topics": [], "judgments": [], "cases": [], "notice": None, "case_context": "", "offences": []}
+        return {"legal": False, "smalltalk": True, "sections": [], "topics": [], "judgments": [], "cases": [], "notice": None, "case_context": "", "offences": [], "notes": []}
 
     earlier = [m["content"] for m in history if m["role"] == "user"]
     # The translation comes first: it is what the everyday-problem map can read.
@@ -293,6 +293,7 @@ def prepare(question, history, who, signed_in, mode="all"):
     return {
         "legal": plan["kind"] == "legal", "smalltalk": False, "sections": found["sections"], "topics": found["topics"], "judgments": judgments,
         "cases": cases, "notice": notice, "case_context": case_context, "offences": offences,
+        "notes": [retrieval.TOPICS[t]["note"] for t in found["topics"] if retrieval.TOPICS[t].get("note")],
     }
 
 
@@ -304,7 +305,7 @@ def answer_events(question, history, who, signed_in, mode="all"):
         messages = llm.build_smalltalk(question, history)
     else:
         yield "sources", {"sources": sections, "judgments": context["judgments"], "cases": context["cases"]}
-        messages = llm.build_messages(question, history, sections, context["judgments"], context["case_context"], context["offences"], mode)
+        messages = llm.build_messages(question, history, sections, context["judgments"], context["case_context"], context["offences"], mode, context["notes"])
 
     stream = llm.AnswerStream(len(sections))
     for piece in llm.stream_completion(messages):
@@ -315,6 +316,7 @@ def answer_events(question, history, who, signed_in, mode="all"):
     answer, proposed = stream.finish()
     if not answer:
         raise llm.LLMError("The model returned no answer text")
+    answer = llm.add_missing_citations(answer, sections)
     extra, unknown = llm.check_references(answer, sections) if not context["smalltalk"] else ([], [])
     notice = context["notice"]
     if unknown:
@@ -322,8 +324,15 @@ def answer_events(question, history, who, signed_in, mode="all"):
         warning = f"This answer mentions {', '.join(unknown)}, which LawPal could not find in the law. Treat that part with caution."
         notice = f"{notice} {warning}" if notice else warning
     used = {int(n) for n in re.findall(r"\[(\d{1,2})\]", answer)}
+    # What the model was shown: the law, the conversation and the question.
+    figures = [] if context["smalltalk"] else llm.unsupported_figures(answer, " ".join(m["content"] for m in messages[1:]))
     if context["legal"] and not used and len(answer) > UNCITED_CHARS:
+        figures = []
         warning = "This answer does not cite any law, so LawPal cannot back it up. Check it with a lawyer or free legal aid (15100) before you act on it."
+        notice = f"{notice} {warning}" if notice else warning
+    if figures:
+        logger.warning("Answer has figures that are not in its sources: %s", figures)
+        warning = f"LawPal did not find this in the law it read: {', '.join(figures)}. Treat it as a suggestion, not a legal rule."
         notice = f"{notice} {warning}" if notice else warning
     yield "done", {
         "response": answer,
