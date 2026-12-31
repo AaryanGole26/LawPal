@@ -239,8 +239,10 @@ def _canonical(number):
     return match.group(1).lstrip("0") + match.group(2).upper()
 
 
-def parse_references(text):
-    """Return [(act code, section number)] named in the text, in order."""
+def parse_references(text, nearby=None):
+    """Return [(act code, section number)] named in the text, in order. `nearby` maps
+    a number to the Act it belongs to here, for sections named without one."""
+    nearby = nearby or {}
     found, spans = [], []
 
     def add(act, number, span):
@@ -261,7 +263,7 @@ def parse_references(text):
     for match in _REF_THEN_ACT.finditer(text):
         number = _canonical(match.group(1))
         is_article = re.match(r"art|अनु", match.group(0), re.I)
-        add("COI" if is_article else _FAMOUS_BY_NUMBER.get(number), number, match.span())
+        add("COI" if is_article else nearby.get(number) or _FAMOUS_BY_NUMBER.get(number), number, match.span())
     for match in _BARE_CRIME.finditer(text):
         number = _canonical(match.group(1) or match.group(2))
         is_money = re.search(r"(?:paid|rs\.?|₹|inr|only|for)\s*$", text[: match.start(1 if match.group(1) else 2)], re.I)

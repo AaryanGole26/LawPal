@@ -346,7 +346,7 @@ def test_two_processes_do_not_update_at_once(data, monkeypatch):
     monkeypatch.setattr(updater, "check_text", lambda: pytest.fail("ran twice"))
     with updater._Lock() as mine:
         assert mine
-        assert updater.run_once() == 0
+        assert updater.run_once() == updater.BUSY
 
 
 def test_health_reports_updates(client):

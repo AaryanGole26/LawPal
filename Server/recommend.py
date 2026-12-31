@@ -77,7 +77,8 @@ def follow_ups(question, answer, history, topics, model_questions=(), limit=3):
     english = is_english(question)
     shared = _topic_words(topics)
 
-    candidates = [(q, kind_of(q), 1.0) for q in model_questions]
+    # The model sometimes slips into another language.
+    candidates = [(q, kind_of(q), 1.0) for q in model_questions if not english or is_english(q)]
     if english:
         for position, topic_id in enumerate(topics):
             weight = 0.75 if position == 0 else 0.45

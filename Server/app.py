@@ -320,6 +320,9 @@ def answer_events(question, history, who, signed_in, mode="all"):
         warning = f"This answer mentions {', '.join(unknown)}, which LawPal could not find in the law. Treat that part with caution."
         notice = f"{notice} {warning}" if notice else warning
     used = {int(n) for n in re.findall(r"\[(\d{1,2})\]", answer)}
+    if context["legal"] and not used and len(answer) > UNCITED_CHARS:
+        warning = "This answer does not cite any law, so LawPal cannot back it up. Check it with a lawyer or free legal aid (15100) before you act on it."
+        notice = f"{notice} {warning}" if notice else warning
     yield "done", {
         "response": answer,
         "sources": sections if used or context["legal"] else [],
@@ -336,6 +339,8 @@ def answer_events(question, history, who, signed_in, mode="all"):
     }
 
 
+# A longer answer than this with no citation is making claims it does not support.
+UNCITED_CHARS = 350
 LLM_DOWN = "The assistant could not answer right now. Please try again."
 
 

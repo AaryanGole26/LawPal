@@ -46,7 +46,9 @@ POINTER_URL = f"https://raw.githubusercontent.com/{refresh.KB}/sections.json"
 UPDATE_HOURS = float(os.getenv("UPDATE_HOURS", "24"))
 RETRY_SECONDS = 60 * 60
 WORK_TIMEOUT_SECONDS = 50 * 60  # The first Pinecone upload takes about 20 minutes on its free plan.
-LOCK_STALE_SECONDS = 60 * 60
+LOCK_BEAT_SECONDS = 30
+LOCK_STALE_SECONDS = 150  # Several missed beats: whoever held it was stopped, by a deploy for example.
+BUSY = 3
 MAX_BYTES = 150 * 1024 * 1024
 
 # An Act rarely changes this much at once. A broken parse often does.
@@ -264,6 +266,7 @@ class _Lock:
 
     def __init__(self):
         self.path = DATA_DIR / "update.lock"
+        self.done = threading.Event()
 
     def __enter__(self):
         DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -275,23 +278,32 @@ class _Lock:
         try:
             os.close(os.open(self.path, os.O_CREAT | os.O_EXCL))
             self.held = True
+            threading.Thread(target=self._beat, daemon=True).start()
         except FileExistsError:
             self.held = False
         return self.held
 
+    def _beat(self):
+        while not self.done.wait(LOCK_BEAT_SECONDS):
+            try:
+                os.utime(self.path)
+            except OSError:
+                return
+
     def __exit__(self, *_):
+        self.done.set()
         if self.held:
             self.path.unlink(missing_ok=True)
 
 
 def run_once():
-    """One full check, in this process. Returns 0, or 1 if a part of it failed."""
+    """One full check, in this process. Returns 0, 1 if a part of it failed, or BUSY."""
     import news
 
     with _Lock() as mine:
         if not mine:
             print("Another update is running.")
-            return 0
+            return BUSY
         failed = {}
         for name, step in (("text", check_text), ("news", news.check), ("vectors", check_vectors)):
             try:
@@ -303,16 +315,18 @@ def run_once():
     return 1 if failed else 0
 
 
-def _key_was_added(status):
-    """A key set after the last run should not have to wait a day."""
-    return bool(status.get("ran")) and (
-        (bool(os.getenv("GROQ_API")) and not status.get("news_tried")) or (retrieval.vectors.configured and not status.get("vectors_tried"))
-    )
+def _has_unfinished_work(status):
+    """A key added since the last run, or an upload that a restart cut short, should
+    not have to wait a day. One that failed does: its quota may be used up."""
+    if not status.get("ran"):
+        return False
+    upload = retrieval.vectors.configured and not status.get("vectors") and "vectors" not in (status.get("errors") or {})
+    return upload or (bool(os.getenv("GROQ_API")) and not status.get("news_tried"))
 
 
 def _seconds_until_due():
     status = read_status()
-    if _key_was_added(status):
+    if _has_unfinished_work(status):
         return 0
     try:
         age = time.time() - datetime.fromisoformat(status["ran"]).timestamp()
@@ -334,10 +348,12 @@ def _loop(start_after):
         try:
             # The second test holds even if the status file cannot be written.
             if _seconds_until_due() == 0 and time.time() - attempted > RETRY_SECONDS:
-                attempted = time.time()
+                before, attempted = attempted, time.time()
                 # A separate process, because parsing the text needs memory the
                 # server should not keep, and must not slow down answers.
-                subprocess.run([sys.executable, str(Path(__file__).resolve())], timeout=WORK_TIMEOUT_SECONDS, check=False)
+                result = subprocess.run([sys.executable, str(Path(__file__).resolve())], timeout=WORK_TIMEOUT_SECONDS, check=False)
+                if result.returncode == BUSY:
+                    attempted = before  # Look again in a few minutes.
             status = read_status()
             version = (status.get("upstream"), status.get("news_checked"), status.get("checked"), status.get("vectors"))
             if version != seen:

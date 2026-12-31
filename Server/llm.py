@@ -148,22 +148,19 @@ def plan(question, history, mode="all"):
     """Restate the question for search. Falls back to a plain search on any failure,
     and spends nothing when the reply is unusable."""
     recent = "\n".join(f"{m['role']}: {m['content'][:300]}" for m in history[-4:])
-    try:
-        response = complete(
-            "planner",
-            messages=[
-                {"role": "system", "content": PLANNER_PROMPT},
-                {"role": "user", "content": f"Conversation so far:\n{recent or '(none)'}\n\nSubject of this chat: {retrieval.MODES[mode]['title']}\n\nLatest message:\n{question}"},
-            ],
-            max_completion_tokens=700,
-            temperature=0,
-        )
-        match = re.search(r"\{.*\}", response.choices[0].message.content or "", re.S)
-        raw = json.loads(match.group(0)) if match else None
-    except Exception as exc:
-        logger.warning("Planning failed, searching with the question as typed: %s", exc)
-        return dict(EMPTY_PLAN)
-    if not isinstance(raw, dict):
+    raw = None
+    # A plan matters most for questions in Indian languages, which keyword search
+    # cannot read, so a broken reply gets a second try.
+    for attempt in range(2):
+        try:
+            raw = _ask_planner(question, recent, mode, strict=attempt == 0)
+            break
+        except NotConfigured as exc:
+            logger.warning("No planner: %s", exc)
+            break
+        except Exception as exc:
+            logger.warning("Planning failed (try %s): %s", attempt + 1, exc)
+    if raw is None:
         return dict(EMPTY_PLAN)
 
     queries = raw.get("queries") if isinstance(raw.get("queries"), list) else []
@@ -177,6 +174,27 @@ def plan(question, history, mode="all"):
         "case": case,
         "judgments": judgments.strip()[:200] if isinstance(judgments, str) and judgments.strip() else None,
     }
+
+
+def _ask_planner(question, recent, mode, strict):
+    response = complete(
+        "planner",
+        messages=[
+            {"role": "system", "content": PLANNER_PROMPT},
+            {
+                "role": "user",
+                "content": f"Conversation so far:\n{recent or '(none)'}\n\nSubject of this chat: {retrieval.MODES[mode]['title']}\n\nLatest message:\n{question}",
+            },
+        ],
+        **({"response_format": {"type": "json_object"}} if strict else {}),
+        max_completion_tokens=1000,
+        temperature=0,
+    )
+    match = re.search(r"\{.*\}", response.choices[0].message.content or "", re.S)
+    raw = json.loads(match.group(0)) if match else None
+    if not isinstance(raw, dict):
+        raise ValueError("the reply was not a JSON object")
+    return raw
 
 
 # ---------------------------------------------------------------------------
@@ -196,6 +214,8 @@ How to answer
 
 What you may rely on
 - The numbered SOURCES in the latest message are the only authority. Cite them as [1] or [2] straight after the statement they support. Every statement of what the law says needs one.
+- Name the Act every time you give a section number, as in "section 173 of the BNSS".
+- If the SOURCES are empty, or none of them fits, you do not know the law on this. Say so in one sentence, name who can help from the HELPLINES, and ask for the one detail that would help you search again. Give no steps, forum, deadline, fee, amount or document, because you would be guessing.
 - Section numbers, deadlines, amounts and punishments must come from the sources. If the sources do not cover something, say so plainly and name who could answer: the authority, a lawyer, or free legal aid.
 - The conversation so far is context. A short message such as "any phone number?" or "and then?" is about what was said before it: answer it for that situation.
 - Phone numbers come only from the HELPLINES list. When the user asks who to call, or someone is hurt, threatened or missing, give the ones that fit. Never say you cannot give numbers, and never give one that is not listed.
@@ -364,7 +384,8 @@ def check_references(answer, sections):
     """
     given = {(s["act"], s["n"]) for s in sections}
     extra, unknown = [], []
-    for act, number in retrieval.parse_references(answer):
+    # "Section 173" on its own means the source with that number, not the old code.
+    for act, number in retrieval.parse_references(answer, {s["n"]: s["act"] for s in reversed(sections)}):
         if (act, number) in given:
             continue
         row = retrieval.library.section(act, number)
