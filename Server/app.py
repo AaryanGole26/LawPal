@@ -502,7 +502,7 @@ def convert():
 def changes():
     updates = sorted(retrieval.UPDATES, key=lambda u: u["date"] if len(u["date"]) > 4 else f"{u['date']}-12-31", reverse=True)
     named = [{**u, "affects": [{"act": a["act"], "short": retrieval.CATALOGUE[a["act"]]["short"], "sections": a.get("sections", [])} for a in u["affects"] if a["act"] in retrieval.CATALOGUE]} for u in updates]
-    return _cached({"changes": named, **{k: retrieval.MANIFEST[k] for k in ("refreshed", "checked", "newsChecked", "acts", "sections")}}, seconds=600)
+    return _cached({"changes": named, **{k: retrieval.MANIFEST[k] for k in ("refreshed", "checked", "newsChecked", "acts", "sections")}, "byMeaning": retrieval.vectors.configured and retrieval.vectors.ready}, seconds=600)
 
 
 # ---------------------------------------------------------------------------

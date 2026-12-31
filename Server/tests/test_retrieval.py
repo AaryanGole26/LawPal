@@ -117,7 +117,7 @@ def test_vector_outage_or_slowness_never_stalls_search(monkeypatch):
 
 def test_vector_results_can_add_sections(monkeypatch):
     index = retrieval.VectorIndex(api_key="x")
-    monkeypatch.setattr(index, "_query", lambda *a: [("BNS", "303"), ("NOPE", "1")])
+    monkeypatch.setattr(index, "_query", lambda *a: [[("BNS", "303"), ("NOPE", "1")]])
     monkeypatch.setattr(retrieval, "vectors", index)
     assert ("BNS", "303") in [(s["act"], s["n"]) for s in retrieval.search("zzz unknown words")["sections"]]
 

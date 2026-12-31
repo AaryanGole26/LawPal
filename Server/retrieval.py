@@ -52,6 +52,7 @@ RRF_K = 20
 REPEALED_WEIGHT = 0.3
 DEFINITIONS_WEIGHT = 0.6
 MODE_WEIGHT = 1.35
+VECTOR_WEIGHT = 1.3
 # Acts written for a trade or a regulator. They use everyday words ("notice",
 # "payment", "child") in passing and would otherwise crowd out the general law.
 SPECIALIST_WEIGHT = 0.65
@@ -614,21 +615,21 @@ class VectorIndex:
         result = client.inference.embed(model=EMBED_MODEL, inputs=texts, parameters={"input_type": input_type, "truncate": "END"})
         return [list(item.values) for item in result]
 
-    def _query(self, text, limit):
+    def _nearest(self, vector, limit):
         _, index = self._connect()
-        response = index.query(namespace=self.namespace, vector=self._embed([text], "query")[0], top_k=limit, include_metadata=True)
-        found = []
-        for match in response.matches:
-            ref = (match.metadata["act"], match.metadata["n"])
-            if ref not in found:
-                found.append(ref)
-        return found
+        response = index.query(namespace=self.namespace, vector=vector, top_k=limit, include_metadata=True)
+        return list(dict.fromkeys((match.metadata["act"], match.metadata["n"]) for match in response.matches))
 
-    def query(self, text, limit=20):
-        """[(act, number)] by similarity. Never raises: search works without it."""
-        if not self.configured or not self.ready:
+    def _query(self, texts, limit):
+        embedded = self._embed(texts, "query")
+        return [self._nearest(vector, limit) for vector in embedded]
+
+    def query(self, texts, limit=20):
+        """For each text, [(act, number)] nearest in meaning. Never raises: search
+        works without it."""
+        if not self.configured or not self.ready or not texts:
             return []
-        future = self._pool.submit(self._query, text, limit)
+        future = self._pool.submit(self._query, list(texts), limit)
         try:
             # Enforced here because the client's own connection retries can block for minutes.
             return future.result(timeout=VECTOR_TIMEOUT_SECONDS)
@@ -857,9 +858,11 @@ def search(question, extra_queries=(), limit=6, earlier=(), mode="all"):
     for query in queries:
         vote([s for s, _, _ in library.keyword(query)], 1.0)
         vote([s for s, _, _ in library.keyword(query, headings_only=True)], 0.8)
-    vector_query = extra_queries[0] if extra_queries else question
-    rows = [library.section(*ref) for ref in vectors.query(vector_query)]
-    vote([r["id"] for r in rows if r and not r["state"]], 1.3)
+    # Meaning, not words: Pinecone finds "lessor shall refund" for "landlord kept my
+    # deposit", and takes the question in the language it was asked in.
+    for refs in vectors.query(queries):
+        rows = [library.section(*ref) for ref in refs]
+        vote([r["id"] for r in rows if r and not r["state"]], VECTOR_WEIGHT)
 
     other_community = set().union(*(acts for pattern, acts in _COMMUNITY if pattern.search(combined))) - named_acts
     ranked = {}

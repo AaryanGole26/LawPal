@@ -27,9 +27,13 @@ LawPal covers 111 central Acts, including the 2023 criminal codes, the four labo
 question ──► planner (small model) ──► search ──► answer (large model) ──► checks ──► reader
               restates it in the        exact section numbers               citations,
               words a statute uses      + everyday-problem map              invented sections,
-                                        + keyword (SQLite FTS5)             follow-ups
-                                        + vectors (Pinecone, optional)
+                                        + meaning (Pinecone vectors)        follow-ups
+                                        + keywords (SQLite FTS5)
 ```
+
+**Retrieval.** Every section in force is split into passages, embedded with `multilingual-e5-large` (1,024 dimensions) and stored in a Pinecone serverless index with cosine similarity. A question is embedded as it was asked and again as the planner restated it, so a question in Hindi or Marathi can reach an English statute directly. The nearest sections are then combined with keyword matches, named sections and the everyday-problem map by weighted reciprocal rank fusion. If Pinecone cannot be reached, the rest still answers.
+
+The [paper](https://arxiv.org/abs/2502.16573) describes an earlier design with FAISS. Pinecone keeps the same idea, dense retrieval over legal text, in an index that survives restarts and updates in place.
 
 | Path | What is there |
 |---|---|
@@ -59,12 +63,12 @@ npm install
 npm run dev                     # http://localhost:5173
 ```
 
-That is enough for guests. Everything else is optional:
+That is enough to try it as a guest, with keyword search only. To add the rest:
 
 | To add | Do this |
 |---|---|
 | Accounts, saved chats, contact form | Create a Supabase project, run `Server/schema.sql` in its SQL editor, enable email sign-in, and set the Supabase values in `.env` and `App/project/.env` |
-| Vector search | Set `PINECONE_API`. The server creates a new index, `lawpal-acts`, and fills it by itself, which takes about 20 minutes on Pinecone's free plan. Until `updates.vectorsReady` on `/health` is true, search uses keywords alone. The old `lawpal` index is not used and can be deleted |
+| Semantic search (recommended) | Set `PINECONE_API`. The server creates a new index, `lawpal-acts`, and fills it by itself, which takes about 20 minutes on Pinecone's free plan. Until `updates.vectorsReady` on `/health` is true, search uses keywords alone. The old `lawpal` index is not used and can be deleted |
 | Live court records | Set `ECOURTS_API_KEY` ([eCourtsIndia](https://ecourtsindia.com/api/docs)). A named case costs at most Rs 2.10 |
 | Judgment search | Set `INDIAN_KANOON_TOKEN` ([Indian Kanoon API](https://api.indiankanoon.org)). Rs 0.50 a search |
 
@@ -108,7 +112,9 @@ cd Server && python evals/run.py --misses
 cd App/project && npm test
 ```
 
-Search quality, keyword and topic search only, without the planner or vectors:
+With Pinecone set up, `python evals/run.py --compare` scores keywords, Pinecone alone and both together on the same questions, as a table.
+
+Search quality with keywords and topics only, without the planner or Pinecone:
 
 | Question set | Right section in the top 6 | Right section first |
 |---|---|---|

@@ -20,7 +20,8 @@ export default function About() {
       <ol className="steps">
         <li>Your question is restated in the words a statute would use, because the law says “lessor” where you would say “landlord”.</li>
         <li>
-          LawPal searches {law.sections.toLocaleString("en-IN")} sections of {law.acts} central Acts and picks the few most likely to answer it.
+          LawPal searches {law.sections.toLocaleString("en-IN")} sections of {law.acts} central Acts{law.byMeaning && ", by meaning as well as by words,"}{" "}
+          and picks the few most likely to answer it.
         </li>
         <li>A language model writes the answer from those sections only, and marks which one supports each statement.</li>
         <li>Every section number in the answer is checked against the library. If one does not exist, you are warned.</li>

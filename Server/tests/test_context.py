@@ -97,11 +97,11 @@ def pinecone(monkeypatch, tmp_path):
 
 
 def test_pinecone_fills_itself_once_and_is_used_only_when_complete(pinecone, monkeypatch):
-    monkeypatch.setattr(pinecone, "_query", lambda text, limit: [("RTI", "7")])
-    assert pinecone.query("x") == []
+    monkeypatch.setattr(pinecone, "_query", lambda texts, limit: [[("RTI", "7")] for _ in texts])
+    assert pinecone.query(["x"]) == []
     assert updater.check_vectors() is True
     retrieval.load()
-    assert pinecone.query("x") == [("RTI", "7")]
+    assert pinecone.query(["x", "y"]) == [[("RTI", "7")], [("RTI", "7")]]
     assert updater.check_vectors() is False
     assert pinecone.synced == 1
     assert updater.summary()["vectorsReady"] is True
@@ -134,3 +134,26 @@ def test_a_new_key_does_not_wait_until_tomorrow(pinecone, monkeypatch):
     assert updater._seconds_until_due() == 0
     updater.save_status(vectors_tried=updater._now())
     assert updater._seconds_until_due() > 3600
+
+
+def test_pinecone_changes_what_is_found(pinecone, monkeypatch):
+    """Meaning finds what words cannot, for the question itself and each restatement."""
+    asked = []
+
+    def query(texts, limit):
+        asked.extend(texts)
+        return [[("TPA", "108"), ("TPA", "106")] for _ in texts]
+
+    monkeypatch.setattr(pinecone, "_query", query)
+    question = "मकान मालिक पैसे वापस नहीं दे रहा"
+    assert not retrieval.search(question)["sections"]
+    pinecone.ready = True
+    assert [(s["act"], s["n"]) for s in retrieval.search(question)["sections"]] == [("TPA", "108"), ("TPA", "106")]
+    retrieval.search(question, ["refund of security deposit by lessor"])
+    assert asked[-2:] == [question, "refund of security deposit by lessor"]
+
+
+def test_search_survives_pinecone_failing(pinecone, monkeypatch):
+    pinecone.ready = True
+    monkeypatch.setattr(pinecone, "_query", lambda *_: 1 / 0)
+    assert retrieval.search("my cheque bounced")["sections"][0]["act"] == "NIA"

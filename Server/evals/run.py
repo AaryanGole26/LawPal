@@ -2,6 +2,7 @@
 
     python evals/run.py            # summary
     python evals/run.py --misses   # and list the questions that failed
+    python evals/run.py --compare  # keywords, Pinecone and both, side by side
 
 A question is a hit at k if any acceptable section is in the first k results.
 Tune against "dev" only. "test" is its held-out half. "hard" is story-like phrasing that
@@ -38,7 +39,39 @@ def score(cases, search=retrieval.search):
     return {"n": n, "hit@1": at1 / n, "hit@6": at6 / n, "mrr": reciprocal / n}, misses
 
 
+def by_vector_alone(question, limit):
+    """Pinecone's own ranking, with no topics, keywords or section numbers."""
+    refs = (retrieval.vectors.query([question]) or [[]])[0]
+    return {"sections": [{"act": act, "n": number} for act, number in refs[:limit]]}
+
+
+def compare():
+    """The same questions three ways. Needs PINECONE_API and a finished index."""
+    if not retrieval.vectors.configured:
+        sys.exit("PINECONE_API is not set.")
+    retrieval.vectors.ready = True
+    if not retrieval.vectors.query(["cheque bounced"]):
+        sys.exit("Pinecone returned nothing. Fill the index first: python retrieval.py embed")
+
+    def without_vectors(question, limit):
+        retrieval.vectors.ready = False
+        try:
+            return retrieval.search(question, limit=limit)
+        finally:
+            retrieval.vectors.ready = True
+
+    print("| Questions | Method | Hit@1 | Hit@6 | MRR |\n|---|---|---|---|---|")
+    for split in ("dev", "test", "hard"):
+        cases = [c for c in load() if c["split"] == split]
+        for name, search in (("Keywords and topics", without_vectors), ("Pinecone alone", by_vector_alone), ("Both (LawPal)", retrieval.search)):
+            result, _ = score(cases, search)
+            print(f"| {split} ({result['n']}) | {name} | {result['hit@1']:.0%} | {result['hit@6']:.0%} | {result['mrr']:.2f} |")
+
+
 if __name__ == "__main__":
+    if "--compare" in sys.argv:
+        compare()
+        sys.exit()
     for split in ("dev", "test", "hard"):
         result, missed = score([c for c in load() if c["split"] == split])
         print(f"{split:5} n={result['n']}  hit@1 {result['hit@1']:.0%}  hit@6 {result['hit@6']:.0%}  MRR {result['mrr']:.2f}")
